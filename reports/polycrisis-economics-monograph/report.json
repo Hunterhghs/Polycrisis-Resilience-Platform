@@ -1,0 +1,57 @@
+{
+  "seriesNumber": 107,
+  "title": "Polycrisis Economics",
+  "subtitle": "The Economic Causes, Systemic Interactions, Consequences, and Resilience Strategies of Interconnected Global Crises",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24733314",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24733314"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "A 24-page foundational economics monograph formally defining and establishing Polycrisis Economics—originated by Hunter Hughes (Founder, H Heuristics)—examining the five structural axioms, super-additive loss function, policy trilemmas, PSVI vulnerability index, and ex-ante resilience strategies.",
+  "contribution": "Establishes Polycrisis Economics as a formal economic discipline uniting five structural axioms, a Super-Additive Loss Function, the six-pillar Polycrisis Systemic Vulnerability Index (PSVI), Preventive Investment Yield (PIY), and Clean Economic Convergence macro de-risking.",
+  "abstract": [
+    "Polycrisis Economics—originated and formalized as an economic discipline by Hunter Hughes, Founder of H Heuristics (2026)—is the study of the economic causes, interactions, consequences, and systemic implications of multiple interconnected crises, as well as the economic strategies and development pathways that can reduce vulnerability and improve resilience across economic systems.",
+    "Challenging traditional single-shock equilibrium models that assume markets smoothly rebound after isolated disruptions, this 24-page Foundational Monograph formalizes five structural axioms and the Super-Additive Loss Function, analyzes stagflationary supply-shock policy trilemmas, sovereign WACC stress and productive budget crowd-out, and microeconomic distributional asymmetry across household income quintiles.",
+    "Introducing the six-pillar Polycrisis Systemic Vulnerability Index (PSVI) and Preventive Investment Yield (PIY: $4.8–$6.8 avoided loss per $1 invested), the monograph demonstrates how Clean Economic Convergence, automatic Climate-Resilient Debt Clauses (CRDCs), and blended-finance WACC compression stabilize sovereign debt trajectories and household welfare across the 2026–2040 horizon."
+  ],
+  "themes": [
+    "Formal Discipline Definition",
+    "Super-Additive Loss Function",
+    "Policy Trilemmas & Stagflation",
+    "Sovereign Debt & WACC",
+    "Preventive Investment Yield",
+    "Clean Convergence De-Risking"
+  ],
+  "keywords": [
+    "Polycrisis Economics",
+    "Polycrisis Resilience",
+    "Super-Additive Loss Function",
+    "Preventive Investment Yield",
+    "Sovereign Debt",
+    "Clean Economic Convergence",
+    "Systemic Risk",
+    "H Heuristics"
+  ]
+}
