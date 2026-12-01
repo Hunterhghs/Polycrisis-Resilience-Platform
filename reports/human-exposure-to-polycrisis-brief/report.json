@@ -1,0 +1,179 @@
+{
+  "unlisted": true,
+  "title": "Human Exposure to the Global Polycrisis: A Century-Scale Outlook (2000–2100)",
+  "subtitle": "A Century-Scale Outlook on Overlapping Climate, Ecological, Economic, and Infrastructural Risk",
+  "type": "Research Brief",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24706886",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24706886"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "orcid": "0009-0002-6161-9387",
+      "role": "Founder of H Heuristics"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 5,
+  "language": "en",
+  "description": "A 5-page research brief modeling century-scale human exposure to overlapping climate, ecological, economic, and infrastructural polycrisis stressors from 2000 to 2100.",
+  "contribution": "Quantifies century-scale multi-stressor human exposure trajectories (2000–2100), maps 2050 macro-regional vulnerability, and operationalizes the Global Polycrisis Exposure Index (GPEI) to guide proactive convergence and adaptation.",
+  "themes": [
+    "Human Exposure",
+    "Systemic Risk",
+    "Clean Economic Convergence",
+    "Climate Adaptation"
+  ],
+  "keywords": [
+    "Human Exposure",
+    "Global Polycrisis",
+    "Polycrisis Resilience",
+    "Century-Scale Outlook",
+    "Climate Niche",
+    "Clean Economic Convergence",
+    "Systemic Risk",
+    "H Heuristics"
+  ],
+  "subjects": [
+    "Systemic Risk",
+    "Global Polycrisis",
+    "Climate Adaptation",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Century-scale human exposure to the global polycrisis is determined not by physical climate or ecological hazards alone, but by the dynamic intersection of multi-hazard intensification, twenty-first-century demographic concentration, and structural adaptive capacity.",
+    "This 5-page H Heuristics Research Brief models global multi-stressor exposure trajectories from 2000 to 2100 across three adaptation pathways, maps projected 2050 regional vulnerability across seven macro-regions and six risk dimensions, evaluates 2nd- to 4th-order household and macroeconomic cascades, quantifies exposure-reduction levers through clean economic convergence and modular infrastructure, establishes maladaptation guardrails, and operationalizes the Global Polycrisis Exposure Index (GPEI) across a phased 2026–2100 roadmap."
+  ],
+  "coreProposition": "Because adaptive infrastructure, clean energy, and living standards are policy variables rather than geographic fate, proactive clean economic convergence and modular adaptation can bend global multi-stressor exposure downward by 60%–71% by 2100.",
+  "keyFindings": [
+    {
+      "title": "2030–2065 is the century's decisive demographic–hazard inflection window.",
+      "text": "Over 80% of net global population growth and 85% of new urban construction will occur in Sub-Saharan Africa and South Asia, where extreme heat, water scarcity, PM2.5 pollution, and infrastructure deficits overlap."
+    },
+    {
+      "title": "Proactive convergence bends late-century exposure down by 71% vs. Delayed Adaptation.",
+      "text": "While delayed adaptation pushes multi-stressor exposure to a peak of 6.8 billion by 2075, coordinated clean infrastructure and modular adaptation bend exposure down to 1.85 billion by 2100."
+    },
+    {
+      "title": "Human exposure lags emissions decarbonization.",
+      "text": "Oceanic thermal inertia and demographic momentum keep physical hazards elevated through 2050–2070 even under rapid net-zero pathways, making immediate physical adaptation and economic convergence indispensable."
+    },
+    {
+      "title": "Five high-leverage adaptation pillars drive the majority of exposure reduction.",
+      "text": "Clean energy and islandable WEF microgrids (-22%), passive urban cooling (-18%), clean cooking and air-quality transitions (-15%), resilient food reserves (-14%), and early warning/parametric finance (-11%) move entire regions out of the vulnerability trap."
+    }
+  ],
+  "bottomLine": "Treating century-scale polycrisis exposure as a solvable engineering, financing, and convergence challenge over the next two decades can protect billions of lives and secure broad-based human flourishing through 2100.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "Defining Century-Scale Human Exposure to Polycrisis",
+      "description": "Multi-stressor overlap vs. single-hazard geography and the 2025–2100 demographic–hazard convergence.",
+      "page": 1
+    },
+    {
+      "number": "02",
+      "title": "Century-Scale Exposure Trajectories & Non-Linear Thresholds (2000–2100)",
+      "description": "2000–2100 pathway modeling, hazard channel decomposition, human climate niche limits, and the emissions–exposure lag.",
+      "page": 2
+    },
+    {
+      "number": "03",
+      "title": "Regional Concentration & Intersecting Vulnerability Cascades",
+      "description": "Projected 2050 multi-domain regional exposure heatmap and 2nd–4th order household-to-macroeconomic cascade matrix.",
+      "page": 3
+    },
+    {
+      "number": "04",
+      "title": "Bending the Exposure Curve: High-Leverage Interventions & Guardrails",
+      "description": "Exposure-reduction pillar ranking, clean-convergence trajectory, three demographic–risk archetypes, and maladaptation guardrails.",
+      "page": 4
+    },
+    {
+      "number": "05",
+      "title": "Century-Scale Monitoring Framework, Roadmap (2026–2100) & References",
+      "description": "The Global Polycrisis Exposure Index (GPEI), 3-horizon roadmap, concluding outlook, and 13 peer-reviewed references.",
+      "page": 5
+    }
+  ],
+  "references": [
+    {
+      "text": "Birkmann, J., Jamshed, A., McMillan, J. M., Feldmeyer, D., Totin, E., Solecki, W., ... & Alegría, A. (2022). Understanding human vulnerability to climate change: A global perspective on index validation for adaptation planning. Science of the Total Environment, 803, 150065.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2021.150065",
+      "doi": "10.1016/j.scitotenv.2021.150065"
+    },
+    {
+      "text": "Burnett, R., Chen, H., Szyszkowicz, M., Fann, N., Hubbell, B., & Pope, C. A. (2018). Global estimates of mortality associated with long-term exposure to outdoor fine particulate matter. PNAS, 115(38), 9592–9597.",
+      "url": "https://doi.org/10.1073/pnas.1803222115",
+      "doi": "10.1073/pnas.1803222115"
+    },
+    {
+      "text": "Formetta, G., & Feyen, L. (2019). Empirical evidence of declining global vulnerability to climate-related hazards. Global Environmental Change, 57, 101920.",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2019.05.004",
+      "doi": "10.1016/j.gloenvcha.2019.05.004"
+    },
+    {
+      "text": "Gaupp, F., Hall, J., Hochrainer-Stigler, S., & Dadson, S. (2019). Changing risks of simultaneous global breadbasket failure. Nature Climate Change, 10(1), 54–57.",
+      "url": "https://doi.org/10.1038/s41558-019-0600-z",
+      "doi": "10.1038/s41558-019-0600-z"
+    },
+    {
+      "text": "Hallegatte, S., Bangalore, M., Bonzanigo, L., Fay, M., Kane, T., Narloch, U., ... & Vogt-Schilb, A. (2016). Shock Waves: Managing the Impacts of Climate Change on Poverty. World Bank.",
+      "url": "https://doi.org/10.1596/978-1-4648-0673-5",
+      "doi": "10.1596/978-1-4648-0673-5"
+    },
+    {
+      "text": "Kemp, L., Xu, C., Depledge, J., Ebi, K. L., Gibbins, G., Kohler, T. A., ... & Lenton, T. M. (2022). Climate Endgame: Exploring catastrophic climate change scenarios. PNAS, 119(34), e2108146119.",
+      "url": "https://doi.org/10.1073/pnas.2108146119",
+      "doi": "10.1073/pnas.2108146119"
+    },
+    {
+      "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., & Donges, J. F. (2024). Global polycrisis: the causal mechanisms of crisis entanglement. Global Sustainability, 7, e6.",
+      "url": "https://doi.org/10.1017/sus.2024.1",
+      "doi": "10.1017/sus.2024.1"
+    },
+    {
+      "text": "Lenton, T. M., Xu, C., Abrams, J. F., Ghadiali, A., Loriani, S., Sakschewski, B., ... & Scheffer, M. (2023). Quantifying the human cost of global warming. Nature Sustainability, 6(10), 1237–1247.",
+      "url": "https://doi.org/10.1038/s41893-023-01132-6",
+      "doi": "10.1038/s41893-023-01132-6"
+    },
+    {
+      "text": "Mora, C., Spirandelli, D., Franklin, E. C., Lynham, J., Kantar, M. B., Miles, W., ... & Hunter, C. L. (2018). Broad threat to humanity from cumulative climate hazards intensified by greenhouse gas emissions. Nature Climate Change, 8(12), 1062–1071.",
+      "url": "https://doi.org/10.1038/s41558-018-0315-6",
+      "doi": "10.1038/s41558-018-0315-6"
+    },
+    {
+      "text": "Raymond, C., Matthews, T., & Horton, R. M. (2020). The emergence of heat and humidity too severe for human tolerance. Science Advances, 6(19), eaaw1838.",
+      "url": "https://doi.org/10.1126/sciadv.aaw1838",
+      "doi": "10.1126/sciadv.aaw1838"
+    },
+    {
+      "text": "Richardson, K., Steffen, W., Lucht, W., Bendtsen, J., Cornell, S. E., Donges, J. F., ... & Rockström, J. (2023). Earth beyond six of nine planetary boundaries. Science Advances, 9(37), eadh2458.",
+      "url": "https://doi.org/10.1126/sciadv.adh2458",
+      "doi": "10.1126/sciadv.adh2458"
+    },
+    {
+      "text": "Romanello, M., Napoli, C. D., Green, C., Kennard, H., Lampard, P., Scamman, D., ... & Costello, A. (2023). The 2023 report of the Lancet Countdown on health and climate change. The Lancet, 402(10419), 2346–2394.",
+      "url": "https://doi.org/10.1016/S0140-6736(23)01859-7",
+      "doi": "10.1016/S0140-6736(23)01859-7"
+    },
+    {
+      "text": "Xu, C., Kohler, T. A., Lenton, T. M., Svenning, J. C., & Scheffer, M. (2020). Future of the human climate niche. PNAS, 117(21), 11350–11355.",
+      "url": "https://doi.org/10.1073/pnas.1910114117",
+      "doi": "10.1073/pnas.1910114117"
+    }
+  ]
+}
