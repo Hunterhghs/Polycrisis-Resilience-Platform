@@ -145,9 +145,9 @@ const xmlEsc = esc;
 
 const pageCount = (reports, site) => Math.max(1, Math.ceil(reports.length / site.listing.perPage));
 
-function sitemap(reports, site) {
-  const latest = reports[0]?.dateModified || reports[0]?.datePublished;
-  const archive = Array.from({ length: pageCount(reports, site) }, (_, i) => ({ loc: `${site.siteUrl}${archivePath(i + 1)}`, lastmod: latest, priority: '0.8' }));
+function sitemap(reports, listedReports, site) {
+  const latest = listedReports[0]?.dateModified || listedReports[0]?.datePublished;
+  const archive = Array.from({ length: pageCount(listedReports, site) }, (_, i) => ({ loc: `${site.siteUrl}${archivePath(i + 1)}`, lastmod: latest, priority: '0.8' }));
   const urls = [
     { loc: `${site.siteUrl}/`, lastmod: latest, priority: '1.0' },
     { loc: `${site.siteUrl}${CONCEPT_PATH}`, lastmod: latest, priority: '0.9' },
@@ -287,7 +287,11 @@ async function main() {
   // Standalone files (e.g. briefs linked from the footer) are copied as-is to /files/.
   if (existsSync(FILES_DIR)) await cp(FILES_DIR, path.join(OUT, 'files'), { recursive: true });
 
-  // Report pages (reports are newest-first; "previous" = older)
+  const listedReports = reports.filter((r) => !r.unlisted);
+
+  // Report pages (reports are newest-first; "previous" = older).
+  // Unlisted reports are built and indexed in sitemap.xml, but excluded from
+  // homepage, archive, concept page, feed, catalog, and prev/next navigation.
   for (let i = 0; i < reports.length; i++) {
     const r = reports[i];
     const outDir = path.join('reports', r.slug);
@@ -296,25 +300,29 @@ async function main() {
     if (r.cover) await copyFile(path.join(r.srcDir, r.cover), path.join(OUT, outDir, r.coverFile));
     await write(path.join(outDir, `${r.slug}.bib`), bibtex(r, site));
     await write(path.join(outDir, `${r.slug}.ris`), ris(r, site));
-    await write(path.join(outDir, 'index.html'), reportPage(r, site, { prev: reports[i + 1], next: reports[i - 1] }));
-    console.log(`  built ${r.path}`);
+    const listedIdx = r.unlisted ? -1 : listedReports.indexOf(r);
+    const nav = r.unlisted
+      ? { prev: undefined, next: undefined }
+      : { prev: listedReports[listedIdx + 1], next: listedReports[listedIdx - 1] };
+    await write(path.join(outDir, 'index.html'), reportPage(r, site, nav));
+    console.log(`  built ${r.path}${r.unlisted ? ' (unlisted, indexable)' : ''}`);
   }
 
-  await write('index.html', homePage(reports, site));
-  // Paginated archive of every report: /reports/, /reports/page/2/, ...
-  const pages = pageCount(reports, site);
+  await write('index.html', homePage(listedReports, site));
+  // Paginated archive of listed reports: /reports/, /reports/page/2/, ...
+  const pages = pageCount(listedReports, site);
   for (let p = 1; p <= pages; p++) {
-    await write(path.join(archivePath(p).slice(1), 'index.html'), archivePage(reports, site, { page: p, pages }));
+    await write(path.join(archivePath(p).slice(1), 'index.html'), archivePage(listedReports, site, { page: p, pages }));
   }
-  await write(path.join(CONCEPT_PATH.slice(1), 'index.html'), conceptPage(reports, site));
+  await write(path.join(CONCEPT_PATH.slice(1), 'index.html'), conceptPage(listedReports, site));
   await write('404.html', notFoundPage(site));
-  await write('sitemap.xml', sitemap(reports, site));
-  await write('feed.xml', feed(reports, site));
-  await write('reports.json', catalog(reports, site));
+  await write('sitemap.xml', sitemap(reports, listedReports, site));
+  await write('feed.xml', feed(listedReports, site));
+  await write('reports.json', catalog(listedReports, site));
   await write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site.siteUrl}/sitemap.xml\n`);
   await write('_headers', headers(reports, site));
 
-  console.log(`\n✓ ${reports.length} report(s), ${pages} archive page(s) → dist/ in ${Date.now() - t0} ms (site URL: ${site.siteUrl})`);
+  console.log(`\n✓ ${reports.length} report(s) (${listedReports.length} listed, ${reports.length - listedReports.length} unlisted), ${pages} archive page(s) → dist/ in ${Date.now() - t0} ms (site URL: ${site.siteUrl})`);
 }
 
 main().catch((e) => {

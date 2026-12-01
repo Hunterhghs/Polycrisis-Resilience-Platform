@@ -1,0 +1,179 @@
+{
+  "unlisted": true,
+  "title": "Polycrisis Apocalypse Adaptation: Executive Brief",
+  "subtitle": "Coordinated Systems Engineering for Civilizational Survivability, Continuity, and Recovery Under Compound Global Shocks",
+  "type": "Executive Brief",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "doi": "10.5281/zenodo.24706625",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24706625"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "orcid": "0009-0002-6161-9387",
+      "role": "Founder of H Heuristics"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 5,
+  "language": "en",
+  "description": "An executive brief defining Polycrisis Apocalypse Adaptation: coordinated systems engineering across six civilizational domains to preserve survivability, continuity, and recovery under extreme compound shocks.",
+  "contribution": "Formalizes Polycrisis Apocalypse Adaptation as a proactive, dual-use systems-engineering framework linking survivability (0–90 days), functional continuity (3–24 months), and long-term regeneration under extreme compound shocks.",
+  "themes": [
+    "Systemic Risk",
+    "Civilizational Continuity",
+    "Anticipatory Adaptation",
+    "Modular Infrastructure"
+  ],
+  "keywords": [
+    "Polycrisis Apocalypse Adaptation",
+    "Polycrisis Resilience",
+    "Systemic Risk",
+    "Civilizational Continuity",
+    "Anticipatory Adaptation",
+    "Modular Infrastructure",
+    "Water-Energy-Food Nexus",
+    "H Heuristics"
+  ],
+  "subjects": [
+    "Systemic Risk",
+    "Global Polycrisis",
+    "Infrastructure Resilience",
+    "Public Policy"
+  ],
+  "abstract": [
+    "Polycrisis Apocalypse Adaptation is the coordinated development of human, economic, technological, institutional, environmental, and infrastructural systems to maintain survivability, continuity, and functional capacity under extreme scenarios involving multiple interconnected and potentially civilization-threatening crises.",
+    "Rather than treating civilizational disruption as an inevitable outcome, this 5-page H Heuristics Executive Brief analyzes cross-domain cascade dynamics across climate, ecological, food/water, energy, geopolitical, financial, demographic, and digital systems; introduces a coordinated Six-Pillar Continuity Architecture spanning Survivability (0–90 days), Functional Continuity (3–24 months), and Regeneration (2–10+ years); quantifies critical metropolitan lifeline buffer gaps; establishes maladaptation guardrails against autarky, idle bunkers, emergency capture, and tiered survival; and operationalizes the Polycrisis Continuity Index (PCI) across a phased 2026–2040 roadmap."
+  ],
+  "coreProposition": "Proactive, dual-use systems engineering across six coordinated civilizational domains can reduce extreme-scenario compound loss severity by 60%–70%, converting existential failure cliffs into survivable, recoverable transitions.",
+  "keyFindings": [
+    {
+      "title": "Tightly coupled just-in-time systems amplify compound losses 3x–7x.",
+      "text": "When synchronous breadbasket, maritime chokepoint, energy, and sovereign-debt shocks interact, unadapted centralized architectures fall below the 50% Critical Continuity Floor within 10–14 months."
+    },
+    {
+      "title": "Dual-use modular lifelines deliver daily value while insuring against tail shocks.",
+      "text": "Islandable solar-battery WEF microgrids, 90-day rotating food reserves, offline-first digital/comms stacks, and dual-use regional manufacturing raise baseline living standards in normal times while acting as automatic survival buffers under compound stress."
+    },
+    {
+      "title": "Layered adaptation cuts extreme-scenario functional loss severity by ~68%.",
+      "text": "Closing metropolitan lifeline gaps across food, potable water, microgrid islanding, local essential inputs, and offline civic communications holds societies well above the civilizational continuity floor."
+    },
+    {
+      "title": "Explicit maladaptation guardrails are mandatory.",
+      "text": "Effective adaptation must reject fortress-state autarky, idle stranded bunkers, unchecked emergency powers, and tiered elite survival in favor of open redundancy, universal baseline lifelines, and sunset-governed civic oversight."
+    }
+  ],
+  "bottomLine": "Catastrophic systemic breakdown is not destiny: by operationalizing the Polycrisis Continuity Index (PCI) and investing in dual-use modular redundancy from 2026 to 2040, societies can safeguard human flourishing and civilizational continuity under extreme compound uncertainty.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "The Polycrisis Apocalypse Adaptation Thesis",
+      "description": "Formal definition, limits of conventional single-hazard crisis management, and the dual-use daily-utility principle.",
+      "page": 1
+    },
+    {
+      "number": "02",
+      "title": "Anatomy of Compound Shocks & Non-Linear Cascade Dynamics",
+      "description": "Cross-domain cascade coupling matrix, synchronous breadbasket/chokepoint failures, and the efficiency–fragility trade-off.",
+      "page": 2
+    },
+    {
+      "number": "03",
+      "title": "Six-Pillar Adaptation Architecture & Cross-System Resilience",
+      "description": "Coordinated engineering across six domains spanning Survivability, Continuity, and Regeneration, plus 2nd–4th order spillovers.",
+      "page": 3
+    },
+    {
+      "number": "04",
+      "title": "Vulnerability Baselines, Risk Archetypes & Adaptation Guardrails",
+      "description": "Metropolitan lifeline buffer gaps, layered loss-severity reduction, three exposure archetypes, and four maladaptation guardrails.",
+      "page": 4
+    },
+    {
+      "number": "05",
+      "title": "Phased Implementation Roadmap (2026–2040) & Verified References",
+      "description": "The Polycrisis Continuity Index (PCI), 3-phase execution milestones, and 13 peer-reviewed references.",
+      "page": 5
+    }
+  ],
+  "references": [
+    {
+      "text": "Biggs, R., Schlüter, M., Biggs, D., Bohensky, E. L., BurnSilver, S., Cundill, G., ... & West, P. C. (2012). Toward Principles for Enhancing the Resilience of Ecosystem Services. Annual Review of Environment and Resources, 37, 421–448.",
+      "url": "https://doi.org/10.1146/annurev-environ-051211-123836",
+      "doi": "10.1146/annurev-environ-051211-123836"
+    },
+    {
+      "text": "Centeno, M. A., Nag, M., Patterson, T. S., Shaver, A., & Windawi, A. J. (2015). The Emergence of Global Systemic Risk. Annual Review of Sociology, 41, 65–85.",
+      "url": "https://doi.org/10.1146/annurev-soc-073014-112317",
+      "doi": "10.1146/annurev-soc-073014-112317"
+    },
+    {
+      "text": "Cottrell, R. S., Nash, K. L., Halpern, B. S., Remenyi, T. A., Corney, S. P., Fleming, A., ... & Blanchard, J. L. (2019). Food production shocks across land and sea. Nature Sustainability, 2(2), 130–137.",
+      "url": "https://doi.org/10.1038/s41893-018-0210-1",
+      "doi": "10.1038/s41893-018-0210-1"
+    },
+    {
+      "text": "Denkenberger, D. C., & Pearce, J. M. (2015). Feeding everyone: Solving the food crisis in event of global catastrophes that kill crops or obscure the sun. Futures, 72, 57–68.",
+      "url": "https://doi.org/10.1016/j.futures.2014.11.008",
+      "doi": "10.1016/j.futures.2014.11.008"
+    },
+    {
+      "text": "Folke, C., Carpenter, S. R., Walker, B., Scheffer, M., Chapin, T., & Rockström, J. (2010). Resilience Thinking: Integrating Resilience, Adaptability and Transformability. Ecology and Society, 15(4), 20.",
+      "url": "https://doi.org/10.5751/ES-03610-150420",
+      "doi": "10.5751/ES-03610-150420"
+    },
+    {
+      "text": "Gaupp, F., Hall, J., Hochrainer-Stigler, S., & Dadson, S. (2019). Changing risks of simultaneous global breadbasket failure. Nature Climate Change, 10(1), 54–57.",
+      "url": "https://doi.org/10.1038/s41558-019-0600-z",
+      "doi": "10.1038/s41558-019-0600-z"
+    },
+    {
+      "text": "Helbing, D. (2013). Globally networked risks and how to respond. Nature, 497(7447), 51–59.",
+      "url": "https://doi.org/10.1038/nature12047",
+      "doi": "10.1038/nature12047"
+    },
+    {
+      "text": "Kemp, L., Xu, C., Depledge, J., Ebi, K. L., Gibbins, G., Kohler, T. A., ... & Lenton, T. M. (2022). Climate Endgame: Exploring catastrophic climate change scenarios. PNAS, 119(34), e2108146119.",
+      "url": "https://doi.org/10.1073/pnas.2108146119",
+      "doi": "10.1073/pnas.2108146119"
+    },
+    {
+      "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., & Donges, J. F. (2024). Global polycrisis: the causal mechanisms of crisis entanglement. Global Sustainability, 7, e6.",
+      "url": "https://doi.org/10.1017/sus.2024.1",
+      "doi": "10.1017/sus.2024.1"
+    },
+    {
+      "text": "Puma, M. J., Bose, S., Chon, S. Y., & Cook, B. I. (2015). Assessing the evolving fragility of the global food system. Environmental Research Letters, 10(2), 024007.",
+      "url": "https://doi.org/10.1088/1748-9326/10/2/024007",
+      "doi": "10.1088/1748-9326/10/2/024007"
+    },
+    {
+      "text": "Richardson, K., Steffen, W., Lucht, W., Bendtsen, J., Cornell, S. E., Donges, J. F., ... & Rockström, J. (2023). Earth beyond six of nine planetary boundaries. Science Advances, 9(37), eadh2458.",
+      "url": "https://doi.org/10.1126/sciadv.adh2458",
+      "doi": "10.1126/sciadv.adh2458"
+    },
+    {
+      "text": "Steffen, W., Rockström, J., Richardson, K., Lenton, T. M., Folke, C., Liverman, D., ... & Schellnhuber, H. J. (2018). Trajectories of the Earth System in the Anthropocene. PNAS, 115(33), 8252–8259.",
+      "url": "https://doi.org/10.1073/pnas.1810141115",
+      "doi": "10.1073/pnas.1810141115"
+    },
+    {
+      "text": "Walker, B., Holling, C. S., Carpenter, S. R., & Kinzig, A. (2004). Resilience, Adaptability and Transformability in Social–ecological Systems. Ecology and Society, 9(2), 5.",
+      "url": "https://doi.org/10.5751/ES-00650-090205",
+      "doi": "10.5751/ES-00650-090205"
+    }
+  ]
+}
