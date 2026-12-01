@@ -1,0 +1,175 @@
+{
+  "unlisted": true,
+  "title": "The Polycrisis Apocalypse: Research Brief",
+  "subtitle": "Defining the Upper-Bound Scenario of Compounding Global Crises, Systemic Stress, and Institutional Rupture",
+  "type": "Research Brief",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24710611",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24710611"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "orcid": "0009-0002-6161-9387",
+      "role": "Founder of H Heuristics"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 5,
+  "language": "en",
+  "description": "A 5-page research brief formalizing The Polycrisis Apocalypse as an upper-bound systemic risk boundary across seven interacting global crisis dimensions and institutional repair dynamics.",
+  "contribution": "Establishes a rigorous formal definition of The Polycrisis Apocalypse across seven contributing dimensions and introduces the Systemic Repair-to-Stress Ratio (R/S) to guide preventive risk governance.",
+  "themes": [
+    "Systemic Risk",
+    "Global Polycrisis",
+    "Tipping Points",
+    "Risk Governance"
+  ],
+  "keywords": [
+    "The Polycrisis Apocalypse",
+    "Global Polycrisis",
+    "Polycrisis Resilience",
+    "Systemic Risk",
+    "Institutional Repair",
+    "Tipping Points",
+    "Civilizational Risk",
+    "H Heuristics"
+  ],
+  "subjects": [
+    "Systemic Risk",
+    "Global Polycrisis",
+    "Complex Systems",
+    "Public Policy"
+  ],
+  "abstract": [
+    "The Polycrisis Apocalypse is a theoretical scenario in which multiple interconnected global crises intensify, interact, and compound to produce catastrophic disruptions to human civilization, economic systems, ecological stability, and institutional continuity.",
+    "This 5-page H Heuristics Research Brief formalizes the term as a worst-case analytical boundary rather than an inevitable fate—modeling the race between compound shock arrival rate (S) and institutional repair capacity (R), mapping all seven contributing dimensions (climate destabilization, ecological breakdown, economic destabilization, demographic pressures, geopolitical breakdown, technological disruption, and human survivability threats), establishing four analytical and governance guardrails, and operationalizing the Systemic Repair Ratio (R/S) Dashboard across a preventive 2026–2040 governance roadmap."
+  ],
+  "coreProposition": "Systemic civilizational rupture occurs not from isolated shocks, but when compound multi-domain crises arrive faster than institutions can repair damage (S > R); formalizing this boundary enables preventive governance to keep societies safely in the Resilient Convergence regime (R/S > 1.3).",
+  "keyFindings": [
+    {
+      "title": "The Polycrisis Apocalypse is defined by the stress-accumulation condition S > R.",
+      "text": "When four to seven interacting crisis domains fire concurrently, super-linear feedback loops amplify disruption more than 2.4x relative to isolated shocks, eroding external backstops and pushing cumulative stress past institutional rupture thresholds."
+    },
+    {
+      "title": "Seven interacting dimensions drive upper-bound systemic risk.",
+      "text": "Climate destabilization, ecological breakdown, economic destabilization, demographic pressures, geopolitical breakdown, technological disruption, and human survivability threats operate as mutually reinforcing triggers and amplifiers."
+    },
+    {
+      "title": "The framework is a preventive stress-test boundary, not apocalyptic fatalism.",
+      "text": "Clean economic convergence, modular islandable infrastructure, 90-day strategic buffers, AI/cyber governance, and multilateral parametric finance raise the Repair-to-Stress Ratio (R/S) and steer civilization away from rupture."
+    }
+  ],
+  "bottomLine": "Defining The Polycrisis Apocalypse rigorously turns diffuse anxiety into measurable stress-testing and preventive action—keeping institutional repair ahead of systemic stress throughout the twenty-first century.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "Defining & Establishing The Polycrisis Apocalypse",
+      "description": "Formal definition, distinguishing chronic polycrisis from upper-bound rupture, and scientific rationale for boundary stress-testing.",
+      "page": 1
+    },
+    {
+      "number": "02",
+      "title": "Causal Mechanics: Shock Arrival Rate vs. Institutional Repair",
+      "description": "The S > R stress-accumulation condition, super-linear multi-domain amplification, erosion of external backstops, and critical slowing down.",
+      "page": 2
+    },
+    {
+      "number": "03",
+      "title": "The Seven Contributing Dimensions & Cross-Domain Cascade Map",
+      "description": "Seven-dimension bifurcation architecture and full interaction/early-warning matrix.",
+      "page": 3
+    },
+    {
+      "number": "04",
+      "title": "Historical Precedents, Outcome Spectrum & Analytical Guardrails",
+      "description": "Planetary tight coupling vs. historical collapses, R/S outcome spectrum, preventive off-ramps, and four governance guardrails.",
+      "page": 4
+    },
+    {
+      "number": "05",
+      "title": "Preventive Risk Governance, Roadmap (2026–2040) & References",
+      "description": "Systemic Repair Ratio (R/S) Dashboard, 3-phase governance roadmap, concluding synthesis, and 13 peer-reviewed references.",
+      "page": 5
+    }
+  ],
+  "references": [
+    {
+      "text": "Centeno, M. A., Nag, M., Patterson, T. S., Shaver, A., & Windawi, A. J. (2015). The Emergence of Global Systemic Risk. Annual Review of Sociology, 41, 65–85.",
+      "url": "https://doi.org/10.1146/annurev-soc-073014-112317",
+      "doi": "10.1146/annurev-soc-073014-112317"
+    },
+    {
+      "text": "Cottrell, R. S., Nash, K. L., Halpern, B. S., Remenyi, T. A., Corney, S. P., Fleming, A., ... & Blanchard, J. L. (2019). Food production shocks across land and sea. Nature Sustainability, 2(2), 130–137.",
+      "url": "https://doi.org/10.1038/s41893-018-0210-1",
+      "doi": "10.1038/s41893-018-0210-1"
+    },
+    {
+      "text": "Folke, C., Carpenter, S. R., Walker, B., Scheffer, M., Chapin, T., & Rockström, J. (2010). Resilience Thinking: Integrating Resilience, Adaptability and Transformability. Ecology and Society, 15(4), 20.",
+      "url": "https://doi.org/10.5751/ES-03610-150420",
+      "doi": "10.5751/ES-03610-150420"
+    },
+    {
+      "text": "Gaupp, F., Hall, J., Hochrainer-Stigler, S., & Dadson, S. (2019). Changing risks of simultaneous global breadbasket failure. Nature Climate Change, 10(1), 54–57.",
+      "url": "https://doi.org/10.1038/s41558-019-0600-z",
+      "doi": "10.1038/s41558-019-0600-z"
+    },
+    {
+      "text": "Helbing, D. (2013). Globally networked risks and how to respond. Nature, 497(7447), 51–59.",
+      "url": "https://doi.org/10.1038/nature12047",
+      "doi": "10.1038/nature12047"
+    },
+    {
+      "text": "Kemp, L., Xu, C., Depledge, J., Ebi, K. L., Gibbins, G., Kohler, T. A., ... & Lenton, T. M. (2022). Climate Endgame: Exploring catastrophic climate change scenarios. PNAS, 119(34), e2108146119.",
+      "url": "https://doi.org/10.1073/pnas.2108146119",
+      "doi": "10.1073/pnas.2108146119"
+    },
+    {
+      "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., & Donges, J. F. (2024). Global polycrisis: the causal mechanisms of crisis entanglement. Global Sustainability, 7, e6.",
+      "url": "https://doi.org/10.1017/sus.2024.1",
+      "doi": "10.1017/sus.2024.1"
+    },
+    {
+      "text": "Lenton, T. M., Rockström, J., Gaffney, O., Rahmstorf, S., Richardson, K., Steffen, W., & Schellnhuber, H. J. (2019). Climate tipping points — too risky to bet against. Nature, 575(7784), 592–595.",
+      "url": "https://doi.org/10.1038/d41586-019-03595-0",
+      "doi": "10.1038/d41586-019-03595-0"
+    },
+    {
+      "text": "Ord, T. (2020). The Precipice: Existential Risk and the Future of Humanity. Hachette Books. ISBN 978-0316484916.",
+      "url": "",
+      "doi": ""
+    },
+    {
+      "text": "Puma, M. J., Bose, S., Chon, S. Y., & Cook, B. I. (2015). Assessing the evolving fragility of the global food system. Environmental Research Letters, 10(2), 024007.",
+      "url": "https://doi.org/10.1088/1748-9326/10/2/024007",
+      "doi": "10.1088/1748-9326/10/2/024007"
+    },
+    {
+      "text": "Richardson, K., Steffen, W., Lucht, W., Bendtsen, J., Cornell, S. E., Donges, J. F., ... & Rockström, J. (2023). Earth beyond six of nine planetary boundaries. Science Advances, 9(37), eadh2458.",
+      "url": "https://doi.org/10.1126/sciadv.adh2458",
+      "doi": "10.1126/sciadv.adh2458"
+    },
+    {
+      "text": "Scheffer, M., Bascompte, J., Brock, W. A., Brovkin, V., Carpenter, S. R., Dakos, V., ... & Sugihara, G. (2009). Early-warning signals for critical transitions. Nature, 461(7260), 53–59.",
+      "url": "https://doi.org/10.1038/nature08227",
+      "doi": "10.1038/nature08227"
+    },
+    {
+      "text": "Steffen, W., Rockström, J., Richardson, K., Lenton, T. M., Folke, C., Liverman, D., ... & Schellnhuber, H. J. (2018). Trajectories of the Earth System in the Anthropocene. PNAS, 115(33), 8252–8259.",
+      "url": "https://doi.org/10.1073/pnas.1810141115",
+      "doi": "10.1073/pnas.1810141115"
+    }
+  ]
+}
