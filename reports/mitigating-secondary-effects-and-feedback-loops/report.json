@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-18",
   "dateModified": "2026-11-18",
-  "doi": "10.6084/m9.figshare.35044630",
+  "doi": "10.5281/zenodo.24708052",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35044630"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708052"
   },
   "authors": [
     {
@@ -171,19 +171,19 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.6084/m9.figshare.35043985.",
-      "doi": "10.6084/m9.figshare.35043985",
-      "url": "https://doi.org/10.6084/m9.figshare.35043985"
+      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.5281/zenodo.24708202.",
+      "doi": "10.5281/zenodo.24708202",
+      "url": "https://doi.org/10.5281/zenodo.24708202"
     },
     {
-      "text": "Hughes, H. (2026). The Climate–Pollution Feedback Loop. H Heuristics Polycrisis Resilience Series (HH-2026-70). doi:10.6084/m9.figshare.35044570.",
-      "doi": "10.6084/m9.figshare.35044570",
-      "url": "https://doi.org/10.6084/m9.figshare.35044570"
+      "text": "Hughes, H. (2026). The Climate–Pollution Feedback Loop. H Heuristics Polycrisis Resilience Series (HH-2026-70). doi:10.5281/zenodo.24707975.",
+      "doi": "10.5281/zenodo.24707975",
+      "url": "https://doi.org/10.5281/zenodo.24707975"
     },
     {
-      "text": "Hughes, H. (2026). Polycrisis Resilience – Global Warming in the Global South. H Heuristics Polycrisis Resilience Series (HH-2026-71). doi:10.6084/m9.figshare.35044582.",
-      "doi": "10.6084/m9.figshare.35044582",
-      "url": "https://doi.org/10.6084/m9.figshare.35044582"
+      "text": "Hughes, H. (2026). Polycrisis Resilience – Global Warming in the Global South. H Heuristics Polycrisis Resilience Series (HH-2026-71). doi:10.5281/zenodo.24708120.",
+      "doi": "10.5281/zenodo.24708120",
+      "url": "https://doi.org/10.5281/zenodo.24708120"
     },
     {
       "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., & Donges, J. F. (2024). Global polycrisis: the causal mechanisms of crisis entanglement. Global Sustainability, 7, e6."
@@ -231,14 +231,14 @@
       "text": "Food and Agriculture Organization (FAO). (2024). The State of Food Security and Nutrition in the World: Climate Shocks & Supply Cascades. Rome: FAO."
     },
     {
-      "text": "Hughes, H. (2026). Artificial Intelligence and Polycrisis Resilience: Emerging Technologies and the Future of Global Risk Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-73). doi:10.6084/m9.figshare.35044666.",
-      "doi": "10.6084/m9.figshare.35044666",
-      "url": "https://doi.org/10.6084/m9.figshare.35044666"
+      "text": "Hughes, H. (2026). Artificial Intelligence and Polycrisis Resilience: Emerging Technologies and the Future of Global Risk Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-73). doi:10.5281/zenodo.24707957.",
+      "doi": "10.5281/zenodo.24707957",
+      "url": "https://doi.org/10.5281/zenodo.24707957"
     },
     {
-      "text": "Hughes, H. (2026). Optimizing Humanity's Outlook in an Age of Polycrisis: Development Pathways for Reducing Global Vulnerability Through 2100. H Heuristics Polycrisis Resilience Series (HH-2026-74). doi:10.6084/m9.figshare.35044732.",
-      "doi": "10.6084/m9.figshare.35044732",
-      "url": "https://doi.org/10.6084/m9.figshare.35044732"
+      "text": "Hughes, H. (2026). Optimizing Humanity's Outlook in an Age of Polycrisis: Development Pathways for Reducing Global Vulnerability Through 2100. H Heuristics Polycrisis Resilience Series (HH-2026-74). doi:10.5281/zenodo.24708056.",
+      "doi": "10.5281/zenodo.24708056",
+      "url": "https://doi.org/10.5281/zenodo.24708056"
     },
     {
       "text": "EM-DAT / CRED. (2025). The International Disaster Database: Compound Hazard Losses and Economic Cascades (1980–2024). Brussels: UCLouvain."
@@ -250,9 +250,9 @@
       "text": "International Monetary Fund (IMF). (2024). Debt Sustainability Frameworks, State-Contingent Debt Clauses, and Climate Resilience. Washington, DC: IMF."
     },
     {
-      "text": "Hughes, H. (2026). The Economics of Optimizing Humanity's Outlook: The Global Returns to Development, Prevention and Resilience Investment. H Heuristics Polycrisis Resilience Series (HH-2026-83). doi:10.6084/m9.figshare.35051644.",
-      "doi": "10.6084/m9.figshare.35051644",
-      "url": "https://doi.org/10.6084/m9.figshare.35051644"
+      "text": "Hughes, H. (2026). The Economics of Optimizing Humanity's Outlook: The Global Returns to Development, Prevention and Resilience Investment. H Heuristics Polycrisis Resilience Series (HH-2026-83). doi:10.5281/zenodo.24707989.",
+      "doi": "10.5281/zenodo.24707989",
+      "url": "https://doi.org/10.5281/zenodo.24707989"
     }
   ]
 }

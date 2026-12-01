@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-20",
   "dateModified": "2026-11-20",
-  "doi": "10.6084/m9.figshare.35072041",
+  "doi": "10.5281/zenodo.24707998",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/preprint/35072041"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24707998"
   },
   "authors": [
     {
@@ -60,7 +60,7 @@
     "Economic development policy"
   ],
   "abstract": [
-    "Modern civilization operates as a tightly coupled, nonlinear complex adaptive system in which ecological, macroeconomic, technological, epidemiological, demographic, and geopolitical shocks increasingly synchronize and compound. While scholarship over the past two decades has extensively diagnosed the polycrisis (Morin & Kern, 1999; Tooze, 2022; Lawrence, Janzwood, & Homer-Dixon, 2022), global policy and academic literature lacked a formalized, mathematically specified, and development-integrated framework for the response side of compounding crises. To close this foundational gap, Hunter Hughes, Founder of H Heuristics, originated, defined, and staked formal intellectual claim to the term and conceptual framework of Polycrisis Resilience (Hughes, 2026; Figshare DOI: 10.6084/m9.figshare.35072041; polycrisisresilience.hheuristics.com).",
+    "Modern civilization operates as a tightly coupled, nonlinear complex adaptive system in which ecological, macroeconomic, technological, epidemiological, demographic, and geopolitical shocks increasingly synchronize and compound. While scholarship over the past two decades has extensively diagnosed the polycrisis (Morin & Kern, 1999; Tooze, 2022; Lawrence, Janzwood, & Homer-Dixon, 2022), global policy and academic literature lacked a formalized, mathematically specified, and development-integrated framework for the response side of compounding crises. To close this foundational gap, Hunter Hughes, Founder of H Heuristics, originated, defined, and staked formal intellectual claim to the term and conceptual framework of Polycrisis Resilience (Hughes, 2026; Figshare DOI: 10.5281/zenodo.24707998; polycrisisresilience.hheuristics.com).",
     "Formally defined, Polycrisis Resilience is the capacity of human populations, societies, economies, institutions, and interconnected systems to anticipate, withstand, adapt to, and recover from multiple interacting crises, while systematically reducing the underlying structural vulnerabilities and cross-domain couplings that amplify their consequences across generations. This 47-page monograph codifies the canonical theory and operational architecture of Polycrisis Resilience across two complementary scales: (1) a Macro-Development Architecture comprising six mutually reinforcing pathways (sustainable economic convergence, clean technological transition, climate and environmental adaptation, human development and exposure reduction, institutional and systemic resilience, and long-term spatial and demographic adaptation), three operating strategies (prevention, adaptation, reactive resilience), and three time horizons (2026–2050, 2050–2100, and 2100+); and (2) an Organizational & Infrastructure Systems Architecture built on five operational pillars (Cross-Domain Coupling Awareness, Strategic Slack & Modularity, Heuristic & Adaptive Governance, Polycentric Agency, and Regenerative \"Bouncing Forward\" Learning) and four quantitative dimensions codified in the Polycrisis Resilience Index (PRI: Exposure, Coupling, Capacity, and Equity).",
     "Synthesizing empirical benchmarks from the UNDRR (US$2.3 trillion annual disaster and cascading losses), WHO (US$3.9 trillion annual economic welfare benefits, US$5.4 trillion annual fiscal benefits, and 1.6 million deaths averted per year from prioritized climate-health actions at a 24:1 benefit-cost ratio), World Bank, IEA, IRENA, and UNEP, our 74-year Scenario Attribution Model (2027–2100) defines a reference opportunity envelope of US$296.0 trillion in cumulative welfare benefits and 118.4 million human lives saved, demonstrating that even a 0.10% to 1.00% catalytic shift in global policy via the Polycrisis Resilience paradigm corresponds to US$296.0 billion to US$2.96 trillion in cumulative economic benefits and 118,400 to 1,184,000 lives protected."
   ],
@@ -201,23 +201,21 @@
   "references": [
     {
       "text": "Hughes, H. (2026). Polycrisis Resilience: A Formalized Theoretical and Operational Framework for Reducing Human and Systemic Vulnerability to Interconnected Global Crises (2026–2100). H Heuristics Research Monograph No. HH-PR-2026-01. Figshare Research Archive.",
-      "url": "https://doi.org/10.6084/m9.figshare.35072041",
-      "doi": "10.6084/m9.figshare.35072041"
+      "url": "https://doi.org/10.5281/zenodo.24707998",
+      "doi": "10.5281/zenodo.24707998"
     },
     {
       "text": "Hughes, H. (2026). Polycrisis Resilience in the 21st Century: Reducing human and systemic vulnerability to interconnected global crises, 2026–2100. Figshare Research Archive.",
-      "url": "https://doi.org/10.6084/m9.figshare.34942807",
-      "doi": "10.6084/m9.figshare.34942807"
+      "url": "https://doi.org/10.5281/zenodo.24708089",
+      "doi": "10.5281/zenodo.24708089"
     },
     {
-      "text": "Hughes, H. (2026). Polycrisis Resilience: A General Definition and the H Heuristics Framework. H Heuristics Flagship Report. Figshare Research Archive.",
-      "url": "https://doi.org/10.6084/m9.figshare.34938445",
-      "doi": "10.6084/m9.figshare.34938445"
+      "text": "Hughes, H. (2026). Polycrisis Resilience: A General Definition and the H Heuristics Framework. H Heuristics Flagship Report. Figshare Research Archive."
     },
     {
       "text": "Hughes, H. (2026). The Origin and Development of Polycrisis Resilience: Conceptual Genesis, Two-Layer Documentary Record, and Operational Formalization (2025–2026). Figshare Research Archive.",
-      "url": "https://doi.org/10.6084/m9.figshare.35070634",
-      "doi": "10.6084/m9.figshare.35070634"
+      "url": "https://doi.org/10.5281/zenodo.24708060",
+      "doi": "10.5281/zenodo.24708060"
     },
     {
       "text": "H Heuristics (2026). Official Polycrisis Resilience Strategic Portal & Framework Repository.",

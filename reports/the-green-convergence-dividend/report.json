@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-18",
   "dateModified": "2026-11-18",
-  "doi": "10.6084/m9.figshare.35055298",
+  "doi": "10.5281/zenodo.24708190",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35055298"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708190"
   },
   "authors": [
     {
@@ -150,24 +150,24 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.6084/m9.figshare.35043985.",
-      "doi": "10.6084/m9.figshare.35043985",
-      "url": "https://doi.org/10.6084/m9.figshare.35043985"
+      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.5281/zenodo.24708202.",
+      "doi": "10.5281/zenodo.24708202",
+      "url": "https://doi.org/10.5281/zenodo.24708202"
     },
     {
-      "text": "Hughes, H. (2026). The Foundations of Polycrisis Resilience: Defining Resilience in an Era of Interconnected Global Risks. H Heuristics Polycrisis Resilience Series (HH-2026-62). doi:10.6084/m9.figshare.35044018.",
-      "doi": "10.6084/m9.figshare.35044018",
-      "url": "https://doi.org/10.6084/m9.figshare.35044018"
+      "text": "Hughes, H. (2026). The Foundations of Polycrisis Resilience: Defining Resilience in an Era of Interconnected Global Risks. H Heuristics Polycrisis Resilience Series (HH-2026-62). doi:10.5281/zenodo.24708016.",
+      "doi": "10.5281/zenodo.24708016",
+      "url": "https://doi.org/10.5281/zenodo.24708016"
     },
     {
-      "text": "Hughes, H. (2026). The Convergence Dividend: Multidimensional Returns to Preventive Development and Polycrisis Resilience. H Heuristics Polycrisis Resilience Series (HH-2026-85). doi:10.6084/m9.figshare.35051995.",
-      "doi": "10.6084/m9.figshare.35051995",
-      "url": "https://doi.org/10.6084/m9.figshare.35051995"
+      "text": "Hughes, H. (2026). The Convergence Dividend: Multidimensional Returns to Preventive Development and Polycrisis Resilience. H Heuristics Polycrisis Resilience Series (HH-2026-85). doi:10.5281/zenodo.24708186.",
+      "doi": "10.5281/zenodo.24708186",
+      "url": "https://doi.org/10.5281/zenodo.24708186"
     },
     {
-      "text": "Hughes, H. (2026). Technology Diffusion and Polycrisis Resilience: Accelerating the Adoption of Technologies That Reduce Global Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-66). doi:10.6084/m9.figshare.35044165.",
-      "doi": "10.6084/m9.figshare.35044165",
-      "url": "https://doi.org/10.6084/m9.figshare.35044165"
+      "text": "Hughes, H. (2026). Technology Diffusion and Polycrisis Resilience: Accelerating the Adoption of Technologies That Reduce Global Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-66). doi:10.5281/zenodo.24708164.",
+      "doi": "10.5281/zenodo.24708164",
+      "url": "https://doi.org/10.5281/zenodo.24708164"
     },
     {
       "text": "International Energy Agency (IEA) (2025). World Energy Outlook 2025. Paris: IEA."

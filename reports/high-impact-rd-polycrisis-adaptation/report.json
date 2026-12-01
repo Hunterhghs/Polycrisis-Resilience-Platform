@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-22",
   "dateModified": "2026-11-22",
-  "doi": "10.6084/m9.figshare.35085553",
+  "doi": "10.5281/zenodo.24708044",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/preprint/35085553"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708044"
   },
   "authors": [
     {
@@ -81,23 +81,113 @@
   ],
   "bottomLine": "Sequencing rapid break-point sprints (12-month Clean Cooking Sprint, offline edge AI, parametric triggers) in 2027–2029 ahead of structural WEF meshes and regional bio-manufacturing in 2030–2050 protects human convergence before mid-century peak stress.",
   "contents": [
-    { "number": "1", "title": "Overview: Why Polycrisis Adaptation Requires a New R&D Paradigm", "description": "Five prioritization criteria and cross-system framing.", "page": 5 },
-    { "number": "2", "title": "Tier 1 Priority: Clean Cooking, e-Cooking, and Distributed Bio-Economy Transitions", "description": "DC microgrid e-cooking, biochar loops, and PAYGO telemetry.", "page": 7 },
-    { "number": "3", "title": "Tier 1 Priority: Distributed Clean Power, Microgrids, and Productive-Use Electrification", "description": "Mini-grid economics, anchor loads, and weak-grid integration.", "page": 9 },
-    { "number": "4", "title": "Tier 1 Priority: Climate-Resilient Agriculture, Seed Systems, and Post-Harvest Buffers", "description": "Multi-stress genetics, solar drip, and hermetic storage.", "page": 11 },
-    { "number": "5", "title": "Decentralized Water-Energy-Food (WEF) Meshes and Bio-System Resilience", "description": "Agrivoltaics, solar desalination, and aquifer-quota safeguards.", "page": 13 },
-    { "number": "6", "title": "Climate-Resilient Infrastructure, Passive Cooling, and Vernacular Materials", "description": "Radiative coatings, bio-PCMs, and sponge-city retrofits.", "page": 15 },
-    { "number": "7", "title": "Coupled Risk Modeling, Multi-Shock Stress Testing, and Non-Linear Cascades", "description": "Network contagion graphs and open-source sovereign toolkits.", "page": 17 },
-    { "number": "8", "title": "Parametric Polycrisis Financial Triggers and Anticipatory Early Warning", "description": "Composite triggers, basis-risk reduction, and CRDC clauses.", "page": 18 },
-    { "number": "9", "title": "Public Health Systems, Heat-Health Adaptation, and Immunological Baselines", "description": "Wet-bulb thresholds, SDD cold chains, and morbidity compression.", "page": 20 },
-    { "number": "10", "title": "Frugal Offline-First Edge AI and Digital Public Infrastructure (DPI)", "description": "Quantized offline triage, agronomic vision, and open DPI APIs.", "page": 22 },
-    { "number": "11", "title": "Antifragile Dual-Use Regional Manufacturing and Supply-Chain Localization", "description": "Modular LFP/power electronics, bio-pharma, and spare-parts pools.", "page": 24 },
-    { "number": "12", "title": "Intersectional Engineering: Measuring the Cross-System Spillover Coefficient", "description": "2nd-, 3rd-, and 4th-order benefit accounting formula.", "page": 25 },
-    { "number": "13", "title": "Maladaptation Screening Protocols and Avoiding Second-Order Traps", "description": "Four-gate screening against five recurring traps.", "page": 27 },
-    { "number": "14", "title": "R&D Financing Architectures: Blended Capital, Advance Market Commitments, and Telemetry", "description": "dMRV credits, FX-hedged pools, and South-South patent pools.", "page": 28 },
-    { "number": "15", "title": "Adaptive Governance, Institutional Co-Design, and Epistemic Plurality", "description": "Local knowledge as evidence, regulatory sandboxes, repair ecosystems.", "page": 29 },
-    { "number": "16", "title": "Benchmarking R&D Outcomes Against Century Pathways (2027–2050)", "description": "Closing the 143B person-year basic-service gap.", "page": 31 },
-    { "number": "17", "title": "Phased R&D Implementation Roadmap and Portfolio Sequencing, 2027–2050", "description": "Four-phase milestones from 2027 sprints to 2050 consolidation.", "page": 33 },
-    { "number": "18", "title": "Technical Appendix: R&D Prioritization Rubric, Hypotheses, and Action Matrix", "description": "Scoring table, R1–R6 hypotheses, and actor matrix.", "page": 34 }
+    {
+      "number": "1",
+      "title": "Overview: Why Polycrisis Adaptation Requires a New R&D Paradigm",
+      "description": "Five prioritization criteria and cross-system framing.",
+      "page": 5
+    },
+    {
+      "number": "2",
+      "title": "Tier 1 Priority: Clean Cooking, e-Cooking, and Distributed Bio-Economy Transitions",
+      "description": "DC microgrid e-cooking, biochar loops, and PAYGO telemetry.",
+      "page": 7
+    },
+    {
+      "number": "3",
+      "title": "Tier 1 Priority: Distributed Clean Power, Microgrids, and Productive-Use Electrification",
+      "description": "Mini-grid economics, anchor loads, and weak-grid integration.",
+      "page": 9
+    },
+    {
+      "number": "4",
+      "title": "Tier 1 Priority: Climate-Resilient Agriculture, Seed Systems, and Post-Harvest Buffers",
+      "description": "Multi-stress genetics, solar drip, and hermetic storage.",
+      "page": 11
+    },
+    {
+      "number": "5",
+      "title": "Decentralized Water-Energy-Food (WEF) Meshes and Bio-System Resilience",
+      "description": "Agrivoltaics, solar desalination, and aquifer-quota safeguards.",
+      "page": 13
+    },
+    {
+      "number": "6",
+      "title": "Climate-Resilient Infrastructure, Passive Cooling, and Vernacular Materials",
+      "description": "Radiative coatings, bio-PCMs, and sponge-city retrofits.",
+      "page": 15
+    },
+    {
+      "number": "7",
+      "title": "Coupled Risk Modeling, Multi-Shock Stress Testing, and Non-Linear Cascades",
+      "description": "Network contagion graphs and open-source sovereign toolkits.",
+      "page": 17
+    },
+    {
+      "number": "8",
+      "title": "Parametric Polycrisis Financial Triggers and Anticipatory Early Warning",
+      "description": "Composite triggers, basis-risk reduction, and CRDC clauses.",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Public Health Systems, Heat-Health Adaptation, and Immunological Baselines",
+      "description": "Wet-bulb thresholds, SDD cold chains, and morbidity compression.",
+      "page": 20
+    },
+    {
+      "number": "10",
+      "title": "Frugal Offline-First Edge AI and Digital Public Infrastructure (DPI)",
+      "description": "Quantized offline triage, agronomic vision, and open DPI APIs.",
+      "page": 22
+    },
+    {
+      "number": "11",
+      "title": "Antifragile Dual-Use Regional Manufacturing and Supply-Chain Localization",
+      "description": "Modular LFP/power electronics, bio-pharma, and spare-parts pools.",
+      "page": 24
+    },
+    {
+      "number": "12",
+      "title": "Intersectional Engineering: Measuring the Cross-System Spillover Coefficient",
+      "description": "2nd-, 3rd-, and 4th-order benefit accounting formula.",
+      "page": 25
+    },
+    {
+      "number": "13",
+      "title": "Maladaptation Screening Protocols and Avoiding Second-Order Traps",
+      "description": "Four-gate screening against five recurring traps.",
+      "page": 27
+    },
+    {
+      "number": "14",
+      "title": "R&D Financing Architectures: Blended Capital, Advance Market Commitments, and Telemetry",
+      "description": "dMRV credits, FX-hedged pools, and South-South patent pools.",
+      "page": 28
+    },
+    {
+      "number": "15",
+      "title": "Adaptive Governance, Institutional Co-Design, and Epistemic Plurality",
+      "description": "Local knowledge as evidence, regulatory sandboxes, repair ecosystems.",
+      "page": 29
+    },
+    {
+      "number": "16",
+      "title": "Benchmarking R&D Outcomes Against Century Pathways (2027–2050)",
+      "description": "Closing the 143B person-year basic-service gap.",
+      "page": 31
+    },
+    {
+      "number": "17",
+      "title": "Phased R&D Implementation Roadmap and Portfolio Sequencing, 2027–2050",
+      "description": "Four-phase milestones from 2027 sprints to 2050 consolidation.",
+      "page": 33
+    },
+    {
+      "number": "18",
+      "title": "Technical Appendix: R&D Prioritization Rubric, Hypotheses, and Action Matrix",
+      "description": "Scoring table, R1–R6 hypotheses, and actor matrix.",
+      "page": 34
+    }
   ]
 }

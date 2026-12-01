@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-18",
   "dateModified": "2026-11-18",
-  "doi": "10.6084/m9.figshare.35044570",
+  "doi": "10.5281/zenodo.24707975",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35044570"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24707975"
   },
   "authors": [
     {
@@ -159,24 +159,24 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.6084/m9.figshare.35043985.",
-      "doi": "10.6084/m9.figshare.35043985",
-      "url": "https://doi.org/10.6084/m9.figshare.35043985"
+      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.5281/zenodo.24708202.",
+      "doi": "10.5281/zenodo.24708202",
+      "url": "https://doi.org/10.5281/zenodo.24708202"
     },
     {
-      "text": "Hughes, H. (2026). The Environmental Foundations of Polycrisis Resilience: Climate Adaptation, Pollution Reduction and Human Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-63). doi:10.6084/m9.figshare.35044063.",
-      "doi": "10.6084/m9.figshare.35044063",
-      "url": "https://doi.org/10.6084/m9.figshare.35044063"
+      "text": "Hughes, H. (2026). The Environmental Foundations of Polycrisis Resilience: Climate Adaptation, Pollution Reduction and Human Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-63). doi:10.5281/zenodo.24707993.",
+      "doi": "10.5281/zenodo.24707993",
+      "url": "https://doi.org/10.5281/zenodo.24707993"
     },
     {
-      "text": "Hughes, H. (2026). The Climate-Pollution Convergence: Interconnected Environmental Risks and the Future of Human Exposure. H Heuristics Polycrisis Resilience Series (HH-2026-64). doi:10.6084/m9.figshare.35044117.",
-      "doi": "10.6084/m9.figshare.35044117",
-      "url": "https://doi.org/10.6084/m9.figshare.35044117"
+      "text": "Hughes, H. (2026). The Climate-Pollution Convergence: Interconnected Environmental Risks and the Future of Human Exposure. H Heuristics Polycrisis Resilience Series (HH-2026-64). doi:10.5281/zenodo.24707971.",
+      "doi": "10.5281/zenodo.24707971",
+      "url": "https://doi.org/10.5281/zenodo.24707971"
     },
     {
-      "text": "Hughes, H. (2026). Polycrisis Resilience While Conditions Worsen Over Centuries. H Heuristics Polycrisis Resilience Series (HH-2026-69). doi:10.6084/m9.figshare.35044537.",
-      "doi": "10.6084/m9.figshare.35044537",
-      "url": "https://doi.org/10.6084/m9.figshare.35044537"
+      "text": "Hughes, H. (2026). Polycrisis Resilience While Conditions Worsen Over Centuries. H Heuristics Polycrisis Resilience Series (HH-2026-69). doi:10.5281/zenodo.24708132.",
+      "doi": "10.5281/zenodo.24708132",
+      "url": "https://doi.org/10.5281/zenodo.24708132"
     },
     {
       "text": "Intergovernmental Panel on Climate Change (IPCC) (2023). Sixth Assessment Report (AR6): Synthesis Report. Geneva: IPCC."

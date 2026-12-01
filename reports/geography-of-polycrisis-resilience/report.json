@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-18",
   "dateModified": "2026-11-18",
-  "doi": "10.6084/m9.figshare.35044510",
+  "doi": "10.5281/zenodo.24708028",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35044510"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708028"
   },
   "authors": [
     {
@@ -159,14 +159,14 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.6084/m9.figshare.35043985.",
-      "doi": "10.6084/m9.figshare.35043985",
-      "url": "https://doi.org/10.6084/m9.figshare.35043985"
+      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.5281/zenodo.24708202.",
+      "doi": "10.5281/zenodo.24708202",
+      "url": "https://doi.org/10.5281/zenodo.24708202"
     },
     {
-      "text": "Hughes, H. (2026). Polycrisis Resilience: Human Exposure—Understanding and Reducing Human Exposure to Interconnected Global Risks. H Heuristics Polycrisis Resilience Series (HH-2026-67). doi:10.6084/m9.figshare.35044447.",
-      "doi": "10.6084/m9.figshare.35044447",
-      "url": "https://doi.org/10.6084/m9.figshare.35044447"
+      "text": "Hughes, H. (2026). Polycrisis Resilience: Human Exposure—Understanding and Reducing Human Exposure to Interconnected Global Risks. H Heuristics Polycrisis Resilience Series (HH-2026-67). doi:10.5281/zenodo.24708122.",
+      "doi": "10.5281/zenodo.24708122",
+      "url": "https://doi.org/10.5281/zenodo.24708122"
     },
     {
       "text": "United Nations Department of Economic and Social Affairs (UN DESA) (2024). World Population Prospects 2024. New York: United Nations."

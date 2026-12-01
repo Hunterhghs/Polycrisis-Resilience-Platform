@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-18",
   "dateModified": "2026-11-18",
-  "doi": "10.6084/m9.figshare.35044666",
+  "doi": "10.5281/zenodo.24707957",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35044666"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24707957"
   },
   "authors": [
     {
@@ -171,19 +171,19 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.6084/m9.figshare.35043985.",
-      "doi": "10.6084/m9.figshare.35043985",
-      "url": "https://doi.org/10.6084/m9.figshare.35043985"
+      "text": "Hughes, H. (2026). The Theory of Polycrisis Resilience: Toward a Unified Framework for Human and Systemic Vulnerability Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-61). doi:10.5281/zenodo.24708202.",
+      "doi": "10.5281/zenodo.24708202",
+      "url": "https://doi.org/10.5281/zenodo.24708202"
     },
     {
-      "text": "Hughes, H. (2026). Technology Diffusion and Polycrisis Resilience: Accelerating the Adoption of Technologies That Reduce Global Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-66). doi:10.6084/m9.figshare.35044165.",
-      "doi": "10.6084/m9.figshare.35044165",
-      "url": "https://doi.org/10.6084/m9.figshare.35044165"
+      "text": "Hughes, H. (2026). Technology Diffusion and Polycrisis Resilience: Accelerating the Adoption of Technologies That Reduce Global Vulnerability. H Heuristics Polycrisis Resilience Series (HH-2026-66). doi:10.5281/zenodo.24708164.",
+      "doi": "10.5281/zenodo.24708164",
+      "url": "https://doi.org/10.5281/zenodo.24708164"
     },
     {
-      "text": "Hughes, H. (2026). Mitigating Secondary Effects and Feedback Loops. H Heuristics Polycrisis Resilience Series (HH-2026-72). doi:10.6084/m9.figshare.35044630.",
-      "doi": "10.6084/m9.figshare.35044630",
-      "url": "https://doi.org/10.6084/m9.figshare.35044630"
+      "text": "Hughes, H. (2026). Mitigating Secondary Effects and Feedback Loops. H Heuristics Polycrisis Resilience Series (HH-2026-72). doi:10.5281/zenodo.24708052.",
+      "doi": "10.5281/zenodo.24708052",
+      "url": "https://doi.org/10.5281/zenodo.24708052"
     },
     {
       "text": "UNCTAD (2025). Technology and Innovation Report 2025: Inclusive Artificial Intelligence and Green Technologies for Development. Geneva: United Nations."
@@ -234,14 +234,14 @@
       "text": "Oxford Insights. (2024). Government AI Readiness Index 2024: Global South Diagnostics. London: Oxford Insights."
     },
     {
-      "text": "Hughes, H. (2026). Sustainable Convergence and Polycrisis Resilience: Integrating Economic Development, Environmental Sustainability and Systemic Risk Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-77). doi:10.6084/m9.figshare.35045068.",
-      "doi": "10.6084/m9.figshare.35045068",
-      "url": "https://doi.org/10.6084/m9.figshare.35045068"
+      "text": "Hughes, H. (2026). Sustainable Convergence and Polycrisis Resilience: Integrating Economic Development, Environmental Sustainability and Systemic Risk Reduction. H Heuristics Polycrisis Resilience Series (HH-2026-77). doi:10.5281/zenodo.24708160.",
+      "doi": "10.5281/zenodo.24708160",
+      "url": "https://doi.org/10.5281/zenodo.24708160"
     },
     {
-      "text": "Hughes, H. (2026). Optimizing Humanity's Outlook in an Age of Polycrisis: Development Pathways for Reducing Global Vulnerability Through 2100. H Heuristics Polycrisis Resilience Series (HH-2026-74). doi:10.6084/m9.figshare.35044732.",
-      "doi": "10.6084/m9.figshare.35044732",
-      "url": "https://doi.org/10.6084/m9.figshare.35044732"
+      "text": "Hughes, H. (2026). Optimizing Humanity's Outlook in an Age of Polycrisis: Development Pathways for Reducing Global Vulnerability Through 2100. H Heuristics Polycrisis Resilience Series (HH-2026-74). doi:10.5281/zenodo.24708056.",
+      "doi": "10.5281/zenodo.24708056",
+      "url": "https://doi.org/10.5281/zenodo.24708056"
     }
   ]
 }

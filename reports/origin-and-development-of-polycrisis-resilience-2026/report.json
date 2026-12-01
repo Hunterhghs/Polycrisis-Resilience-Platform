@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-20",
   "dateModified": "2026-11-20",
-  "doi": "10.6084/m9.figshare.35070634",
+  "doi": "10.5281/zenodo.24708060",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/report/35070634"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708060"
   },
   "authors": [
     {
@@ -173,9 +173,7 @@
       "doi": "10.5281/zenodo.23967038"
     },
     {
-      "text": "Hughes, H. (2026c). Polycrisis Resilience: A General Definition and the H Heuristics Framework. H Heuristics Flagship Report (48 pages), November 6, 2026. https://doi.org/10.6084/m9.figshare.34938445",
-      "url": "https://doi.org/10.6084/m9.figshare.34938445",
-      "doi": "10.6084/m9.figshare.34938445"
+      "text": "Hughes, H. (2026c). Polycrisis Resilience: A General Definition and the H Heuristics Framework. H Heuristics Flagship Report (48 pages), November 6, 2026."
     },
     {
       "text": "Hughes, H. (2026d). The Origin and Development of Polycrisis Resilience. H Heuristics Substack, November 16, 2026. https://hheuristics.substack.com/p/the-origin-and-development-of-polycrisis",
@@ -210,24 +208,24 @@
       "text": "International Energy Agency (2025). World Energy Outlook & Clean Cooking Access Tracker. Paris: IEA."
     },
     {
-      "text": "Hughes, H. (2026e). Polycrisis Resilience for the Global Polycrisis (HH-2026-89). doi:10.6084/m9.figshare.35069167.",
-      "doi": "10.6084/m9.figshare.35069167",
-      "url": "https://doi.org/10.6084/m9.figshare.35069167"
+      "text": "Hughes, H. (2026e). Polycrisis Resilience for the Global Polycrisis (HH-2026-89). doi:10.5281/zenodo.24708110.",
+      "doi": "10.5281/zenodo.24708110",
+      "url": "https://doi.org/10.5281/zenodo.24708110"
     },
     {
-      "text": "Hughes, H. (2026f). The Significance of Polycrisis Resilience: Independent Recalibration (HH-2026-88). doi:10.6084/m9.figshare.35068483.",
-      "doi": "10.6084/m9.figshare.35068483",
-      "url": "https://doi.org/10.6084/m9.figshare.35068483"
+      "text": "Hughes, H. (2026f). The Significance of Polycrisis Resilience: Independent Recalibration (HH-2026-88). doi:10.5281/zenodo.24708152.",
+      "doi": "10.5281/zenodo.24708152",
+      "url": "https://doi.org/10.5281/zenodo.24708152"
     },
     {
-      "text": "Hughes, H. (2026g). The Geography of Human Vulnerability (HH-2026-90). doi:10.6084/m9.figshare.35069212.",
-      "doi": "10.6084/m9.figshare.35069212",
-      "url": "https://doi.org/10.6084/m9.figshare.35069212"
+      "text": "Hughes, H. (2026g). The Geography of Human Vulnerability (HH-2026-90). doi:10.5281/zenodo.24708025.",
+      "doi": "10.5281/zenodo.24708025",
+      "url": "https://doi.org/10.5281/zenodo.24708025"
     },
     {
-      "text": "Hughes, H. (2026h). Polycrisis Resilience in the Global South (HH-2026-91). doi:10.6084/m9.figshare.35069260.",
-      "doi": "10.6084/m9.figshare.35069260",
-      "url": "https://doi.org/10.6084/m9.figshare.35069260"
+      "text": "Hughes, H. (2026h). Polycrisis Resilience in the Global South (HH-2026-91). doi:10.5281/zenodo.24708118.",
+      "doi": "10.5281/zenodo.24708118",
+      "url": "https://doi.org/10.5281/zenodo.24708118"
     },
     {
       "text": "IRENA (2025). Renewable Capacity Statistics & Decentralized Energy Transitions. Abu Dhabi: IRENA."

@@ -5,10 +5,10 @@
   "type": "Research Report",
   "datePublished": "2026-11-22",
   "dateModified": "2026-11-22",
-  "doi": "10.6084/m9.figshare.35085412",
+  "doi": "10.5281/zenodo.24708085",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/preprint/35085412"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708085"
   },
   "authors": [
     {
@@ -80,23 +80,113 @@
   ],
   "bottomLine": "Many of the technologies and systems needed to cut future vulnerability already exist; executing six core shifts across 2027–2037 turns adaptation into a self-reinforcing engine of Polycrisis Resilience.",
   "contents": [
-    { "number": "1", "title": "Overview: The 2027–2037 Decisive Adaptation Window", "description": "Why the next decade is a singular window for diffusion and integration.", "page": 4 },
-    { "number": "2", "title": "Core Thesis: Proactive Multidimensional Development as Adaptation", "description": "Six high-leverage Development Multiplier domains.", "page": 5 },
-    { "number": "3", "title": "Six Core Shifts Required Over the Next Decade", "description": "Systemic vulnerability trajectories (2027–2037).", "page": 7 },
-    { "number": "4", "title": "Clean Energy, Distributed Microgrids, and Clean Cooking Transitions", "description": "Coupling DC microgrids, e-cooking, and biochar loops.", "page": 9 },
-    { "number": "5", "title": "Digital Infrastructure, DPI, and Governance Guardrails", "description": "Parametric cash, early warning, and sovereign open-weight AI.", "page": 11 },
-    { "number": "6", "title": "Climate-Resilient Urban Infrastructure and Pre-Lock-In Standards", "description": "Sponge cities, passive cooling, and peri-urban housing.", "page": 13 },
-    { "number": "7", "title": "Accelerating Technological Diffusion and Global South Leapfrogging", "description": "Removing tariff, PAYGO, and utility barriers.", "page": 15 },
-    { "number": "8", "title": "Human Capital Development and Workforce Adaptive Readiness", "description": "Green-grid trades, DPI skill wallets, and primary health.", "page": 16 },
-    { "number": "9", "title": "Cross-Sector Coordination and Breaking Siloed Ministry Frictions", "description": "Cross-portfolio spillover units and joint WEF budgeting.", "page": 17 },
-    { "number": "10", "title": "Multi-Hazard Stress Testing Across Compound 2027–2037 Shocks", "description": "72-hour failover drills and joint-failure maps.", "page": 18 },
-    { "number": "11", "title": "Energy Sovereignty and Supply-Chain Redundancy Protocols", "description": "Multi-nodal regional corridors and spare-parts pooling.", "page": 20 },
-    { "number": "12", "title": "Blended Finance and Targeted Equity in High-Vulnerability Regions", "description": "Compressing WACC from 12.8% to 5.2% in SSA and South Asia.", "page": 22 },
-    { "number": "13", "title": "Practical Tensions: Short-Term Politics, Techno-Fixes, and Protectionism", "description": "Navigating electoral short-termism and trade friction.", "page": 24 },
-    { "number": "14", "title": "Reallocating Decade Budgets From Relief to Preventive Resilience", "description": "Inverting crisis outlays to 82% preventive allocation.", "page": 25 },
-    { "number": "15", "title": "Regional 2027–2037 Playbooks Across Emerging and Developing Economies", "description": "Five regional priority matrices.", "page": 27 },
-    { "number": "16", "title": "2027–2037 Capital Prioritization and Dynamic Portfolio Sequencing", "description": "Feasibility vs. spillover rubric and dynamic portfolio mix.", "page": 28 },
-    { "number": "17", "title": "Bridging the 2037 Decade to Mid-Century Humanity Outlook Optimization", "description": "Connecting 2037 foundations to 2050–2100 convergence.", "page": 30 },
-    { "number": "18", "title": "Technical Appendix, Counterfactual Regimes, and Action Matrix", "description": "Counterfactual bounds, figure index, and execution checklist.", "page": 31 }
+    {
+      "number": "1",
+      "title": "Overview: The 2027–2037 Decisive Adaptation Window",
+      "description": "Why the next decade is a singular window for diffusion and integration.",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "Core Thesis: Proactive Multidimensional Development as Adaptation",
+      "description": "Six high-leverage Development Multiplier domains.",
+      "page": 5
+    },
+    {
+      "number": "3",
+      "title": "Six Core Shifts Required Over the Next Decade",
+      "description": "Systemic vulnerability trajectories (2027–2037).",
+      "page": 7
+    },
+    {
+      "number": "4",
+      "title": "Clean Energy, Distributed Microgrids, and Clean Cooking Transitions",
+      "description": "Coupling DC microgrids, e-cooking, and biochar loops.",
+      "page": 9
+    },
+    {
+      "number": "5",
+      "title": "Digital Infrastructure, DPI, and Governance Guardrails",
+      "description": "Parametric cash, early warning, and sovereign open-weight AI.",
+      "page": 11
+    },
+    {
+      "number": "6",
+      "title": "Climate-Resilient Urban Infrastructure and Pre-Lock-In Standards",
+      "description": "Sponge cities, passive cooling, and peri-urban housing.",
+      "page": 13
+    },
+    {
+      "number": "7",
+      "title": "Accelerating Technological Diffusion and Global South Leapfrogging",
+      "description": "Removing tariff, PAYGO, and utility barriers.",
+      "page": 15
+    },
+    {
+      "number": "8",
+      "title": "Human Capital Development and Workforce Adaptive Readiness",
+      "description": "Green-grid trades, DPI skill wallets, and primary health.",
+      "page": 16
+    },
+    {
+      "number": "9",
+      "title": "Cross-Sector Coordination and Breaking Siloed Ministry Frictions",
+      "description": "Cross-portfolio spillover units and joint WEF budgeting.",
+      "page": 17
+    },
+    {
+      "number": "10",
+      "title": "Multi-Hazard Stress Testing Across Compound 2027–2037 Shocks",
+      "description": "72-hour failover drills and joint-failure maps.",
+      "page": 18
+    },
+    {
+      "number": "11",
+      "title": "Energy Sovereignty and Supply-Chain Redundancy Protocols",
+      "description": "Multi-nodal regional corridors and spare-parts pooling.",
+      "page": 20
+    },
+    {
+      "number": "12",
+      "title": "Blended Finance and Targeted Equity in High-Vulnerability Regions",
+      "description": "Compressing WACC from 12.8% to 5.2% in SSA and South Asia.",
+      "page": 22
+    },
+    {
+      "number": "13",
+      "title": "Practical Tensions: Short-Term Politics, Techno-Fixes, and Protectionism",
+      "description": "Navigating electoral short-termism and trade friction.",
+      "page": 24
+    },
+    {
+      "number": "14",
+      "title": "Reallocating Decade Budgets From Relief to Preventive Resilience",
+      "description": "Inverting crisis outlays to 82% preventive allocation.",
+      "page": 25
+    },
+    {
+      "number": "15",
+      "title": "Regional 2027–2037 Playbooks Across Emerging and Developing Economies",
+      "description": "Five regional priority matrices.",
+      "page": 27
+    },
+    {
+      "number": "16",
+      "title": "2027–2037 Capital Prioritization and Dynamic Portfolio Sequencing",
+      "description": "Feasibility vs. spillover rubric and dynamic portfolio mix.",
+      "page": 28
+    },
+    {
+      "number": "17",
+      "title": "Bridging the 2037 Decade to Mid-Century Humanity Outlook Optimization",
+      "description": "Connecting 2037 foundations to 2050–2100 convergence.",
+      "page": 30
+    },
+    {
+      "number": "18",
+      "title": "Technical Appendix, Counterfactual Regimes, and Action Matrix",
+      "description": "Counterfactual bounds, figure index, and execution checklist.",
+      "page": 31
+    }
   ]
 }

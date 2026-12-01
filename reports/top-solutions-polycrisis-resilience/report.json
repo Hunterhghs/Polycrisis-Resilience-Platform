@@ -5,10 +5,10 @@
   "type": "Flagship Research Report",
   "datePublished": "2026-11-10",
   "dateModified": "2026-11-10",
-  "doi": "10.6084/m9.figshare.34971712",
+  "doi": "10.5281/zenodo.24708208",
   "repository": {
-    "name": "figshare",
-    "url": "https://figshare.com/articles/preprint/Polycrisis_Resilience_The_Top_Solutions/34971712"
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24708208"
   },
   "authors": [
     {
@@ -184,9 +184,7 @@
   ],
   "references": [
     {
-      "text": "Hughes, H. (2026). Polycrisis Resilience: A General Definition and the H Heuristics Framework. Flagship Research Report, H Heuristics, November 2026. Official publication establishing the general definition, operational capacities, and development cycle.",
-      "url": "https://doi.org/10.6084/m9.figshare.34938445",
-      "doi": "10.6084/m9.figshare.34938445"
+      "text": "Hughes, H. (2026). Polycrisis Resilience: A General Definition and the H Heuristics Framework. Flagship Research Report, H Heuristics, November 2026. Official publication establishing the general definition, operational capacities, and development cycle."
     },
     {
       "text": "H Heuristics Research Platform (2026). The Architecture of Polycrisis Mitigation. Systems modeling on cross-domain cascading risks and emerging market vulnerability reduction.",
