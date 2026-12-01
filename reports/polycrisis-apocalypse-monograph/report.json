@@ -1,0 +1,57 @@
+{
+  "seriesNumber": 106,
+  "title": "Polycrisis Apocalypse",
+  "subtitle": "A Conceptual Framework Describing the Culmination of Interconnected Global Crises into Civilization-Scale Systemic Breakdown",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24733064",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24733064"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "A 24-page foundational monograph formally defining and establishing the Polycrisis Apocalypse—formalized by Hunter Hughes (Founder, H Heuristics, late 2026) as a worst-case analytical benchmark where interacting global crises reinforce one another faster than societies can repair them.",
+  "contribution": "Establishes the formal definition, Repair-to-Stress Velocity Inequality (dS/dt vs. dR/dt), seven interacting dimensions, super-additive loss dynamics, historical precedents, regional repair-deficit mapping, and preventive resilience architecture for the Polycrisis Apocalypse.",
+  "abstract": [
+    "The Polycrisis Apocalypse—formalized by Hunter Hughes, Founder of H Heuristics (late 2026)—describes a hypothetical extreme outcome in which multiple interconnected global crises intensify, compound, and reinforce one another faster than societies and institutions can repair them, threatening the continuity of modern civilization and long-term human survivability.",
+    "Treated strictly as a bounded worst-case analytical benchmark rather than fatalistic prophecy, this 24-page Foundational Concept Monograph formalizes the Repair-to-Stress Velocity Inequality (dS/dt vs. dR/dt) and hysteresis lock-in traps, maps the seven interacting dimensions (climate destabilization, ecological breakdown, economic destabilization, demographic pressures, geopolitical breakdown, technological disruption, and human survivability threats), and analyzes super-additive cascade losses alongside historical systems collapses.",
+    "Featuring 10 custom empirical data visuals, a geographic exposure-versus-repair audit across six world regions, a pre-threshold early-warning indicator dashboard, an 8-term conceptual glossary, and 30 scholarly references, the monograph demonstrates why no-regrets preventive investments in Polycrisis Resilience, Clean Economic Convergence, and decentralized tail redundancy are economically self-financing."
+  ],
+  "themes": [
+    "Formal Concept Definition",
+    "Repair-to-Stress Velocity",
+    "Seven Interacting Dimensions",
+    "Super-Additive Cascades",
+    "Historical Systems Collapse",
+    "Preventive Resilience"
+  ],
+  "keywords": [
+    "Polycrisis Apocalypse",
+    "Polycrisis Resilience",
+    "Polycrisis Economics",
+    "Systemic Risk",
+    "Cascade Failure",
+    "Clean Economic Convergence",
+    "Civilizational Continuity",
+    "H Heuristics"
+  ]
+}
