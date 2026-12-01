@@ -1,0 +1,175 @@
+{
+  "unlisted": true,
+  "title": "Polycrisis Economics: Research Brief",
+  "subtitle": "Formalizing the Interdisciplinary Study of Interconnected Global Crises, Productive Capacity, and Economic Resilience",
+  "type": "Research Brief",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24710839",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/record/24710839"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "orcid": "0009-0002-6161-9387",
+      "role": "Founder of H Heuristics"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 5,
+  "language": "en",
+  "description": "A 5-page research brief formalizing Polycrisis Economics: the study of how interconnected global crises affect economic systems, productive capacity, resource allocation, and resilience.",
+  "contribution": "Establishes Polycrisis Economics as an applied interdisciplinary framework covering production-network contagion, output hysteresis, WACC spirals, cross-system EIRR repricing, and the Polycrisis Economic Resilience Index (PERI).",
+  "themes": [
+    "Polycrisis Economics",
+    "Systemic Risk",
+    "Macroeconomic Resilience",
+    "Resource Allocation"
+  ],
+  "keywords": [
+    "Polycrisis Economics",
+    "Polycrisis Resilience",
+    "Systemic Risk",
+    "Production Networks",
+    "Economic Hysteresis",
+    "WACC Compression",
+    "Resource Allocation",
+    "H Heuristics"
+  ],
+  "subjects": [
+    "Macroeconomics",
+    "Systemic Risk",
+    "Development Economics",
+    "Public Finance"
+  ],
+  "abstract": [
+    "Polycrisis Economics is the study of how interconnected, compounding, and mutually reinforcing global crises affect economic systems, development trajectories, productive capacity, resource allocation, and human welfare.",
+    "This 5-page H Heuristics Research Brief formalizes Polycrisis Economics as an interdisciplinary economic framework—analyzing production-network contagion, permanent output hysteresis and sovereign WACC spirals, the Five-System Interaction & Resource-Allocation Architecture, asymmetric exposure across income tiers, cross-system EIRR repricing (+600–900 bps lift), economic maladaptation guardrails, and the Polycrisis Economic Resilience Index (PERI) across a 2026–2040 roadmap."
+  ],
+  "coreProposition": "Because correlated multi-domain shocks propagate non-linearly through production networks and trigger permanent output scarring, replacing isolated efficiency-only appraisal with risk-adjusted Polycrisis Economics lifts resilience EIRRs by 600–900 bps and protects long-run productive capacity.",
+  "keyFindings": [
+    {
+      "title": "Upstream chokepoints multiply compound output losses 2x–4x.",
+      "text": "Energy and maritime chokepoint disruptions (3.8x), sovereign debt/FX contagion (3.2x), and climate-agricultural inflation (2.7x) propagate downstream through tightly coupled production networks and cause permanent GDP hysteresis."
+    },
+    {
+      "title": "Cross-system risk pricing flips resilience investments from marginal to top-tier returns.",
+      "text": "Internalizing avoided scarring and cross-system dividends raises EIRRs by +800 to +900 bps across clean WEF microgrids (17.5%), passive cooling (15.0%), parametric liquidity (14.5%), and strategic reserves (12.5%)."
+    },
+    {
+      "title": "Low-income economies face acute structural asymmetry.",
+      "text": "With 58% household food/energy budget shares, 92% uninsured shock losses, and 24% sovereign debt-service burdens, emerging economies require parametric debt-pause clauses and multilateral WACC compression to break sovereign financing spirals."
+    }
+  ],
+  "bottomLine": "Operationalizing Polycrisis Economics through the PERI index, risk-adjusted treasury appraisal, and dual-use modular CapEx protects productive capacity and sustains rising living standards across an interconnected century.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "Establishing Polycrisis Economics",
+      "description": "Proposed formal definition, failure of isolated shock analysis, and bridging complex-systems science with applied economics.",
+      "page": 1
+    },
+    {
+      "number": "02",
+      "title": "Core Analytical Mechanics: Network Propagation & Scarring",
+      "description": "Production-network contagion multipliers, economic hysteresis, sovereign WACC spirals, and risk-adjusted welfare.",
+      "page": 2
+    },
+    {
+      "number": "03",
+      "title": "The Five-System Interaction Framework & Resource Allocation",
+      "description": "Five-system architecture, Isolated vs. Polycrisis Economics paradigm table, and finance-ministry allocation rules.",
+      "page": 3
+    },
+    {
+      "number": "04",
+      "title": "Vulnerability Asymmetries, Policy Instruments & Guardrails",
+      "description": "Income-tier exposure asymmetry, cross-system EIRR lift, four core economic instruments, and maladaptation guardrails.",
+      "page": 4
+    },
+    {
+      "number": "05",
+      "title": "Operationalizing Polycrisis Economics: Roadmap (2026–2040) & References",
+      "description": "Polycrisis Economic Resilience Index (PERI), 3-phase adoption roadmap, concluding synthesis, and 13 verified references.",
+      "page": 5
+    }
+  ],
+  "references": [
+    {
+      "text": "Acemoglu, D., Carvalho, V. M., Ozdaglar, A., & Tahbaz-Salehi, A. (2012). The Network Origins of Aggregate Fluctuations. Econometrica, 80(5), 1977–2016.",
+      "url": "https://doi.org/10.3982/ECTA9623",
+      "doi": "10.3982/ECTA9623"
+    },
+    {
+      "text": "Ameli, N., Dessens, O., Winning, M., Cronin, J., Chenet, H., ... & Anandarajah, G. (2021). Higher cost of finance exacerbates a climate investment trap in developing economies. Nature Communications, 12, 4046.",
+      "url": "https://doi.org/10.1038/s41467-021-24305-3",
+      "doi": "10.1038/s41467-021-24305-3"
+    },
+    {
+      "text": "Battiston, S., Farmer, J. D., Flache, A., Garlaschelli, D., Haldane, A. G., Heesterbeek, H., ... & Scheffer, M. (2016). Complexity theory and financial regulation. Science, 351(6275), 818–819.",
+      "url": "https://doi.org/10.1126/science.aad0299",
+      "doi": "10.1126/science.aad0299"
+    },
+    {
+      "text": "Burke, M., Hsiang, S. M., & Miguel, E. (2015). Global non-linear effect of temperature on economic production. Nature, 527(7577), 235–239.",
+      "url": "https://doi.org/10.1038/nature15725",
+      "doi": "10.1038/nature15725"
+    },
+    {
+      "text": "Carvalho, V. M. (2014). From Micro to Macro via Production Networks. Journal of Economic Perspectives, 28(4), 23–48.",
+      "url": "https://doi.org/10.1257/jep.28.4.23",
+      "doi": "10.1257/jep.28.4.23"
+    },
+    {
+      "text": "Centeno, M. A., Nag, M., Patterson, T. S., Shaver, A., & Windawi, A. J. (2015). The Emergence of Global Systemic Risk. Annual Review of Sociology, 41, 65–85.",
+      "url": "https://doi.org/10.1146/annurev-soc-073014-112317",
+      "doi": "10.1146/annurev-soc-073014-112317"
+    },
+    {
+      "text": "Cerra, V., & Saxena, S. C. (2008). Growth Dynamics: The Myth of Economic Recovery. American Economic Review, 98(1), 439–457.",
+      "url": "https://doi.org/10.1257/aer.98.1.439",
+      "doi": "10.1257/aer.98.1.439"
+    },
+    {
+      "text": "Hallegatte, S., Bangalore, M., Bonzanigo, L., Fay, M., Kane, T., Narloch, U., ... & Vogt-Schilb, A. (2016). Shock Waves: Managing the Impacts of Climate Change on Poverty. World Bank.",
+      "url": "https://doi.org/10.1596/978-1-4648-0673-5",
+      "doi": "10.1596/978-1-4648-0673-5"
+    },
+    {
+      "text": "Hallegatte, S., Rentschler, J., & Rozenberg, J. (2019). Lifelines: The Resilient Infrastructure Opportunity. World Bank.",
+      "url": "https://doi.org/10.1596/978-1-4648-1430-3",
+      "doi": "10.1596/978-1-4648-1430-3"
+    },
+    {
+      "text": "Helbing, D. (2013). Globally networked risks and how to respond. Nature, 497(7447), 51–59.",
+      "url": "https://doi.org/10.1038/nature12047",
+      "doi": "10.1038/nature12047"
+    },
+    {
+      "text": "Kling, G., Volz, U., Murinde, V., & Ayas, S. (2021). The impact of climate vulnerability on firms' cost of capital and access to finance. World Development, 137, 105131.",
+      "url": "https://doi.org/10.1016/j.worlddev.2020.105131",
+      "doi": "10.1016/j.worlddev.2020.105131"
+    },
+    {
+      "text": "Kotz, M., Levermann, A., & Wenz, L. (2024). The economic commitment of climate change. Nature, 628(8008), 551–557.",
+      "url": "https://doi.org/10.1038/s41586-024-07219-0",
+      "doi": "10.1038/s41586-024-07219-0"
+    },
+    {
+      "text": "Lawrence, M., Homer-Dixon, T., Janzwood, S., Rockström, J., Renn, O., & Donges, J. F. (2024). Global polycrisis: the causal mechanisms of crisis entanglement. Global Sustainability, 7, e6.",
+      "url": "https://doi.org/10.1017/sus.2024.1",
+      "doi": "10.1017/sus.2024.1"
+    }
+  ]
+}
