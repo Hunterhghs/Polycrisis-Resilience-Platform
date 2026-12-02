@@ -1,0 +1,58 @@
+{
+  "seriesNumber": 113,
+  "title": "Polycrisis Economics in the 21st Century",
+  "subtitle": "An Emerging Framework for Understanding Economic Development, Productivity, Inequality, Systemic Vulnerability, and Resilience in an Era of Interconnected Global Crises",
+  "type": "Research Report",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "doi": "10.5281/zenodo.24741292",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24741292"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "A 21-page, 10-section H Heuristics century-scale macroeconomic monograph establishing Polycrisis Economics in the 21st century—contrasting post-war single-shock models against four core dynamics (interlocking shocks, constrained fiscal space, fragmentation vs. interdependence, and adaptive systemic resilience) and mapping prosperity-exposure pathways through 2100.",
+  "contribution": "Synthesizes the macroeconomic paradigm shift from post-war stationary equilibrium to 21st-century Polycrisis Economics (originated by Hunter Hughes, 2026), quantifying the Fiscal Compression Vice, Multi-Hub Open Resilience trade frontier (2.9% vs. 10.7% drag), quintile vulnerability asymmetry, and 2026–2100 development trajectories.",
+  "abstract": [
+    "Polycrisis Economics—originated and formalized by Hunter Hughes, Founder of H Heuristics (2026)—is the study of how interconnected global crises interact with economic systems, influence development trajectories, compound vulnerabilities, and affect the capacity of societies and economies to achieve long-term prosperity and stability. Across 10 sections, 21 pages, and 9 custom empirical visualizations, this century-scale macroeconomic monograph contrasts traditional post-war single-shock models (temporary deviations around a stable equilibrium) against the structural realities of the twenty-first century.",
+    "Organizing twenty-first-century macroeconomics around four core dynamics—(1) interlocking shocks and cross-border feedback loops, (2) constrained fiscal and monetary policy space under the Fiscal Compression Vice, (3) geoeconomic fragmentation versus deep market interdependence, and (4) the paradigm shift toward adaptive systemic resilience—the report evaluates how eight overlapping challenges (climate change, environmental degradation, poverty, geopolitical conflict, demographic shifts, resource constraints, technological disruption, and institutional weaknesses) reshape productivity and inequality.",
+    "Quantifying how unmitigated shocks inflict nearly 5x steeper consumption losses on the poorest quintile (cut 71% via resilient convergence buffers), mapping dual 21st-century demographic divergence and 2050 critical-mineral, cooling, water, and food multiples, and contrasting frontier AI divergence against broad-based frugal edge-AI absorption, the monograph models three century-scale pathways through 2100—demonstrating how Resilient Clean Convergence lifts global median income to $68,000 PPP while compressing systemic exposure from 72 to 22/100."
+  ],
+  "themes": [
+    "Polycrisis Economics",
+    "21st-Century Macroeconomics",
+    "Fiscal Policy Space & Sovereign Debt",
+    "Geoeconomic Fragmentation",
+    "Adaptive Systemic Resilience",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Polycrisis Economics",
+    "21st Century Economics",
+    "Polycrisis Resilience",
+    "Clean Economic Convergence",
+    "Interlocking Shocks",
+    "Fiscal Compression",
+    "Geoeconomic Fragmentation",
+    "Adaptive Systemic Resilience",
+    "H Heuristics"
+  ]
+}
