@@ -1,0 +1,59 @@
+{
+  "seriesNumber": 112,
+  "title": "Cooling Access Economics",
+  "subtitle": "Thermal Infrastructure, Labor Productivity, Public Health, Cold-Chain Food Security, and Clean Economic Convergence in a Warming Century",
+  "type": "Research Report",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "doi": "10.5281/zenodo.24740952",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24740952"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "A 21-page, 10-section H Heuristics foundational economics monograph establishing and defining Cooling Access Economics—reclassifying affordable, reliable, climate-safe cooling from discretionary luxury to essential economic infrastructure across residential, workplace, agricultural, and medical cold-chain pillars.",
+  "contribution": "Formalizes Cooling Access Economics (proposed economic subfield by Hunter Hughes, 2026), quantifying efficiency market failures (-36% 10-year TCO), 3.9x–6.8x pillar BCRs, -91% 2050 cooling emissions abatement, the six-pillar Cooling Access Readiness Index (CARI), and a +$27.6T cumulative 2027–2050 global dividend.",
+  "abstract": [
+    "Cooling Access Economics—proposed and formalized as a dedicated economic subfield by Hunter Hughes, Founder of H Heuristics (2026)—is the economics of expanding equitable, affordable, reliable, and sustainable access to cooling technologies and services, particularly in developing economies and regions facing rising temperatures. Across 10 sections, 21 pages, and 9 custom empirical visualizations, this foundational monograph reclassifies thermal protection—spanning residential buildings, passive urban design, workplace heat safety, agricultural food cold chains, and medical/vaccine refrigeration—as essential economic infrastructure rather than discretionary consumer comfort.",
+    "Diagnosing the 2.47-billion-person global cooling equity divide, the report models the nonlinear $5,000–$14,000 PPP income-elasticity S-curve and four interacting market failures—showing how upfront-price bias traps low-income buyers in inefficient fixed-speed units that raise ten-year total cost of ownership by 36 percent. It quantifies 3.9x to 6.8x ten-year benefit-cost ratios across all four cooling pillars, establishes the 'Cool First, Condition Second' passive urban hierarchy (1.8–4.5 cents per avoided kWh), and demonstrates how daytime solar PV, thermal ice storage, LFP batteries, and midday Solar Cooling Tariffs shave tropical metropolitan peak grid loads by 22 percent.",
+    "Evaluating Kigali Amendment leapfrogging to ultra-low-GWP R-290 and natural refrigerants alongside progressive Minimum Energy Performance Standards (cutting projected 2050 cooling emissions by 91 percent to 0.8 Gt CO2e/yr), the monograph compares five scalable financing models (Cooling-as-a-Service, utility on-bill credit, bulk procurement, DPI PAYGO, and MDB blended guarantees), introduces the six-pillar 0–100 Cooling Access Readiness Index (CARI) and CARI 55+ Thermal Safety Threshold, and outlines a 2027–2050 roadmap preserving 5.4 percent of tropical GDP annually and delivering a +$27.6 trillion net global economic dividend."
+  ],
+  "themes": [
+    "Cooling Access Economics",
+    "Thermal Infrastructure",
+    "Clean Economic Convergence",
+    "Passive & Urban Cooling",
+    "Agricultural & Vaccine Cold Chains",
+    "Cooling Access Readiness Index (CARI)"
+  ],
+  "keywords": [
+    "Cooling Access Economics",
+    "Thermal Infrastructure",
+    "Clean Economic Convergence",
+    "Passive Cooling",
+    "Agricultural Cold Chains",
+    "Vaccine Cold Chains",
+    "Cooling-as-a-Service",
+    "Cooling Access Readiness Index",
+    "Kigali Amendment",
+    "H Heuristics"
+  ]
+}
