@@ -1,0 +1,57 @@
+{
+  "seriesNumber": 109,
+  "title": "Polycrisis Resilience Through Clean Economic Convergence",
+  "subtitle": "A Development Economics Framework for Reducing Global Vulnerability and Strengthening Humanity's Long-Term Outlook",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24736192",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24736192"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 26,
+  "language": "en",
+  "description": "A 26-page, 12-chapter H Heuristics Flagship Monograph uniting Clean Economic Convergence and Polycrisis Resilience—demonstrating how six clean-tech pathways, 5.0x compounding multipliers, -590 bps WACC compression, and the five-pillar Polycrisis Resilience Index (PRI) reduce systemic global vulnerability from 2026 through 2500.",
+  "contribution": "Establishes Clean Economic Convergence as the primary structural engine of Polycrisis Resilience—formalizing four resilience channels, six operational pathways, 1st–4th order compounding multipliers (5.0x), a -590 bps WACC compression stack, and the five-pillar Polycrisis Resilience Index (PRI).",
+  "abstract": [
+    "Clean Economic Convergence provides the highest-leverage pathway to Polycrisis Resilience by accelerating the development of emerging economies while reducing environmental pressures, economic vulnerabilities, and exposure to interconnected global crises. Across 12 chapters, 26 pages, and 11 custom empirical and scenario visualizations, this flagship monograph bridges two foundational H Heuristics frameworks originated by Hunter Hughes: Clean Economic Convergence and Polycrisis Resilience.",
+    "Formalizing the four-channel causal architecture (Economic, Environmental, Human, and Systemic Resilience), Wright's Law clean-tech cost deflation (-90% utility solar PV, -86% LFP storage), the six capacities of Polycrisis Resilience, and the empirical income–vulnerability curve, the monograph details six operational pathways and their 1st- through 4th-order compounding development multipliers (5.0x cumulative value per $1 invested).",
+    "Aligning clean convergence capital with UN WPP 2024 demographic transitions across Sub-Saharan Africa, South Asia, ASEAN, MENA, and Latin America (+1.9 to +2.8 pp/yr GDP growth uplift through 2050) alongside multi-century scenario envelopes (2100–2500), the monograph presents a four-lever blended-finance WACC compression stack (-590 bps), the five-pillar Polycrisis Resilience Index (PRI), a phased 2026–2040 execution roadmap, and 30 external scholarly references."
+  ],
+  "themes": [
+    "Clean Economic Convergence",
+    "Polycrisis Resilience",
+    "Development Multipliers",
+    "WACC Compression",
+    "Polycrisis Resilience Index",
+    "Regional Convergence"
+  ],
+  "keywords": [
+    "Polycrisis Resilience",
+    "Clean Economic Convergence",
+    "Development Multipliers",
+    "WACC Compression",
+    "Polycrisis Resilience Index",
+    "Wright's Law",
+    "Optimizing Humanity's Trajectory",
+    "H Heuristics"
+  ]
+}
