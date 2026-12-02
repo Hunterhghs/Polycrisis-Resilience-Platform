@@ -1,0 +1,57 @@
+{
+  "seriesNumber": 108,
+  "title": "Human Exposure to Polycrisis",
+  "subtitle": "A Multi-Century Outlook on Population Redistribution, Systemic Vulnerability, and Human Survivability (2025–3000)",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24735794",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24735794"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 26,
+  "language": "en",
+  "description": "A 26-page, 12-chapter multi-century research monograph examining how humanity's exposure to interconnected global crises—climate extremes, pollution, poverty, and conflict—will evolve across 2025–3000 as populations redistribute into vulnerable regions, contrasting Trajectory A (Exposure Accumulation) against Trajectory B (Vulnerability Reduction).",
+  "contribution": "Places demographic redistribution at the center of multi-century polycrisis risk analysis via a three-variable model (Hazard Intensity × Population Exposure × Human Vulnerability), five interconnected exposure dimensions, five temporal horizons (2025–3000+), and the Trajectory A vs. Trajectory B strategic bifurcation.",
+  "abstract": [
+    "Humanity's long-term exposure to interconnected global crises—climate extremes, pollution, poverty, and conflict—will be determined not only by the evolution of environmental and geopolitical hazards, but also by the geographical distribution of future populations, the development trajectories of vulnerable regions, and the capacity of societies to adapt to changing conditions.",
+    "Across 12 chapters, 26 pages, and 11 custom empirical and scenario visualizations, this monograph formalizes a three-variable conceptual model separating Hazard Intensity, Population Exposure, and Human Vulnerability across five interconnected exposure dimensions (Climate, Environmental/Pollution, Economic/Developmental, Geopolitical/Institutional, and Demographic/Geographical). Grounded in UN World Population Prospects 2024 and IPCC AR6 syntheses through 2100, it tracks the historic shift of ~64% of humanity toward Sub-Saharan Africa, South Asia, and MENA alongside six overlapping vulnerability hotspots and four-way compound cascade mechanics (5.9x severity escalation).",
+    "Extending into explicitly qualified scenario-based explorations across 2100–2200, 2200–2500, and 2500–3000+, the monograph contrasts Trajectory A (Exposure Accumulation) against Trajectory B (Vulnerability Reduction)—demonstrating how Clean Economic Convergence, Development Optimization Economics, Climate Survivability Economics, and Polycrisis Resilience can shield 2.9 billion urban residents by 2100 and build durable multi-century human survivability."
+  ],
+  "themes": [
+    "Demographic Redistribution",
+    "Human Exposure Economics",
+    "Climate Survivability",
+    "Compound Cascades",
+    "Adaptive Urbanization",
+    "Multi-Century Resilience"
+  ],
+  "keywords": [
+    "Human Exposure to Polycrisis",
+    "Demographic Redistribution",
+    "Polycrisis Resilience",
+    "Human Exposure Economics",
+    "Climate Survivability Economics",
+    "Clean Economic Convergence",
+    "Multi-Century Outlook",
+    "H Heuristics"
+  ]
+}
