@@ -1,0 +1,53 @@
+{
+  "seriesNumber": 117,
+  "title": "The Polycrisis Apocalypse",
+  "subtitle": "Managed Collapse, Human Exposure Mitigation, and the Potential Human Extinction Endgame",
+  "type": "Research Report",
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-12-02",
+  "doi": "10.5281/zenodo.24741485",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24741485"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 33,
+  "language": "en",
+  "description": "Examines deliberate systemic contraction, human exposure mitigation, and the philosophical and demographic implications of voluntary multi-century demographic contraction as an ethical, rights-preserving response to extreme polycrisis trajectories.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24741485) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "The Polycrisis Apocalypse raises fundamental questions concerning the long-term viability, adaptability, and continuation of human civilization when interconnected environmental, economic, geopolitical, technological, and societal crises reinforce one another faster than institutions and ecosystems can repair systemic damage. This standalone research monograph examines Managed Collapse—the deliberate contraction and restructuring of vulnerable economic, industrial, infrastructural, and institutional systems across six operational dimensions—to reduce human exposure to compounding hazards. Moving beyond conventional resilience and adaptation frameworks, it also investigates a profoundly consequential philosophical and demographic proposition: whether, under severe attritional polycrisis trajectories, humanity might voluntarily pursue extended demographic contraction—even toward eventual disappearance—as a humane, rights-preserving endgame rather than treating indefinite population replacement as an unconditional imperative.",
+    "Grounded in 14 live empirical datasets across 24 economies from the World Bank World Development Indicators and Our World in Data (2000–2025) alongside 46 peer-reviewed studies spanning population ethics, the Second Demographic Transition, degrowth economics, managed retreat, and existential-risk science, this analysis strictly distinguishes catastrophic involuntary extinction from voluntary demographic transition. Live empirical records prove that rapid voluntary fertility decline (South Korea 0.75, China 1.01, Spain 1.10, Japan 1.15, Italy 1.18) is driven by women's tertiary education (80%–129%), reproductive autonomy, and high living standards—sustaining 83.6–84.0 years of life expectancy even as old-age dependency reaches 39.7%–51.0%. Placing reproductive autonomy, universal human rights, living welfare, and ecological restoration at the center of its ethical architecture, the monograph models multi-century demographic and welfare trajectories through 2300 to clarify how managed contraction mitigates human exposure regardless of whether humanity ultimately stabilizes or voluntarily contracts over generations."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Managed Collapse",
+    "Demographic Transition",
+    "Population Ethics"
+  ],
+  "keywords": [
+    "polycrisis apocalypse",
+    "managed collapse",
+    "human exposure mitigation",
+    "voluntary demographic contraction",
+    "human extinction endgame",
+    "reproductive autonomy",
+    "population ethics"
+  ]
+}

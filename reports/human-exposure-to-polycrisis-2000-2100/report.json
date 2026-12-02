@@ -1,0 +1,51 @@
+{
+  "seriesNumber": 116,
+  "title": "Human Exposure to Polycrisis (2000–2100)",
+  "subtitle": "Mapping Compound Multi-Domain Risk, Population Vulnerability, and Global Scenario Pathways Across the Twenty-First Century",
+  "type": "Research Report",
+  "datePublished": "2026-11-25",
+  "dateModified": "2026-12-02",
+  "doi": "10.5281/zenodo.24741483",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24741483"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 33,
+  "language": "en",
+  "description": "Quantifies human exposure to overlapping climate, pollution, food-water, fiscal, infrastructure, health, and conflict shocks across 2000–2100 and evaluates proactive resilience pathways to safeguard global living standards.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24741483) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Across the twenty-first century, humanity increasingly confronts overlapping, causally entangled shocks—a global polycrisis in which climate extremes, particulate air pollution, hydro-agricultural scarcity, sovereign debt distress, infrastructure deficits, public-health fragility, and armed conflict amplify one another nonlinearly. Integrating thirteen live World Bank and Our World in Data empirical series across twenty-four benchmark economies (2000–2025) with a seven-domain Polycrisis Exposure Index (PEI, 0–100) calibrated to Shared Socioeconomic Pathways (SSP1-2.6 through SSP5-8.5), this standalone monograph maps global exposure from 2000 to 2100. Under a Middle-of-the-Road SSP2-4.5 (+2.7°C) trajectory, 3.37 billion people (39.8% of a 8.45 billion global population) face elevated-to-extreme polycrisis exposure by 2031, with a population-weighted global PEI of 53.2—including a +2.6-point nonlinear compound amplifier—and 47 acute hotspot nations exceeding PEI 65. Exposure is starkly concentrated in Sub-Saharan Africa (PEI 75.1; 1.10 billion exposed), South Asia (65.6; 1.21 billion), and MENA (63.4; 298 million), led by acute hotspots Somalia (94.2), South Sudan (94.2), Yemen (93.7), and Sudan (92.4).",
+    "Disaggregating the seven-domain global stress profile reveals Climate (64) and Pollution (63) as the primary macro-drivers, co-occurring above the high-stress threshold (>=56) for 74% of humanity, while 51% simultaneously experience high Climate, Pollution, and Food/Water stress. Empirical cross-country evidence confirms acute hydro-fiscal traps—where freshwater withdrawal exceeds 110%–170% of renewable supply in Pakistan, Sudan, Egypt, and Yemen alongside external debt service absorbing 22.6%–45.4% of exports across Kenya, Turkey, Egypt, Pakistan, Brazil, and Colombia—and severe infrastructure-health cascades where sanitation and electricity deficits drive under-5 mortality above 96–115 per 1,000 live births. Evaluating six high-multiplier resilience interventions—including early-warning edge-AI triage, decentralized solar Water-Energy-Food and clean-cooking meshes, vernacular passive cooling, parametric sovereign debt clauses, conflict-sensitive water diplomacy, and regional dual-use manufacturing—shows that deploying a Proactive Polycrisis Resilience stack shields 3.07 billion people under SSP2-4.5 by 2100 (cutting exposed headcount from 5.51 billion to 2.44 billion) and narrows global exposure to 0.92 billion under SSP1-2.6, compared with 9.65 billion under SSP3-7.0 regional rivalry."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Development Economics"
+  ],
+  "keywords": [
+    "polycrisis exposure",
+    "systemic risk",
+    "shared socioeconomic pathways",
+    "compound hazards",
+    "global living standards"
+  ]
+}
