@@ -1,0 +1,58 @@
+{
+  "seriesNumber": 111,
+  "title": "Polycrisis Economics: Applications This Century",
+  "subtitle": "From Understanding Interconnected Global Crises to Optimizing Real-World Economic Outcomes, Systemic Resilience, and Convergence (2026–2100)",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24737471",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24737471"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 22,
+  "language": "en",
+  "description": "A 22-page, 10-section H Heuristics applied economics monograph translating Polycrisis Economics into real-world institutional uses across the 21st century—covering six core application domains, the five-stage operational methodology, developing-economy transmission loops, eight economic systems, macro-financial stress testing, the Seven-Indicator Measurement System, and 2026–2100 scenarios.",
+  "contribution": "Operationalizes Polycrisis Economics (originated by Hunter Hughes, 2026) into an actionable institutional playbook—featuring the Three-Vulnerability Test, Cross-Ministry Polycrisis Economics Units, 3.6x–6.4x preventive BCRs, and a seven-indicator quantitative accountability architecture.",
+  "abstract": [
+    "Polycrisis Economics—originated and formalized by Hunter Hughes, Founder of H Heuristics (2026)—is an applied economic discipline for analyzing how interconnected environmental, demographic, geopolitical, energy, public-health, and technological crises interact across economic systems, identifying compounding vulnerabilities, and allocating capital to optimize long-term stability, development, and human welfare. Across 10 sections, 22 pages, and 9 custom empirical visualizations, this monograph translates the discipline into concrete real-world uses for Ministries of Finance, central banks, multilateral development banks, municipal authorities, and institutional investors across 2026–2100.",
+    "Demonstrating how compounding shock pairs amplify economic losses by 1.58x to 1.85x above linear siloed estimates, the report formalizes a Five-Stage Applied Methodology (vulnerability identification, transmission mapping, 5- to 100-year compounding forecasts, multi-vulnerability priority optimization via the Three-Vulnerability Test, and continuous outcome auditing) and provides operational playbooks across Six Major Real-World Application Domains: energy insecurity and Clean Economic Convergence; food, water, and agricultural security; climate adaptation and human exposure reduction; pollution and public-health economics; global supply-chain security; and digital infrastructure and technological development.",
+    "The monograph further maps developing-economy seven-factor transmission loops and integrated convergence hubs, details system-wide applications across eight economic domains, develops multi-shock central-bank stress tests and sovereign resilience buffers (parametric catastrophe pools, debt-pause clauses, and FX swap lines), establishes the Seven-Indicator Polycrisis Economics Measurement System, and models century-scale scenarios demonstrating 3.6x–6.4x preventive benefit-cost ratios versus 0.85x for reactive disaster relief, backed by 30 external scholarly references."
+  ],
+  "themes": [
+    "Polycrisis Economics",
+    "Applied Policy & Real-World Uses",
+    "Clean Economic Convergence",
+    "Macro-Financial Stress Testing",
+    "Supply-Chain & Energy Security",
+    "Seven-Indicator Measurement System"
+  ],
+  "keywords": [
+    "Polycrisis Economics",
+    "Polycrisis Resilience",
+    "Applied Economics",
+    "Clean Economic Convergence",
+    "Compounding Shocks",
+    "Macro-Financial Stress Testing",
+    "Seven-Indicator Measurement System",
+    "Preventive Development Economics",
+    "H Heuristics"
+  ]
+}
