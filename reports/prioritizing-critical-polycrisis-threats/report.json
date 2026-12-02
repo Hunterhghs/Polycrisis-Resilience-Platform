@@ -1,0 +1,57 @@
+{
+  "seriesNumber": 110,
+  "title": "Prioritizing Humanity's Most Critical Polycrisis Threats",
+  "subtitle": "A Century-Scale Strategic Outlook on Interconnected Risks, Demographic Exposure, and Civilizational Resilience (2026–2500+)",
+  "type": "Research Report",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "doi": "10.5281/zenodo.24736951",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24736951"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "A 24-page, 11-chapter H Heuristics century-scale strategic prioritization framework evaluating humanity's ten most critical interconnected polycrisis threats—led by Climate Change & Extreme Heat (#1) and Pollution & Environmental Degradation (#2)—mapping the Climate–Pollution–Poverty feedback loop, five-factor Global South exposure, and four research horizons (2026–2500+).",
+  "contribution": "Establishes a five-criterion strategic threat prioritization hierarchy distinguishing primary threats, amplifying mechanisms, and systemic consequences, linking UNEP GEO-7 and UN WPP 2024 exposure directly to Clean Economic Convergence and Polycrisis Resilience.",
+  "abstract": [
+    "Humanity faces an interconnected set of environmental, demographic, economic, geopolitical, and technological threats whose combined consequences exceed the impacts of individual crises. Across 11 chapters, 24 pages, and 10 custom empirical and scenario visualizations, this H Heuristics monograph establishes a century-scale strategic prioritization framework evaluating humanity's ten most critical polycrisis threats across five structural criteria: potential global impact, population reach over time, cross-threat amplification, persistence/irreversibility, and erosion of future response capacity.",
+    "Identifying Climate Change & Extreme Heat (#1) and Pollution & Environmental Degradation (#2) as Critical Priorities alongside Water & Food Insecurity (#3), Poverty & Unequal Development (#4), Geopolitical Conflict (#5), Biodiversity Loss (#6), Demographic Exposure (#7), Public Health/AMR (#8), Critical Infrastructure/AI (#9), and Sovereign Debt (#10), the monograph maps the four-stage Climate–Pollution–Poverty Feedback Loop and seven high-impact pairwise threat interactions.",
+    "Evaluating five-factor exposure across the Global South alongside four analytical research horizons (2026–2050, 2050–2100, 2100–2200, and 2200–2500+), the report concludes with a six-step operational progression aligning UNEP GEO-7 with Clean Economic Convergence, Development Optimization, and the Human Survivability Dividend, backed by 30 external scholarly references."
+  ],
+  "themes": [
+    "Threat Prioritization",
+    "Climate & Extreme Heat",
+    "Pollution & Air Quality",
+    "Climate–Pollution–Poverty Loop",
+    "Global South Exposure",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Polycrisis Threats",
+    "Threat Prioritization",
+    "Polycrisis Resilience",
+    "Clean Economic Convergence",
+    "Climate Change",
+    "Pollution",
+    "Human Survivability Dividend",
+    "H Heuristics"
+  ]
+}
