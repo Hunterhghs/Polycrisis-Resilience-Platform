@@ -1,0 +1,53 @@
+{
+  "seriesNumber": 126,
+  "title": "Water Security Economics",
+  "subtitle": "Strengthening Global Water Resilience Through the Convergence of Infrastructure Investment, Technological Innovation, Economic Development, Pollution Reduction, Resource Efficiency, and Institutional Adaptation",
+  "type": "Research Report",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "doi": "10.5281/zenodo.24913773",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24913773"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 26,
+  "language": "en",
+  "description": "Formalizes Water Security Economics as an interdisciplinary H Heuristics framework uniting infrastructure investment (€6.5T gap to 2040), SWRO desalination learning curves ($0.40–$0.80/m3), AI leak detection, circular water reuse, WASH human capital (BCR 4.3:1), and market-shaping governance.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24913773) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Water Security Economics is the interdisciplinary study of how economic systems, infrastructure investment, technological innovation, resource allocation, and institutional development can improve the availability, affordability, quality, and long-term reliability of water resources. Synthesizing empirical benchmarks from the Global Commission on the Economics of Water (GCEW, 2024), the World Economic Forum & Acea Research (2025), the World Bank, OECD, FAO, and WHO/UNICEF (2025), this 26-page report documents that unchecked water insecurity threatens up to 8% of global GDP by 2050 (10%–15% in low-income nations), ~1.7 billion water-dependent jobs, and >50% of global food production, while closing the €6.5 trillion water infrastructure gap through 2040 generates €8.4 trillion in Gross Value Added and 206 million jobs.",
+    "Structured around the H Heuristics Six-Pillar Convergence Framework, the report evaluates blended finance and green/blue bonds to overcome utility underpricing and ~30% Non-Revenue Water losses; Seawater Reverse Osmosis (SWRO) learning curves (2.5–4.0 kWh/m3, $0.40–$0.80/m3) alongside AI digital twins and precision irrigation; the Water-Food-Energy-AI Nexus and universal WASH returns (BCR ~4.3:1, saving 1.4M lives/yr); circular Water Resource Recovery Facilities and Nature-Based Solutions; tiered Increasing Block Tariffs and subsidy reform; and market-shaping transboundary governance across a phased 2026–2050 roadmap."
+  ],
+  "themes": [
+    "Water Security",
+    "Polycrisis Resilience",
+    "Infrastructure Finance",
+    "Circular Economy"
+  ],
+  "keywords": [
+    "water security economics",
+    "water infrastructure gap",
+    "SWRO desalination",
+    "circular water economy",
+    "WASH",
+    "nature-based solutions",
+    "polycrisis resilience"
+  ]
+}
