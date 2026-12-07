@@ -1,0 +1,55 @@
+{
+  "seriesNumber": 119,
+  "title": "Climate Apocalypse Resilience",
+  "subtitle": "Preserving Humanity's Developmental Trajectory, Essential Societal Functions, and Systemic Survivability Under Extreme Climate-Change Scenarios",
+  "type": "Research Report",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "doi": "10.5281/zenodo.24911165",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24911165"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 31,
+  "language": "en",
+  "description": "Extends H Heuristics' Polycrisis Resilience architecture into a dedicated climate-tail-risk framework (2027–2100), introducing the weakest-link Climate Apocalypse Resilience Index (CARI), coupled-risk Monte Carlo modeling, five-pillar intersectional capabilities, WACC compression (14% to 6%), and a three-horizon global roadmap.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24911165) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Extending H Heuristics' Polycrisis Resilience architecture into a dedicated climate-tail-risk framework, this 31-page conceptual and empirical research monograph defines Climate Apocalypse Resilience (CAR) as the capacity of human, economic, institutional, technological, and infrastructural systems to withstand, adapt to, and recover from extreme climate-related disruptions while preserving essential societal functions, reducing human vulnerability, and maintaining long-term development potential through 2100. Rejecting both median-outcome complacency and climate fatalism, CAR shifts the analytical objective from static asset protection to preserving civilizational continuity under high-end warming pathways (2.5 °C–4.5 °C+), Earth system tipping cascades, empirical wet-bulb thermal limits (~30.5 °C–31.5 °C), and synchronized multi-breadbasket shocks.",
+    "Through 200,000-iteration Monte Carlo copula simulations across eight societal stress domains, the report shows that raising cross-domain correlation from 0.0 to 0.5 increases the annual probability of five or more simultaneous acute crises nearly 90-fold (to 3.54%, and 5.85% at ρ = 0.7). To expose hidden bottlenecks masked by arithmetic indices, it introduces the Climate Apocalypse Resilience Index (CARI) using geometric and harmonic weakest-link aggregation across five interdependent pillars, evaluates ten intersectional capabilities (led by islandable solar-plus-LFP microgrids, Cooling Access Economics, girls' education and primary health, climate-hardy food systems, and offline-first frugal edge AI), models blended-finance WACC compression from 14% toward 6% to close the $310–$365B/yr adaptation gap during the decisive 2027–2060 lock-in window, and projects a 76% reduction in late-century Severe Survivability-Risk population (from ~4.0B to ~0.95B by 2100) under an accelerated Clean Economic Convergence pathway."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Climate Resilience",
+    "Systemic Risk",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "climate apocalypse resilience",
+    "climate apocalypse resilience index",
+    "polycrisis resilience",
+    "weakest-link aggregation",
+    "coupled systemic risk",
+    "earth system tipping cascades",
+    "cooling access economics",
+    "WACC compression",
+    "clean economic convergence"
+  ]
+}
