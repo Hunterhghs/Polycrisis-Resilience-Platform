@@ -1,0 +1,55 @@
+{
+  "seriesNumber": 124,
+  "title": "Critical Polycrisis Threats to Human Wellbeing (2000–2100) and the H Heuristics Economic Architecture",
+  "subtitle": "Mapping Century-Scale Exposure Hazards to Structural, Financial, and Preventive Economic Frameworks",
+  "type": "Research Report",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "doi": "10.5281/zenodo.24913666",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24913666"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 23,
+  "language": "en",
+  "description": "Maps the most critical 21st-century polycrisis threats to human wellbeing (2000–2100)—air pollution, extreme heat, AMR, unsafe WASH, food insecurity, and sovereign debt/WACC asymmetry—onto the integrated H Heuristics Economic Architecture.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24913666) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Between 2000 and 2100, human wellbeing is governed less by isolated environmental or economic shocks than by a coupled polycrisis in which air pollution (6.7–7M premature deaths/yr), extreme heat (546k–710k deaths/yr; >1B lacking cooling access), bacterial antimicrobial resistance (4.71M associated deaths/yr), unsafe water and sanitation (2.1B lacking safely managed drinking water), agricultural disruption (2.1B moderately or severely food insecure), and sovereign debt distress (3.7B in countries spending more on debt interest than health or education) interact in super-additive feedback loops. Treating these crises through fragmented sectoral interventions or ex-post emergency bailouts consistently fails because the underlying physical, physiological, and fiscal transmission belts remain intact.",
+    "This 23-page monograph maps these century-scale exposure hazards onto the integrated H Heuristics Economic Architecture. Stacking targeted exposure subfields (Clean Cooking Economics, Cooling Access Economics, Essential Access Economics, and Preventive Development Economics), macroeconomic catch-up engines (Clean Economic Convergence and Clean Transition Economics), and capital-plumbing frameworks (Clean Development Finance, Clean Finance Economics, and Digital Finance Economics), the study demonstrates how bundled interventions generate 2.30x–3.40x development multipliers, compress developing-world WACC by 300–500 basis points, and avert up to 368 million premature deaths through 2100."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Clean Economic Convergence",
+    "Preventive Development Economics",
+    "Clean Development Finance"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "clean economic convergence",
+    "clean cooking economics",
+    "cooling access economics",
+    "human exposure economics",
+    "preventive development economics",
+    "clean development finance",
+    "essential access economics",
+    "universal basic infrastructure"
+  ]
+}
