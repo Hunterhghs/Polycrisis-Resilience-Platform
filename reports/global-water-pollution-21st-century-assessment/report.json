@@ -1,0 +1,54 @@
+{
+  "seriesNumber": 120,
+  "title": "Global Water Pollution: A 21st-Century Assessment",
+  "subtitle": "A Comprehensive Assessment of Global Freshwater and Marine Pollution, Major Pollutant Categories, Geographic Distribution, Economic and Environmental Consequences, Emerging Risks, and Strategies for Improving Water Quality Through 2100",
+  "type": "Research Report",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "doi": "10.5281/zenodo.24912850",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24912850"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 27,
+  "language": "en",
+  "description": "Assesses global freshwater and marine pollution, major pollutant categories, geographic disparities, macroeconomic GDP drag (0.8%–2.0%), emerging contaminants (PFAS, microplastics, AMR), and circular pathways to clean water through 2100.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24912850) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Water pollution has evolved from a localized industrial byproduct into a planetary-scale systemic risk affecting every continent, major river basin, and ocean gyre. Drawing on WHO/UN-Water SDG 6.3 monitoring, World Bank econometric analyses, OECD plastics modeling, and UNEP water quality assessments, this 27-page report documents that only 56% of global domestic wastewater and 27% of sampled industrial wastewater are safely treated, while >1.7 billion people consume fecally contaminated drinking water and diffuse agricultural runoff has overtaken point-source factories as the primary driver of eutrophication and >500 coastal hypoxic dead zones.",
+    "The assessment demonstrates that economic development transforms rather than eliminates water pollution: low-income nations face acute pathogen burdens, high-income economies confront nonpoint nutrient runoff, PFAS (detected in ~45% of US tap water), microplastics, and antimicrobial resistance, and middle-income economies endure a compressed triple burden. Quantifying downstream GDP growth losses of 0.8%–2.0% in heavily polluted basins and fiftyfold municipal treatment cost escalations, the report evaluates three 21st-century pathways through 2100 and details a circular transformation unlocking ~320 billion m3/year of reusable wastewater, precision 4R nutrient stewardship, zero-liquid-discharge industrial chemistry, and Sponge City green-gray infrastructure."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Water Security",
+    "Environmental Economics",
+    "Circular Economy"
+  ],
+  "keywords": [
+    "global water pollution",
+    "freshwater quality",
+    "marine pollution",
+    "wastewater reuse",
+    "PFAS",
+    "microplastics",
+    "eutrophication",
+    "polycrisis resilience"
+  ]
+}
