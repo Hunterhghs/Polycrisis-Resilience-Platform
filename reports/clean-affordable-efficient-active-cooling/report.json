@@ -1,0 +1,54 @@
+{
+  "seriesNumber": 123,
+  "title": "Clean, Affordable, Efficient Active Cooling",
+  "subtitle": "Expanding Access to Ultra-Efficient Heat Pumps, District Cooling, and Low-GWP Refrigerants Paired with Institutional Heat-Action Plans, Cooling Centers, Nighttime Work Shifts, and Occupational Wet-Bulb Thresholds",
+  "type": "Research Report",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "doi": "10.5281/zenodo.24913127",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/24913127"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Unites ultra-efficient heat pumps, urban district cooling, and low-GWP refrigerants with institutional Heat-Action Plans (HAPs), solar-backed cooling centers, nighttime work shifts, and occupational Wet-Bulb Globe Temperature (WBGT) thresholds.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.24913127) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Extreme heat has transitioned from an episodic seasonal nuisance into a structural, year-round threat to human survivability, macroeconomic stability, and public infrastructure, with over one billion people lacking access to reliable cooling in regions where daily temperatures regularly exceed 35 °C. Yet conventional mechanical cooling expansion creates a dangerous 'Cooling Paradox': UNEP Global Cooling Watch 2025 data show cooling and refrigeration emissions reached 4.1 GtCO2e in 2022 and risk surging past 7 GtCO2e under Business-as-Usual as global AC stock triples from 2 billion to 5.6 billion units by 2050. This 24-page report operationalizes the H Heuristics Concept Development framework for Clean, Affordable, Efficient Active Cooling—demonstrating how a Sustainable Cooling Pathway cuts 2050 installed cooling capacity by ~40%, slashes emissions by 64% before full grid decarbonization, and unlocks US$17 trillion in cumulative electricity savings (2025–2050).",
+    "Rejecting the false dichotomy between mitigation and adaptation, the framework integrates two mutually reinforcing pillars: (1) Clean, Affordable Active Cooling Technologies—spanning variable-speed inverter and 120V plug-in window heat pumps (SCOP 4.0–6.0+), urban district cooling with thermal energy storage and free-cooling heat sinks (35%–50% electricity savings), and low-GWP/natural refrigerants (R-290, R-744, R-717) with factory-sealed leakage reductions of 89%–95%; and (2) Institutional Heat-Action Plans (HAPs)—interlinking National Cooling Action Plans with municipal early warning systems, solar+BESS microgrid cooling centers, structured nighttime work shifts, and occupational Wet-Bulb Globe Temperature (WBGT) thresholds—backed by Cooling-as-a-Service, utility on-bill financing, and bulk public procurement."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Cooling Access Economics",
+    "Human Survivability",
+    "Clean Transition"
+  ],
+  "keywords": [
+    "clean active cooling",
+    "cooling access economics",
+    "heat pumps",
+    "district cooling",
+    "low-GWP refrigerants",
+    "heat-action plans",
+    "WBGT thresholds",
+    "polycrisis resilience"
+  ]
+}
