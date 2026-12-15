@@ -1,0 +1,54 @@
+{
+  "seriesNumber": 127,
+  "title": "Human Exposure to Rising Temperatures Throughout the 21st Century",
+  "subtitle": "Demographic Concentration, Urban Heat, Labor Productivity, Cooling Infrastructure, and Economic Adaptation",
+  "type": "Research Report",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "doi": "10.5281/zenodo.25232440",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25232440"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 20,
+  "language": "en",
+  "description": "Establishes a three-part analytical distinction among physical temperature change, population exposure, and human vulnerability\u2014showing how accelerated economic convergence, clean-powered active and passive cooling, resilient healthcare, and technological diffusion can cut projected 21st-century heat mortality and productivity losses by 55% to 75%.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.25232440) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "This monograph examines how human exposure to rising temperatures is likely to evolve throughout the twenty-first century, with particular attention to the geographical distribution of populations, demographic expansion and aging, urbanization, economic development, and the interaction between extreme heat and systemic stressors. Addressing the central research question\u2014how many people will be exposed to increasingly dangerous temperatures throughout this century, where exposure will be concentrated, and how economic and technological development will influence humanity's ability to adapt\u2014we establish a rigorous three-part analytical distinction among physical temperature change, population exposure, and human vulnerability.",
+    "Synthesizing global mortality and labor-productivity econometrics, generational heat-exposure projections, urban heat-island studies, and air-conditioning and clean-electricity adaptation panels, we show that rising physical exposure does not mechanically translate into equivalent increases in human vulnerability. While global heat exposure is already expanding rapidly\u2014affecting 70% of humanity with 90+ days of strong heat stress annually, threatening 177\u2013246 million additional older adults by mid-century, and costing an estimated 640 billion potential working hours (US$1.09 trillion) in 2024\u2014accelerated economic convergence, clean-powered active and passive cooling, resilient healthcare, and technological diffusion can slash projected heat-related mortality and productivity losses by 55% to 75% through 2100."
+  ],
+  "themes": [
+    "Human Exposure",
+    "Extreme Heat",
+    "Cooling Access",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "human heat exposure",
+    "temperature change vs. vulnerability",
+    "demographic aging and urbanization",
+    "heat labor productivity losses",
+    "cooling access and clean electricity",
+    "economic convergence and adaptation",
+    "21st-century climate risk",
+    "polycrisis resilience"
+  ]
+}
