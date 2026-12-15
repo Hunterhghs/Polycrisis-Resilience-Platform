@@ -1,0 +1,53 @@
+{
+  "seriesNumber": 128,
+  "title": "The Long-Term Global Demographic Transition and the Persistence of Human Survivability Risk",
+  "subtitle": "Demographic Redistribution, Institutional Adaptation, Polycrisis Exposure, and Deep-Time Convergence Trajectories",
+  "type": "Research Report",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "doi": "10.5281/zenodo.25249951",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25249951"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 20,
+  "language": "en",
+  "description": "Establishes a three-part analytical distinction among demographic transformation, geographic concentration of vulnerability, and persistent survivability risk\u2014formalizing Structural Survivability Lock-In and evaluating Clean Economic Convergence escape velocity from 2100 to millennial and geological timescales.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.25249951) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Could humanity experience a prolonged historical epoch in which demographic redistribution, environmental deterioration, institutional fragility, and interconnected systemic risks combine to leave large portions of the global population living under persistently unsafe conditions? Approaching this question as a rigorous long-term systems inquiry rather than a predetermined collapse narrative, this monograph establishes a three-part analytical distinction among demographic transformation (sub-replacement contraction in Western and East Asian economies, rapid population growth in Sub-Saharan Africa, and long-run intercontinental ancestry evolution), geographic concentration of vulnerability (rising human exposure to overlapping climate, health, economic, and security stressors), and persistent survivability risk.",
+    "We formalize the concept of Structural Survivability Lock-In\u2014a self-reinforcing macroeconomic and ecological trap in which compound shocks, non-convex poverty dynamics, and intergenerational human-capital scarring stabilize median living conditions persistently below safe physiological and economic thresholds. Synthesizing global demographic projections, macroeconomic growth and poverty-trap econometrics, climate-mortality adaptation studies, and deep-time discounting theory, we evaluate persistence risks across millennial, million-year, and billion-year horizons alongside the countervailing escape velocity offered by accelerated Clean Economic Convergence, technological diffusion, and resilient institutional design through 2100 and beyond."
+  ],
+  "themes": [
+    "Demographic Transition",
+    "Survivability Risk",
+    "Polycrisis Resilience",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "global demographic transition",
+    "structural survivability lock-in",
+    "polycrisis exposure",
+    "Sub-Saharan African demographic growth",
+    "poverty traps and intergenerational scarring",
+    "clean economic convergence",
+    "deep-time civilizational resilience"
+  ]
+}
