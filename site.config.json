@@ -46,6 +46,7 @@
   },
   "doiLinkOverrides": {
     "10.5281/zenodo.25328023": "https://zenodo.org/records/25328023",
-    "10.5281/zenodo.25328236": "https://zenodo.org/records/25328236"
+    "10.5281/zenodo.25328236": "https://zenodo.org/records/25328236",
+    "10.5281/zenodo.25328600": "https://zenodo.org/records/25328600"
   }
 }
