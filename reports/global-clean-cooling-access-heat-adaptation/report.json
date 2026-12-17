@@ -1,0 +1,55 @@
+{
+  "seriesNumber": 132,
+  "title": "Global Clean Cooling Access and the Economics of Heat Adaptation",
+  "subtitle": "An Empirical Assessment of Extreme Heat Mortality, Cooling Access Equity, Labor Productivity Losses, Cold-Chain Economics, Grid Peak Load, HFC Refrigerant Phase-Down, Passive Urban Design, and Scalable Finance for a Warming Planet",
+  "type": "Research Report",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "doi": "10.5281/zenodo.25328023",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25328023"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 20,
+  "language": "en",
+  "description": "Shows how passive-first design, efficient equipment, Kigali HFC phase-down and intact cold chains can protect over 1 billion high-risk people and unlock $17T in savings by 2050.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.25328023) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Extreme heat is becoming a binding global economic and public-health constraint. SEforALL's Chilling Prospects 2025 finds more than 1 billion people across 77 high-impact nations at high risk from lack of cooling access (695 million urban poor and 309 million rural poor), with another 2.83 billion at medium risk due to affordability barriers. The Lancet Countdown (2025) finds heat exposure erased 639 billion potential labor hours in 2024 ($1.09 trillion in lost earnings; $1.07 trillion or 0.91% of global GDP in 2025).",
+    "Replicating twentieth-century, inefficient air conditioning risks a heat-emissions feedback loop: UNEP's Global Cooling Watch 2025 projects cooling equipment capacity could more than triple from 22 TW in 2022 to 68 TW by 2050 under business-as-usual trends. A passive-first, high-efficiency, low-GWP Sustainable Cooling Pathway trims 2050 equipment stock by about 40%, cuts emissions 64% below business-as-usual (to 2.6 GtCO2e), saves 8,500 TWh per year ($1.3 trillion per year) in 2050, and unlocks $17 trillion in cumulative savings from 2025 to 2050. The report covers cooling as critical infrastructure, access gaps, heat mortality and labor losses, cold chains for food and vaccines, grid peak load, the Kigali HFC phase-down, passive and urban heat design, off-grid solar and Cooling-as-a-Service models, India's ICAP and peer national frameworks, and adaptation finance through 2050."
+  ],
+  "themes": [
+    "Climate Adaptation",
+    "Polycrisis Resilience",
+    "Energy Economics",
+    "Heat Adaptation"
+  ],
+  "keywords": [
+    "clean cooling",
+    "heat adaptation",
+    "extreme heat",
+    "cooling access",
+    "cold chain",
+    "HFC phase-down",
+    "Kigali Amendment",
+    "passive cooling",
+    "polycrisis resilience"
+  ]
+}
