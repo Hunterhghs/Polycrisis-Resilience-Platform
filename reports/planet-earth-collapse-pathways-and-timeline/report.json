@@ -1,0 +1,155 @@
+{
+  "seriesNumber": 138,
+  "title": "Planet Earth Collapse Pathways and Timeline",
+  "subtitle": "Western Institutional Dissolution, Global Polycrisis Cascades, and Deep-Time Endpoints",
+  "type": "Research Report",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "doi": "10.5281/zenodo.25361893",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25361893"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "A three-tier assessment separating Western institutional decay, global polycrisis collapse and existential tail risks, from 2026 to deep time.",
+  "contribution": "Provides a three-tier taxonomy (institutional dissolution, polycrisis collapse, extinction and deep-time endpoints) that separates high-confidence near-term decay from contingent tail risks and points governance at systemic circuit breakers.",
+  "abstract": [
+    "Public debate often conflates political polarization or fiscal stress with total societal collapse, and treats severe climate disruption as synonymous with human extinction. This report separates three nested tiers of risk and assesses each against peer-reviewed evidence: Tier I, institutional dissolution of the post-1945 Western order; Tier II, global polycrisis collapse; and Tier III, acute anthropogenic tail risks, biosphere collapse and deep-time astrophysical endpoints.",
+    "Near-term evidence (2026-2050) clusters in Tier I and early Tier II. Advanced-economy gross public debt reached 107.8 percent of GDP in 2026 (Japan 199.4 percent, Italy 137.9 percent, United States 126.8 percent; IMF, 2026), and old-age dependency ratios approach 54-81 per 100 working-age adults by 2050. The Potsdam Institute's Planetary Health Check 2025 finds seven of nine planetary boundaries breached, while warming of 1.5-3.0°C places multiple tipping elements in self-reinforcing territory (Armstrong McKay et al., 2022). Tier III human extinction in the 21st century remains a low-probability, extreme-impact tail dominated by nuclear winter (more than 5 billion modeled famine deaths in a full-scale exchange; Xia et al., 2022), engineered pandemics and unaligned frontier technologies. Earth's oxygenated atmosphere is expected to persist for roughly 1.08 billion years (Ozaki and Reinhard, 2021).",
+    "None of the near-term pathways is deterministic. Calibrating policy to probability, severity and irreversibility directs scarce governance capital toward high-leverage circuit breakers while avoiding both fatalism and complacency. The 24-page monograph rests on 36 verified external references and no self-citations."
+  ],
+  "themes": [
+    "Systemic & Existential Risk",
+    "Collapse Pathways",
+    "Polycrisis Resilience",
+    "Planetary Boundaries"
+  ],
+  "keywords": [
+    "collapse pathways",
+    "polycrisis",
+    "existential risk",
+    "planetary boundaries",
+    "climate tipping points",
+    "sovereign debt",
+    "demographic aging",
+    "nuclear winter",
+    "systemic risk governance",
+    "deep-time planetary endpoints"
+  ],
+  "coreProposition": "Near-term collapse risks over 2026-2100 are contingent and governable. High-confidence institutional decay (Tier I), coupled ecological polycrisis dynamics (Tier II) and low-probability anthropogenic tail risks (Tier III) need separate analysis, and deep-time astrophysical endpoints lie roughly a billion years ahead.",
+  "keyFindings": [
+    {
+      "title": "Western fiscal and demographic strain is the highest-confidence near-term pathway.",
+      "text": "Advanced-economy gross public debt reached 107.8% of GDP in 2026, led by Japan (199.4%), Italy (137.9%) and the United States (126.8%), while old-age dependency ratios approach 54-81 per 100 working-age adults by 2050."
+    },
+    {
+      "title": "Seven of nine planetary boundaries are breached.",
+      "text": "The Potsdam Institute's Planetary Health Check 2025 includes ocean acidification (Ω = 2.84 against a 2.86 safe threshold), narrowing ecological buffers against food, water and weather shocks."
+    },
+    {
+      "title": "Warming of 1.5-3.0°C puts multiple tipping elements into self-reinforcing territory.",
+      "text": "Greenland and West Antarctic ice sheets, tropical coral reefs and permafrost are at risk, with Amazon dieback and AMOC weakening possible later (Armstrong McKay et al., 2022)."
+    },
+    {
+      "title": "Tier III extinction risk is a low-probability tail dominated by human-made hazards.",
+      "text": "Full-scale nuclear winter is modeled to cause more than 5 billion famine deaths (Xia et al., 2022); engineered pandemics and unaligned frontier AI make up the rest of the tail, not asteroids or supervolcanoes."
+    },
+    {
+      "title": "Deep-time endpoints sit in a separate register.",
+      "text": "Earth's oxygenated atmosphere is projected to last about 1.08 ± 0.14 billion years (Ozaki and Reinhard, 2021)."
+    }
+  ],
+  "bottomLine": "None of the Tier I-II pathways is deterministic: historical civilizations have repeatedly absorbed fiscal crises and hegemonic transitions through institutional redesign, and treating tail risks as unthinkable invites governance failure.",
+  "contents": [
+    {
+      "number": "-",
+      "title": "Executive Summary and Epistemic Risk Scorecard",
+      "description": "Cross-tier synthesis",
+      "page": 2
+    },
+    {
+      "number": "1",
+      "title": "Analytical Taxonomy: Dissolution, Polycrisis Collapse and Extinction",
+      "description": "Conceptual framework",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "Tier I: Western World Dissolution: Debt, Demography and Institutions",
+      "description": "2026-2050 / 2050-2100",
+      "page": 6
+    },
+    {
+      "number": "3",
+      "title": "Tier I: Geopolitical Realignment and Reserve-Currency Fracture",
+      "description": "2026-2075",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Tier II: Global Polycrisis Architecture: Coupling and Cascades",
+      "description": "2026-2100",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Tier II: Ecological Overshoot, Boundaries and Climate Tipping Points",
+      "description": "2026-2200+",
+      "page": 12
+    },
+    {
+      "number": "6",
+      "title": "Tier II: Food Systems, Water Stress and Mass Displacement Cascades",
+      "description": "2030-2100",
+      "page": 14
+    },
+    {
+      "number": "7",
+      "title": "Tier III: Acute Triggers: Nuclear Winter, Biosecurity and Frontier AI",
+      "description": "2026-2100 (tail risk)",
+      "page": 16
+    },
+    {
+      "number": "8",
+      "title": "Tier III: Biosphere Collapse, Extinction and Deep-Time Endpoints",
+      "description": "2100 to 10^9 years",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Integrated Pathways and Timeline Synthesis (2026 to Deep Time)",
+      "description": "Multi-horizon matrix",
+      "page": 20
+    },
+    {
+      "number": "10",
+      "title": "Resilience, Deterrence and Systemic Risk Governance",
+      "description": "Policy architecture",
+      "page": 22
+    },
+    {
+      "number": "-",
+      "title": "References and Methodological Note (36 verified external sources)",
+      "description": "Scholarly apparatus",
+      "page": 24
+    }
+  ]
+}
