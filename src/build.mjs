@@ -7,7 +7,7 @@ import { readFile, writeFile, mkdir, rm, readdir, copyFile, stat, cp } from 'nod
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, stripTags, truncate, parseDate, doiUrl, bibtex, ris } from './lib.mjs';
+import { esc, stripTags, truncate, parseDate, doiUrl, setDoiOverrides, bibtex, ris } from './lib.mjs';
 import { reportPage, homePage, archivePage, archivePath, notFoundPage } from './templates.mjs';
 import { conceptPage, CONCEPT_PATH } from './concept.mjs';
 
@@ -54,6 +54,7 @@ async function imageSize(file) {
 
 async function loadSite() {
   const site = await readJson(path.join(ROOT, 'site.config.json'));
+  setDoiOverrides(site.doiLinkOverrides);
   site.siteUrl = (process.env.SITE_URL || site.siteUrl).replace(/\/+$/, '');
   if (!site.publisher.url) site.publisher.url = site.siteUrl;
   // Listing sizes: reports on the home page, per archive page, and in the Atom feed.

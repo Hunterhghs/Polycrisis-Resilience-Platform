@@ -43,7 +43,12 @@ export const monthYear = (iso) => {
 
 export const slashDate = (iso) => iso.replace(/-/g, '/');
 
-export const doiUrl = (doi) => (doi ? `https://doi.org/${doi}` : '');
+// DOIs that are published but not yet resolvable at doi.org can be pointed at their repository record
+// via "doiLinkOverrides" in site.config.json ({ "10.5281/zenodo.123": "https://zenodo.org/records/123" }).
+// Remove an entry once doi.org resolves it.
+let doiOverrides = {};
+export const setDoiOverrides = (map = {}) => { doiOverrides = map || {}; };
+export const doiUrl = (doi) => (doi ? doiOverrides[doi] || `https://doi.org/${doi}` : '');
 
 // "Hughes, H." style initials for author lists
 const initials = (given = '') =>
