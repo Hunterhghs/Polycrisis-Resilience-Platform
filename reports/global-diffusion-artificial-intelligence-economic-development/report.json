@@ -1,0 +1,55 @@
+{
+  "seriesNumber": 136,
+  "title": "The Global Diffusion of Artificial Intelligence and Its Implications for Economic Development",
+  "subtitle": "Cross-Country Diffusion Channels, Structural Transformation, Low-Resource Language Exclusion, Open-Weight Economics, Frontline Public-Service Deployment, and Institutional Readiness Across Emerging and Developing Economies",
+  "type": "Research Report",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "doi": "10.5281/zenodo.25329453",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25329453"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 20,
+  "language": "en",
+  "description": "Assesses whether AI narrows or widens global income gaps, finding institutional readiness, open-weight models and local-language data decide the outcome for developing economies.",
+  "contribution": "Archival Zenodo-DOI edition (10.5281/zenodo.25329453) published on the H Heuristics Polycrisis Resilience Platform.",
+  "abstract": [
+    "Artificial intelligence is spreading across borders faster than any prior general-purpose technology, yet the economic conditions required to capture its benefits remain profoundly unequal. UNCTAD's Technology and Innovation Report 2025 projects the global AI market reaching $4.8 trillion by 2033, while noting that just 100 companies account for 40 percent of global corporate R&D spending and 118 countries, overwhelmingly in the Global South, remain absent from major global AI governance discussions. WTO modeling suggests AI could raise global GDP by 12 to 13 percent by 2040, but if lower-income economies fail to close infrastructure and skills gaps their income gains reach just 8 percent, against 14 percent for high-income economies; if they close half of their digital infrastructure gap and diffuse AI broadly, projected gains climb to 15 percent.",
+    "This 20-page report evaluates AI not through an OECD-centric labor-automation lens but as a cross-country development-diffusion challenge. Synthesizing Stanford HAI's AI Index, the World Bank's Digital Progress and Trends Report 2025, the IMF's AI Preparedness Index, ILO occupational exposure estimates, and UNESCO's readiness assessments, it examines diffusion and divergence, compute and model concentration, open-weight models and collapsing inference costs, low-resource language exclusion, frontline deployment in agriculture, health, education and government, services-led growth and BPO disruption, sovereign AI versus regional shared compute, and governance readiness, and sets out an inclusive diffusion roadmap for developing economies for 2026-2035."
+  ],
+  "themes": [
+    "Artificial Intelligence",
+    "Development Economics",
+    "Polycrisis Resilience",
+    "Technology Diffusion"
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "AI diffusion",
+    "economic development",
+    "open-weight models",
+    "low-resource languages",
+    "digital infrastructure",
+    "emerging economies",
+    "AI governance",
+    "polycrisis resilience"
+  ]
+}
