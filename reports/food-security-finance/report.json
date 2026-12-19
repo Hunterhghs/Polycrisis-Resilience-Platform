@@ -1,0 +1,149 @@
+{
+  "seriesNumber": 141,
+  "title": "Food Security Finance",
+  "subtitle": "Financial Mechanisms, Blended Capital Stacks, and Risk-Sharing Frameworks for Resilient Agrifood Systems, Smallholder Credit, and Affordable Healthy Diets",
+  "type": "Research Report",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "doi": "10.5281/zenodo.25427432",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25427432"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Maps the financial instruments and blended capital stacks that can close the smallholder credit gap and make healthy diets affordable.",
+  "contribution": "Defines Food Security Finance and maps credit, insurance, storage, blended-guarantee, subsidy-repurposing and sovereign shock-window instruments along the agrifood value chain.",
+  "abstract": [
+    "Global agrifood systems impose up to $12 trillion a year in hidden health, climate and ecological costs while leaving 2.7 billion people priced out of a healthy diet. This monograph defines Food Security Finance as the study and development of financial mechanisms, instruments and investment frameworks that mobilize, allocate and distribute capital to strengthen food security, agricultural resilience, food-system infrastructure and access to reliable nutrition.",
+    "FAO's State of Food Security and Nutrition 2026 reports about 645 million people (7.8 percent) chronically hungry in 2025, 2.1 billion with moderate or severe food insecurity, and 2.7 billion unable to afford a healthy diet ($4.28 PPP a day); Africa overtook Asia in absolute hunger (309 million against 292 million). Work under the UN Food Systems Summit puts annual transformation needs at $300-400 billion, against $6-12 trillion in hidden costs. The smallholder credit gap is about $170 billion (70 percent unmet), agriculture's share of global credit has slipped to 2.30 percent from 2.62 percent, and 87 percent of $540 billion a year in agricultural support is distorting.",
+    "The report covers true-cost macroeconomics, smallholder and agri-SME financing gaps, risk-transfer instruments (weather index insurance, warehouse receipts, off-take contracts), cold-chain and irrigation finance, digital agfintech, blended capital stacks and guarantees, subsidy repurposing, and sovereign shock facilities such as the IMF Food Shock Window, with country cases for Kenya, India, Brazil and Ethiopia. Stylized regional splits and subsidy-reallocation bars are analytical syntheses anchored to cited benchmarks."
+  ],
+  "themes": [
+    "Food Security",
+    "Development Finance",
+    "Agrifood Systems",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "food security finance",
+    "agricultural finance",
+    "smallholder credit",
+    "blended finance",
+    "weather index insurance",
+    "agrifood systems",
+    "healthy diet affordability",
+    "subsidy repurposing",
+    "warehouse receipts",
+    "agricultural fintech"
+  ],
+  "coreProposition": "Food systems hold an extraordinary capital misallocation: hidden costs of $6-12 trillion a year, a $300-400 billion annual transformation need, and a smallholder credit gap of about $170 billion. Layering concessional, guarantee and commercial capital along the value chain, and repurposing distorting subsidies, can mobilize capital where food security is actually produced.",
+  "keyFindings": [
+    {
+      "title": "Hunger persists despite sufficient calories.",
+      "text": "About 645 million people (7.8%) were chronically hungry in 2025 and 2.7 billion could not afford a healthy diet at $4.28 PPP a day (FAO SOFI 2026). Africa now has more hungry people than Asia, 309 million to 292 million."
+    },
+    {
+      "title": "Transformation need is small against hidden costs.",
+      "text": "Annual transformation investment of $300-400 billion compares with $6-12 trillion in hidden health, climate and ecological costs (UN Food Systems Summit; FAO SOFA)."
+    },
+    {
+      "title": "Smallholders are credit-starved.",
+      "text": "The smallholder financing gap is about $170 billion, 70% unmet, and agriculture's share of global credit fell to 2.30% from 2.62% (Dalberg/CGAP 2026; FAO)."
+    },
+    {
+      "title": "Public support is mostly distorting.",
+      "text": "87% of roughly $540 billion a year in agricultural producer support is distorting, a pool available for repurposing (FAO/UNDP/UNEP)."
+    },
+    {
+      "title": "Agrifood climate finance is thin.",
+      "text": "Tracked agrifood climate finance averaged $28.5 billion (4.3% of climate finance) in 2019/20, about 7% by CPI's 2025 update."
+    }
+  ],
+  "bottomLine": "Closing the food-security financing gap is a problem of capital structure and risk-sharing across the value chain, not a shortage of food.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Hunger, Hidden Costs and the Transformation Gap",
+      "description": "FAO SOFI 2026; SOFA",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "The Smallholder and Agri-SME Financing Gap",
+      "description": "Dalberg / CGAP 2026",
+      "page": 6
+    },
+    {
+      "number": "3",
+      "title": "Agricultural Credit Allocation Across Regions",
+      "description": "FAO credit 2014-2024",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Risk Constraints, Insurance and Bundled Contracts",
+      "description": "Karlan (2014); Carter",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Value-Chain, Storage, Cold-Chain and Irrigation Finance",
+      "description": "Warehouse receipts and PPPs",
+      "page": 12
+    },
+    {
+      "number": "6",
+      "title": "Digital AgFintech, Credit Scoring and Savings",
+      "description": "Suri and Udry (2022); CGAP",
+      "page": 14
+    },
+    {
+      "number": "7",
+      "title": "Blended Finance, Guarantees and Climate Flows",
+      "description": "CPI 2025; World Bank",
+      "page": 16
+    },
+    {
+      "number": "8",
+      "title": "Repurposing Subsidies and Public-Goods Spending",
+      "description": "FAO/UNDP/UNEP $540B",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Sovereign Shock Windows and the Global Reform Agenda",
+      "description": "IMF FSW; WFP; IFAD",
+      "page": 20
+    },
+    {
+      "number": "-",
+      "title": "Synthesis: Instrument Comparison Matrix and Country Cases",
+      "description": "Kenya, India, Brazil, Ethiopia",
+      "page": 22
+    },
+    {
+      "number": "-",
+      "title": "References and Methodological Note (34 sources)",
+      "description": "Zero self-citations verified",
+      "page": 24
+    }
+  ]
+}
