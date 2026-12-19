@@ -1,0 +1,149 @@
+{
+  "seriesNumber": 140,
+  "title": "Catastrophe Risk Finance",
+  "subtitle": "Economic Mechanisms for Financing Catastrophic Losses Through Insurance, Reinsurance, Catastrophe Bonds, Sovereign Risk Pools, and Contingent Financing",
+  "type": "Research Report",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "doi": "10.5281/zenodo.25426967",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25426967"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Explains how layered retention, contingent credit, insurance, catastrophe bonds and risk pools can pre-finance disaster losses and narrow global protection gaps.",
+  "contribution": "Defines Catastrophe Risk Finance and sets out a five-layer instrument framework for pre-arranged capital that keeps catastrophic shocks from destabilizing sovereign budgets and insurer balance sheets.",
+  "abstract": [
+    "Catastrophes generate strongly correlated, fat-tailed losses that strike thousands or millions of balance sheets at once. Unlike idiosyncratic risks that obey the law of large numbers, they exhaust domestic savings, bankrupt undercapitalized insurers and push governments into costly post-disaster borrowing or austerity. This monograph defines Catastrophe Risk Finance as the field concerned with mobilizing, allocating, transferring and deploying financial resources to absorb catastrophic losses from natural disasters, climate hazards, pandemics, infrastructure failures and other systemic shocks.",
+    "Swiss Re Institute sigma data put global natural-catastrophe economic losses at $318 billion in 2024 (57 percent uninsured; later revised to $338 billion) and $220 billion in 2025 (a record 49 percent insured). Catastrophe-bond issuance reached a record $25.9 billion in 2026 (Artemis), OECD countries insured only 32 percent of flood losses over 2000-2024, and CCRIF has paid out more than $483 million across 82 disbursements to 35 members.",
+    "The report evaluates five risk-layering instruments: sovereign risk retention, contingent credit such as World Bank Cat DDOs, indemnity and parametric insurance, insurance-linked securities, and regional sovereign risk pools (CCRIF, ARC, PCRIF, SEADRIF). It closes with comparative case studies of Jamaica, the Philippines, Lao PDR and the United States. Regional protection-gap, disbursement-speed and spread-cycle figures are synthesized conceptual benchmarks."
+  ],
+  "themes": [
+    "Disaster Risk Finance",
+    "Insurance and Reinsurance",
+    "Fiscal Resilience",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "catastrophe risk finance",
+    "catastrophe bonds",
+    "parametric insurance",
+    "sovereign risk pools",
+    "reinsurance",
+    "insurance protection gap",
+    "contingent financing",
+    "disaster risk financing",
+    "insurance-linked securities",
+    "fiscal resilience"
+  ],
+  "coreProposition": "Catastrophe losses are correlated and fat-tailed, so they cannot be pooled away like ordinary risks. Pre-arranged capital, layered from retention through contingent credit, insurance, reinsurance and capital markets to extreme-tail backstops, closes protection gaps while preserving fiscal and financial stability.",
+  "keyFindings": [
+    {
+      "title": "The protection gap is persistent.",
+      "text": "Natural-catastrophe economic losses were $318 billion in 2024 (57% uninsured) and $220 billion in 2025 (49% insured, a record), per Swiss Re sigma. OECD countries insured only 32% of flood losses over 2000-2024."
+    },
+    {
+      "title": "Insured losses keep compounding.",
+      "text": "Insured losses grow 5-7% a year in real terms, implying about $148 billion in 2026 under trend conditions and up to $320 billion in a 1-in-10 peak-loss year."
+    },
+    {
+      "title": "Capital markets are now a core layer.",
+      "text": "Catastrophe-bond issuance reached a record $25.9 billion in 2026 (Artemis)."
+    },
+    {
+      "title": "Sovereign pools pay out fast.",
+      "text": "CCRIF has paid more than $483 million across 82 disbursements to 35 members."
+    },
+    {
+      "title": "Five layers, matched to loss frequency and severity.",
+      "text": "Retention and reserves, contingent financing, insurance and pools, reinsurance and ILS, and extreme-tail backstops."
+    }
+  ],
+  "bottomLine": "Financing extreme shocks before they happen, layer by layer, is what keeps correlated catastrophes from becoming sovereign budget crises or insurer failures.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Theoretical Foundations and the Global Protection Gap",
+      "description": "Swiss Re sigma 2016-2025",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "Peril Dynamics and Regional Protection Gaps",
+      "description": "OECD 2026",
+      "page": 6
+    },
+    {
+      "number": "3",
+      "title": "Risk Retention and Sovereign Contingent Financing",
+      "description": "World Bank Cat DDO",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Traditional Indemnity and Parametric Insurance",
+      "description": "Jaffee and Russell; Clarke and Dercon",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Reinsurance Markets and Pricing Cycle Dynamics",
+      "description": "Froot (2001)",
+      "page": 12
+    },
+    {
+      "number": "6",
+      "title": "Insurance-Linked Securities and Catastrophe Bonds",
+      "description": "Artemis, Dec 2026",
+      "page": 14
+    },
+    {
+      "number": "7",
+      "title": "Sovereign and Sub-Sovereign Risk Pools and PPPs",
+      "description": "CCRIF, ARC, SEADRIF",
+      "page": 16
+    },
+    {
+      "number": "8",
+      "title": "Fiscal Resilience, Macro-Stability and Adaptation",
+      "description": "IMF, BIS, Global Shield",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Optimal Instrument Design and Emerging Frontiers",
+      "description": "Pandemic, cyber and grid risk",
+      "page": 20
+    },
+    {
+      "number": "-",
+      "title": "Synthesis: Comparative Matrix and Country Case Studies",
+      "description": "Jamaica, Philippines, Lao PDR, US",
+      "page": 22
+    },
+    {
+      "number": "-",
+      "title": "References and Methodological Note (34 sources)",
+      "description": "Zero self-citations verified",
+      "page": 24
+    }
+  ]
+}
