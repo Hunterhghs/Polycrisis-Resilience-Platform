@@ -1,0 +1,149 @@
+{
+  "seriesNumber": 139,
+  "title": "Optimizing Humanity's Demographic and Survivability Trajectory",
+  "subtitle": "A Global Framework for Addressing Demographic-Exposure, Clean Economic Development, and Long-Term Human Survivability",
+  "type": "Research Report",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "doi": "10.5281/zenodo.25421525",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25421525"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Argues that where people live, and the capacity of those places to cope with compounding stress, matters more than total population for survivability through 2100.",
+  "contribution": "Integrates clean economic convergence, polycrisis resilience and trajectory optimization into one framework, with an Adaptive Capacity-Exposure Differential (ACED) for measuring whether exposure or capacity is winning through the 2084 population peak.",
+  "abstract": [
+    "Global demographic debates routinely mistake raw population size for systemic destiny. This report argues that demographic change is not necessarily the problem itself: 21st-century survivability risk is driven by the interaction between where populations grow or relocate, the conditions in which they live, and the capacity of those environments to support human development under compounding stress.",
+    "The United Nations World Population Prospects 2024 project a global peak near 10.3 billion in the mid-2080s, easing to 10.2 billion by 2100. That plateau masks sharp divergence: 63 countries housing 28 percent of humanity have already peaked, while Sub-Saharan Africa is projected to nearly triple from 1.2 billion in 2024 to 3.4 billion by 2100, across regions facing rapid urbanization, fiscal constraints and rising heat stress. Other anchors include 2.0-3.7 billion people exposed to leaving the human climate niche under 2.7°C of warming (Lenton et al., 2023), an adaptation-finance need of $310-365 billion a year against about $26 billion in public flows (UNEP, 2025), and 2.1 billion people without clean cooking, linked to 3.2 million deaths a year (WHO, 2025).",
+    "The monograph integrates three pillars (Clean Economic Convergence, Polycrisis Resilience and Trajectory Optimization) across nine workstreams: economic development, demography, geography, urbanization, technology, finance, environmental health, institutions and measurement. It sets three objectives, reducing exposure, reducing vulnerability and accelerating adaptive capacity, and closes with a 2026-2050 roadmap and regional priorities. Illustrative ACED trajectories are conceptual scenarios, not econometric forecasts."
+  ],
+  "themes": [
+    "Demography",
+    "Human Survivability",
+    "Polycrisis Resilience",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "demographic transition",
+    "human survivability",
+    "population projections",
+    "climate exposure",
+    "urbanization",
+    "adaptation finance",
+    "clean cooking",
+    "adaptive capacity",
+    "clean economic convergence",
+    "polycrisis resilience"
+  ],
+  "coreProposition": "Humanity must build the economic, technological, demographic, institutional and environmental capacity to stop population growth, demographic redistribution and expanding exposure to polycrisis from hardening into persistent survivability traps: reduce the number of people exposed to overlapping threats, reduce the severity of those threats, and expand the capacity of societies to escape conditions that reproduce vulnerability across generations.",
+  "keyFindings": [
+    {
+      "title": "Population size is not destiny.",
+      "text": "World population is projected to peak near 10.3 billion in the mid-2080s and ease to 10.2 billion by 2100 (UN DESA WPP 2024), but 63 countries with 28% of humanity have already peaked while Sub-Saharan Africa nearly triples to 3.4 billion."
+    },
+    {
+      "title": "Exposure is concentrating where capacity is thinnest.",
+      "text": "Under 2.7°C of warming, 2.0-3.7 billion people could fall outside the human climate niche (Lenton et al., 2023), mostly in fast-urbanizing, fiscally constrained regions."
+    },
+    {
+      "title": "Adaptation finance is an order of magnitude short.",
+      "text": "Annual adaptation needs of $310-365 billion compare with about $26 billion in international public flows (UNEP Adaptation Gap Report 2025)."
+    },
+    {
+      "title": "Household air pollution remains a mass survivability burden.",
+      "text": "2.1 billion people lack clean cooking, linked to 3.2 million deaths a year (WHO, 2025)."
+    },
+    {
+      "title": "Three objectives, one metric.",
+      "text": "Reduce exposure, reduce vulnerability and accelerate adaptive capacity, tracked by an Adaptive Capacity-Exposure Differential (ACED) that must stay positive through the 2084 peak and 2100."
+    }
+  ],
+  "bottomLine": "Demographic change becomes a survivability trap only where exposure compounds faster than adaptive capacity; the policy task is to keep that differential positive.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Economic Development: Global Clean Economic Convergence",
+      "description": "World Bank PIP; Solow-Barro",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "Demographics: Demographic-Responsive Development",
+      "description": "UN DESA WPP 2024",
+      "page": 6
+    },
+    {
+      "number": "3",
+      "title": "Geography: Geographic Vulnerability Reduction",
+      "description": "Lenton et al. 2023",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Urbanization: Preventing Intergenerational Exposure Traps",
+      "description": "UN-Habitat WCR 2024",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Technology: Diffusion and Global Adaptive Capacity",
+      "description": "Romer; Aghion-Howitt; IEA",
+      "page": 12
+    },
+    {
+      "number": "6",
+      "title": "Finance: Global Survivability Finance and Vulnerability",
+      "description": "UNEP AGR 2025",
+      "page": 14
+    },
+    {
+      "number": "7",
+      "title": "Environmental Health: Clean Cooking and Air Pollution",
+      "description": "WHO 2025; IEA",
+      "page": 16
+    },
+    {
+      "number": "8",
+      "title": "Institutional Development: Adaptation and Survivability",
+      "description": "North; Ostrom; Sendai",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Measurement: Adaptive Capacity-Exposure Differential",
+      "description": "ACED framework",
+      "page": 20
+    },
+    {
+      "number": "-",
+      "title": "Synthesis: Operational Roadmap and Regional Priorities (2026-2050)",
+      "description": "Integrated policy matrix",
+      "page": 22
+    },
+    {
+      "number": "-",
+      "title": "References and Methodological Note (38 external sources)",
+      "description": "Scholarly provenance",
+      "page": 24
+    }
+  ]
+}
