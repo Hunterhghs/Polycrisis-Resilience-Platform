@@ -1,0 +1,149 @@
+{
+  "seriesNumber": 142,
+  "title": "Energy Access Finance",
+  "subtitle": "Funding, Risk-Sharing, and Business-Model Engineering for Universal Electricity and Clean Cooking Access",
+  "type": "Research Report",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "doi": "10.5281/zenodo.25430689",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25430689"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Maps the capital, risk-sharing and business-model tools needed to connect 655 million people to electricity and 2.0 billion to clean cooking.",
+  "contribution": "Defines Energy Access Finance and sets out the instruments (PAYGo securitization, FX hedging, results-based financing, mini-grid finance, Mission 300 compacts) that mobilize roughly $38 billion a year for universal access.",
+  "abstract": [
+    "Achieving universal electricity and clean cooking access is one of the defining capital-allocation challenges of the decade. According to Tracking SDG7 2026, 655 million people still lacked electricity in 2024 (about 92 percent global access, one of the slowest years of net progress since 2010) and roughly 2.0 billion lacked clean cooking. Absent a step-change in investment, 644 million people are projected to remain unelectrified in 2030, about 92 percent of them in Sub-Saharan Africa, with 1.6-1.8 billion still without clean cooking.",
+    "Closing those gaps requires an estimated $30 billion a year for universal electricity access (about 177 million new connections annually) and $8 billion a year for clean cooking, a 3.2-fold increase over recent tracked flows (SEforALL, July 2026). The World Bank and African Development Bank's Mission 300 passed 50 million new connections across 40 African countries by June 2026, and GOGLA affiliates sold a record 10 million-plus solar kits in 2025.",
+    "The report defines Energy Access Finance and evaluates the toolkit across nine sections: SDG7 deficits, the investment gap, technology and connection-cost tiers, PAYGo unit economics and securitization, mini-grid finance, clean-cooking finance and carbon credits, FX hedging and cost-of-capital de-risking, results-based financing and Mission 300 National Energy Compacts, and productive-use finance. Country cases cover Nigeria, Kenya, Rwanda and India. Cost-of-capital waterfalls, PAYGo unit-cost splits and RBF leverage multiples are illustrative syntheses."
+  ],
+  "themes": [
+    "Energy Access",
+    "Development Finance",
+    "Clean Cooking",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "energy access finance",
+    "electricity access",
+    "clean cooking",
+    "off-grid solar",
+    "PAYGo",
+    "mini-grids",
+    "results-based financing",
+    "Mission 300",
+    "blended finance",
+    "SDG7"
+  ],
+  "coreProposition": "Universal electricity and clean-cooking access is a financing and risk-allocation problem: about $30 billion a year for electricity and $8 billion for clean cooking, mobilized through first-loss grants, results-based financing, FX hedging and securitized PAYGo receivables.",
+  "keyFindings": [
+    {
+      "title": "Access deficits are shrinking too slowly.",
+      "text": "655 million people lacked electricity in 2024 and about 2.0 billion lacked clean cooking; 644 million are projected to remain unelectrified in 2030, about 92% in Sub-Saharan Africa (Tracking SDG7 2026)."
+    },
+    {
+      "title": "The investment gap is large but bounded.",
+      "text": "Universal access needs about $30 billion a year for electricity (about 177 million connections annually) and $8 billion for clean cooking, a 3.2-fold increase over recent tracked flows (SEforALL, July 2026)."
+    },
+    {
+      "title": "Delivery momentum is real.",
+      "text": "Mission 300 passed 50 million new connections across 40 African countries by June 2026, and GOGLA affiliates sold a record 10 million-plus solar kits in 2025."
+    },
+    {
+      "title": "De-risking and local-currency finance are central instruments.",
+      "text": "The report treats FX-hedging pools, guarantees and first-loss capital (TCX, MIGA) as the levers that lower the cost of capital for PAYGo and mini-grid portfolios."
+    },
+    {
+      "title": "Clean cooking needs its own finance stack.",
+      "text": "About 2.0 billion people lack clean cooking, with the gap closing only about 3% a year; the report covers eCooking, carbon credits and consumer finance as separate instruments."
+    }
+  ],
+  "bottomLine": "Closing the energy access gap needs a stack of public, concessional and private capital, de-risked for currency and demand risk, rather than any single instrument.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Global Deficits and the SDG7 Trajectory",
+      "description": "Tracking SDG7 2026",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "title": "Investment Gap: Electricity vs. Clean Cooking",
+      "description": "SEforALL; IEA",
+      "page": 6
+    },
+    {
+      "number": "3",
+      "title": "Technology Mix, MTF Tiers and Connection Costs",
+      "description": "ESMAP mini-grids",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Off-Grid Solar, PAYGo Economics and Securitization",
+      "description": "GOGLA 2026; PERFORM",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Mini-Grid Finance, Tariffs and Utility Integration",
+      "description": "ESMAP; AMDA benchmarks",
+      "page": 12
+    },
+    {
+      "number": "6",
+      "title": "Clean Cooking Finance, eCooking and Carbon Credits",
+      "description": "CCA; WHO; IEA",
+      "page": 14
+    },
+    {
+      "number": "7",
+      "title": "De-Risking, FX Hedging and Cost of Capital",
+      "description": "TCX; MIGA; WACC",
+      "page": 16
+    },
+    {
+      "number": "8",
+      "title": "Results-Based Financing and Mission 300 Compacts",
+      "description": "UEF; BgFA; Mission 300",
+      "page": 18
+    },
+    {
+      "number": "9",
+      "title": "Productive-Use Finance and the 2026-2035 Agenda",
+      "description": "PUE cooling and irrigation",
+      "page": 20
+    },
+    {
+      "number": "-",
+      "title": "Synthesis: Comparative Instrument Matrix and Country Cases",
+      "description": "Nigeria, Kenya, Rwanda, India",
+      "page": 22
+    },
+    {
+      "number": "-",
+      "title": "References and Methodological Note (34 sources)",
+      "description": "Zero self-citations verified",
+      "page": 24
+    }
+  ]
+}
