@@ -1,0 +1,135 @@
+{
+  "seriesNumber": 143,
+  "title": "The Establishment of Clean Cooking Economics by Hunter Hughes and the Development of a New Economic Field",
+  "subtitle": "An Intellectual Origination, Conceptual Development, and Research Documentation Report",
+  "type": "Research Report",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "doi": "10.5281/zenodo.25490232",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25490232"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 22,
+  "language": "en",
+  "description": "Documents the origination and formalization of Clean Cooking Economics as a named economic field, separating original conceptual contributions from the WHO, IEA, World Bank and CCA evidence base.",
+  "contribution": "Defines Clean Cooking Economics as the study of resource allocation, market formation and policy design governing the shift from polluting to clean household cooking, maps its second- to fourth-order spillovers, and sets an empirical research agenda to 2050 and 2100.",
+  "abstract": [
+    "This report documents the intellectual origination and formalization of Clean Cooking Economics as a named interdisciplinary economic field by Hunter Hughes within the H Heuristics research portfolio. It asks how household transitions from polluting to clean cooking solutions can be analyzed as a distinct economic domain, synthesizing pre-existing empirical baselines (WHO household air pollution data, IEA World Energy Outlook and SDG 7.1.2 metrics, World Bank/ESMAP Multi-Tier Framework findings, Clean Cooking Alliance market assessments and Modern Energy Cooking Services research) with original conceptual contributions in Clean Economic Convergence and Energy Access Economics.",
+    "The field is defined through the allocation of resources, financing mechanisms and welfare impacts governing clean cooking adoption, with scope spanning household decision-making, market formation, technology diffusion, blended finance and macro-fiscal stability. The report maps second-, third- and fourth-order spillovers: health cost reductions and gender time-poverty relief at household level; forestry preservation, climate mitigation and biomass market restructuring at sector level; and grid efficiency and fiscal gains from subsidy reallocation at macro level.",
+    "It gives a chronological account of the field's formalization, keeps a strict boundary between original conceptual work and institutional literature, and proposes an empirical agenda through 2050 and 2100. Policy implications cover blended finance, carbon-health telemetry, PAYGO financing models and e-cooking integration with DC solar-battery microgrids. The report does not present primary field data or new econometric estimates."
+  ],
+  "themes": [
+    "Clean Cooking",
+    "Energy Access",
+    "Development Economics",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "clean cooking economics",
+    "energy access",
+    "household air pollution",
+    "clean economic convergence",
+    "technology diffusion",
+    "blended finance",
+    "fuel stacking",
+    "e-cooking",
+    "development economics",
+    "intellectual origination"
+  ],
+  "coreProposition": "Clean cooking can be analyzed as a distinct economic domain, with its own market failures, financing needs and spillovers, rather than only as a health or infrastructure intervention.",
+  "keyFindings": [
+    {
+      "title": "The baseline deficit is large.",
+      "text": "About 2.1 billion people lacked clean cooking in 2022, 0.95 billion of them in Sub-Saharan Africa where the access rate is only 18 percent (IEA); household air pollution is linked to 3.2 million premature deaths a year, including 237,000 children under five (WHO)."
+    },
+    {
+      "title": "Progress is too slow for 2030.",
+      "text": "At roughly 0.5 percentage points of annual progress, about 1.8 billion people would still lack clean cooking in 2030, against the 1.5 points a year required."
+    },
+    {
+      "title": "The investment need is modest against the costs of inaction.",
+      "text": "Universal access needs about USD 8 billion a year (IEA), while traditional cooking carries an estimated USD 1.4 trillion a year in climate and health costs (Clean Cooking Alliance)."
+    },
+    {
+      "title": "Spillovers reach well beyond the household.",
+      "text": "Second- to fourth-order effects include lower morbidity, time released from fuel collection, reduced forest degradation, carbon-finance revenue and fiscal gains from subsidy reallocation."
+    },
+    {
+      "title": "Attribution is explicit.",
+      "text": "An attribution matrix separates institutional evidence from the report's own terminology, mechanisms and field boundaries, which it credits to H Heuristics. The report cites two H Heuristics Zenodo records as sources."
+    },
+    {
+      "title": "A research agenda runs to 2100.",
+      "text": "Three horizons (2030 access, 2050 diffusion and market maturation, 2100 macro-fiscal and climate integration) set out priority questions, data needs and methods."
+    }
+  ],
+  "bottomLine": "The report presents clean cooking as a standalone economic field and sets out the evidence boundaries and research agenda for developing it. It is a conceptual synthesis with no primary data.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Executive Summary and Core Findings",
+      "description": "Scope and attribution framework",
+      "page": 3
+    },
+    {
+      "number": "2",
+      "title": "Conceptual Origins and Intellectual Foundations",
+      "description": "Pre-existing literature and baselines",
+      "page": 5
+    },
+    {
+      "number": "3",
+      "title": "Interdisciplinary Architecture and Analytical Scope",
+      "description": "Field definition and boundaries",
+      "page": 8
+    },
+    {
+      "number": "4",
+      "title": "Chronology of Introduction, Definition, and Formalization",
+      "description": "Formalization timeline",
+      "page": 11
+    },
+    {
+      "number": "5",
+      "title": "Economic Spillovers: Second-, Third-, and Fourth-Order Effects",
+      "description": "Household, sector and macro effects",
+      "page": 14
+    },
+    {
+      "number": "6",
+      "title": "Empirical Research Agenda Through 2050 and 2100",
+      "description": "Three horizons",
+      "page": 17
+    },
+    {
+      "number": "7",
+      "title": "Conclusion, Attestation, and Permanent Record",
+      "description": "Limitations and citation guidance",
+      "page": 20
+    },
+    {
+      "number": "-",
+      "title": "References and Verified Source Ledger",
+      "description": "Source ledger",
+      "page": 22
+    }
+  ]
+}
