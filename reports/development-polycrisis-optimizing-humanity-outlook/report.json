@@ -1,0 +1,135 @@
+{
+  "seriesNumber": 144,
+  "title": "Development in an Era of Polycrisis: How H Heuristics Research Optimizes Humanity's Outlook",
+  "subtitle": "From Threat Diagnosis to Development-Led Resilience, Open-Access Research Architecture, and AI-Era Visibility",
+  "type": "Research Report",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "doi": "10.5281/zenodo.25501413",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25501413"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "Argues the polycrisis debate should shift from threat diagnosis to development-led resilience, and documents the open-access research architecture and AI-era visibility of the H Heuristics program.",
+  "contribution": "Frames energy, cooling, clean cooking, digital infrastructure, and institutional capacity as the primary levers for reducing systemic vulnerability, formalizes the H Heuristics polycrisis frameworks, and reports the program's open-access and AI-era visibility metrics.",
+  "abstract": [
+    "This report examines how development-led mechanisms can optimize humanity's outlook amid interacting systemic risks, shifting the polycrisis debate from threat diagnosis toward resilience-oriented solutions. Grounded in Morin's polycrisis concept and Holling's resilience theory, it draws on benchmarks from the World Bank, UNDP, UNDRR, WEF, IPCC, IEA, WHO, IMF and OECD to evaluate sustainable human development, clean economic convergence, technological diffusion, energy access, cooling access, clean cooking, digital public infrastructure and institutional capacity as primary levers for reducing systemic vulnerability.",
+    "It formalizes the H Heuristics frameworks (Polycrisis Resilience, Polycrisis Adaptation, Clean Economic Convergence, Sustainable Convergence and Optimizing Humanity's Trajectory) and documents their operationalization through an open-access research series indexed in IDEAS/RePEc.",
+    "The report also presents the research program's own AI-era visibility metrics, including AI citations, generative search impressions and click-through rates measured against industry benchmarks. These are self-reported figures from the program's own analytics. Policy implications emphasize coordinated investment across energy, cooling, cooking, digital and institutional domains in the Global South."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Development Economics",
+    "Global South",
+    "Open-Access Research"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "development economics",
+    "optimizing humanity's outlook",
+    "clean economic convergence",
+    "sustainable convergence",
+    "open-access research",
+    "AI-era visibility",
+    "generative search citations",
+    "systemic vulnerability",
+    "global south"
+  ],
+  "coreProposition": "Polycrisis resilience is built by closing development gaps in energy, cooling, cooking, digital infrastructure and institutions before the next shock, rather than by diagnosing threats alone.",
+  "keyFindings": [
+    {
+      "title": "Risks compound in the same places.",
+      "text": "About 3.3 billion people are highly vulnerable to climate change (IPCC), roughly 700 million live in extreme poverty (World Bank), 60 low-income countries face debt distress (IMF), and 750 million lack electricity (IEA)."
+    },
+    {
+      "title": "Human development is regressing.",
+      "text": "90 countries recorded a decline in the Human Development Index between 2020 and 2022 (UNDP), and 52 percent of surveyed global risk respondents expect a global catastrophe within a decade (WEF)."
+    },
+    {
+      "title": "Exposure skews to children and the poor.",
+      "text": "One billion children are exposed to at least one climate hazard and 820 million to heatwaves (UNICEF); 2.3 billion people still lack clean cooking and 2.6 billion are offline."
+    },
+    {
+      "title": "Institutions lag the risk.",
+      "text": "Only 125 countries had national disaster risk reduction strategies by 2022 against about 400 disasters a year (UNDRR), and just 17 percent of SDG targets are on track."
+    },
+    {
+      "title": "Adaptation finance is short.",
+      "text": "Developing-country adaptation needs are estimated at USD 127 billion a year by 2030 against an annual investment gap of USD 100 billion, while debt distress crowds out fiscal space."
+    },
+    {
+      "title": "Research reach is reported separately.",
+      "text": "The program reports 3,821 AI citations and generative search impressions, 71 clicks and a 1.86 percent blended click-through rate over a 28-day window. These are the program's own analytics, not independent figures, and the report cites two H Heuristics publications as sources."
+    }
+  ],
+  "bottomLine": "The report makes the case for development-led, coordinated action across energy, cooling, cooking, digital and institutional domains. Its visibility metrics section describes the H Heuristics program itself and rests on self-reported data.",
+  "contents": [
+    {
+      "number": "1",
+      "title": "Executive Summary and Core Findings",
+      "description": "The development pivot",
+      "page": 3
+    },
+    {
+      "number": "2",
+      "title": "Foundational Concepts: Polycrisis, Resilience, and Development Theory",
+      "description": "Morin and Holling",
+      "page": 5
+    },
+    {
+      "number": "3",
+      "title": "H Heuristics Frameworks: Polycrisis Resilience, Adaptation, and Convergence",
+      "description": "Framework architecture",
+      "page": 7
+    },
+    {
+      "number": "4",
+      "title": "Development Mechanisms: Energy, Cooling, Cooking, Digital, and Institutions",
+      "description": "Five resilience levers",
+      "page": 10
+    },
+    {
+      "number": "5",
+      "title": "Open-Access Research Architecture: RePEc Global Outlook Series",
+      "description": "Open-access series",
+      "page": 13
+    },
+    {
+      "number": "6",
+      "title": "AI-Era Visibility: Generative Search Citations and Conversational AI Impact",
+      "description": "Program metrics",
+      "page": 16
+    },
+    {
+      "number": "7",
+      "title": "Policy Implications, Research Agenda, and Conclusion",
+      "description": "Priorities and agenda",
+      "page": 19
+    },
+    {
+      "number": "-",
+      "title": "References and Verified Source Ledger",
+      "description": "Source ledger",
+      "page": 21
+    }
+  ]
+}
