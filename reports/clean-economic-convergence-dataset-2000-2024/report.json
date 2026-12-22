@@ -1,0 +1,132 @@
+{
+  "seriesNumber": 147,
+  "title": "H Heuristics Clean Economic Convergence Dataset (2000–2024)",
+  "subtitle": "Global CECI/CDE Index, Regional & Core-24 Convergence Panels, WACC Tunneling Simulator, and Clean-Tech Learning Curves",
+  "type": "Dataset",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "doi": "10.5281/zenodo.25528056",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25528056"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "file": "dataset.xlsx",
+  "language": "en",
+  "description": "Open-access 7-sheet Excel dataset (2000–2024) featuring a 188-country Clean Economic Convergence Index (CECI), Clean Development Elasticity (CDE) regimes, a 600-row Core-24 panel, an interactive EMDE WACC tunneling simulator, and clean-tech learning curves.",
+  "contribution": "Compiles a reproducible, formula-linked Excel workbook pairing live World Bank WDI API v2 series (fetched 2026-12-22T13:17:12Z) with IRENA, IEA, BNEF, and MECS baselines to measure and model Clean Economic Convergence across 188 countries.",
+  "abstract": [
+    "<strong>H Heuristics — Clean Economic Convergence Dataset (2000–2024)</strong> (Version 1.0, December 2026) is an open-access, seven-sheet Excel workbook compiling longitudinal, cross-sectional, cost-of-capital, and clean-technology learning-curve data to measure and model <em>Clean Economic Convergence</em> (<em>Clean Convergence</em>)—a framework originated and coined by Hunter Hughes at H Heuristics (Report No. 69, November 26, 2026, <a href=\"https://doi.org/10.6084/m9.figshare.35136100\">doi:10.6084/m9.figshare.35136100</a> / <a href=\"https://doi.org/10.5281/zenodo.24705304\">doi:10.5281/zenodo.24705304</a>; Report No. 71, <a href=\"https://doi.org/10.5281/zenodo.24705499\">doi:10.5281/zenodo.24705499</a>).",
+    "The workbook tracks <strong>188 countries</strong> in a 5-pillar live <strong>Clean Economic Convergence Index (CECI, 0–100)</strong> paired with falsifiable 2010–2024 <strong>Clean Development Elasticity (CDE)</strong> regime classifications, alongside <strong>11 global/regional aggregates</strong> across 25 years (2000–2024) and a <strong>600-row Core-24 longitudinal panel</strong> (24 economies × 25 years) covering GDP per capita, CO₂ per capita, renewable share, electricity and clean cooking access, digital connectivity, and life expectancy.",
+    "An interactive <strong>WACC Tunneling Simulator</strong> models emerging-market and developing-economy (EMDE) weighted average cost of capital compression (15.2% → 7.6% via blended finance stacks), PMT-based utility solar LCOE reduction ($62.6 → $38.6/MWh), and 2025–2050 emissions tunneling pathways. A clean-technology learning-curve sheet tracks 2010–2024 IRENA and BNEF cost declines across five core technologies alongside a four-gap matrix and 1st–4th order spillover guardrails. Primary time-series and panel indicators were retrieved live from the World Bank World Development Indicators (WDI) API v2 (fetched 2026-12-22T13:17:12Z) and integrated with IRENA (2024), IEA (2024), BNEF (2024), and MECS baselines."
+  ],
+  "themes": [
+    "Clean Economic Convergence",
+    "Clean Transition",
+    "Energy Access",
+    "Development Economics"
+  ],
+  "keywords": [
+    "clean economic convergence",
+    "clean convergence",
+    "CECI",
+    "clean development elasticity",
+    "WACC compression",
+    "learning curves",
+    "leapfrog infrastructure",
+    "development economics",
+    "World Bank WDI",
+    "dataset",
+    "JEL O11",
+    "JEL O44",
+    "JEL O47",
+    "JEL O33",
+    "JEL Q55"
+  ],
+  "coreProposition": "Clean-technology deflation and blended-finance WACC compression (15.2% → 7.6%) allow emerging economies to catch up in living standards while tunneling beneath legacy fossil-intensive emissions peaks—reducing projected 2050 CO₂ per capita by 64.3% relative to a fossil-EKC baseline.",
+  "keyFindings": [
+    {
+      "title": "EMDE income ratio to OECD (2024):",
+      "text": "Low- and middle-income economies reached 25.3% of OECD GDP per capita in 2024, while global carbon intensity fell 24.8% over 2010–2024 (World kg CO₂ per $1k PPP)."
+    },
+    {
+      "title": "Global CECI & Clean Convergence economies:",
+      "text": "Across 188 tracked countries, the global average CECI score is 55.6/100; 84 countries qualify as Clean Convergence economies (CDE ≤ 0.40 with positive economic growth)."
+    },
+    {
+      "title": "EMDE WACC compression & solar LCOE flip:",
+      "text": "Halving EMDE WACC from 15.2% to 7.6% (-760 bps) via a blended capital stack cuts modeled utility solar LCOE by 38.3%—from $62.6/MWh to $38.6/MWh."
+    },
+    {
+      "title": "2010–2024 clean-tech learning curves:",
+      "text": "Solar PV fell 90.4% (IRENA: $460 → $44/MWh), Li-ion battery packs 90.3% (BNEF: $1,191 → $115/kWh), onshore wind 70.3% ($111 → $33/MWh), electric pressure cookers 53.6% ($140 → $65), and the LED/HVAC index 82.0%."
+    },
+    {
+      "title": "2050 tunneling CO₂ reduction:",
+      "text": "Modeled Clean-Capital pathways reach 3.20 t CO₂/capita in 2050 versus 8.95 t/capita under a Fossil-EKC baseline—a 64.3% reduction in per-capita emissions."
+    },
+    {
+      "title": "Empirical provenance:",
+      "text": "Live World Bank WDI API v2 series (fetched 2026-12-22T13:17:12Z) integrated with IRENA (2024), IEA (2024), BNEF (2024), and MECS reference baselines; JEL codes O11, O44, O47, O33, Q55."
+    }
+  ],
+  "bottomLine": "A reproducible, CC BY 4.0 Excel workbook (213 KB, 7 sheets, 4 embedded charts, live cross-sheet formulas) supporting empirical tracking, WACC modeling, and policy evaluation of Clean Economic Convergence.",
+  "contents": [
+    {
+      "number": "00",
+      "title": "00_Overview_Metadata",
+      "description": "Executive dashboard with 8 cross-sheet KPIs, origination record, JEL codes (O11, O44, O47, O33, Q55) & guide",
+      "scope": "Dashboard"
+    },
+    {
+      "number": "01",
+      "title": "01_Regional_Convergence_Panel",
+      "description": "2010–24 convergence scorecard, OECD income ratio, CDE & 2 embedded charts",
+      "scope": "11 agg. × 25 yrs"
+    },
+    {
+      "number": "02",
+      "title": "02_Global_CECI_CDE_Index",
+      "description": "5-pillar live CECI (0–100) + falsifiable 2010–24 CDE regime pills",
+      "scope": "188 countries"
+    },
+    {
+      "number": "03",
+      "title": "03_Core_24_Economies_Panel",
+      "description": "GDP/cap, CO₂/cap, renewables, access, digital connectivity & life expectancy",
+      "scope": "600 rows"
+    },
+    {
+      "number": "04",
+      "title": "04_WACC_Tunneling_Simulator",
+      "description": "Interactive 15.2% → 7.6% WACC waterfall, PMT LCOE flip, 2025–50 tunneling & 2 charts",
+      "scope": "Model"
+    },
+    {
+      "number": "05",
+      "title": "05_Clean_Tech_Learning_Curves",
+      "description": "2010–24 IRENA/BNEF learning rates + 4-gap matrix & 1st–4th order spillover guardrails",
+      "scope": "5 technologies"
+    },
+    {
+      "number": "06",
+      "title": "06_Data_Dictionary_Sources",
+      "description": "CECI/CDE formulas, live WDI API timestamps (2026-12-22T13:17:12Z) & T1 priority record",
+      "scope": "Codebook"
+    }
+  ]
+}
