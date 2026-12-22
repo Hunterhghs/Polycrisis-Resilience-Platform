@@ -1,0 +1,138 @@
+{
+  "seriesNumber": 148,
+  "title": "Affordable and Accessible Healthcare in the Global South in Preparation for the Polycrisis Century",
+  "subtitle": "Evidence-Based Essential Interventions, Generic Medicines, Delivery Scalability, and Regional Priorities Across Sub-Saharan Africa, South Asia, and Southeast Asia",
+  "type": "Research Report",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "doi": "10.5281/zenodo.25531811",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25531811"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "Evaluates evidence-based, low-cost medical interventions, generic medicines, and delivery architectures to strengthen healthcare resilience across Sub-Saharan Africa, South Asia, and Southeast Asia for the polycrisis century.",
+  "contribution": "Introduces an eight-criteria evaluation rubric integrating clinical effectiveness, affordability, accessibility, scalability, infrastructure dependence, preventive orientation, development impact, and polycrisis resilience across nine healthcare domains.",
+  "abstract": [
+    "This report evaluates practical, evidence-based, low-cost medical interventions capable of improving population health and strengthening healthcare resilience across Sub-Saharan Africa, South Asia, and Southeast Asia in preparation for the polycrisis century. Systematically examining nine research categories—cardiovascular health, parasite prevention, infectious diseases, general medicine, nutrition, maternal and child health, digital healthcare, pharmaceutical accessibility, and preventive medicine—the study scores interventions against eight criteria: medical effectiveness, affordability, accessibility, scalability, infrastructure requirements, preventive impact, long-term development impact, and polycrisis resilience. Empirical claims are grounded in WHO Essential Medicines List guidelines, World Bank data, DCP3 Disease Control Priorities, UNICEF, Gavi, Global Fund, IHME/GBD, UNDP, OECD, MSF Access Campaign, and peer-reviewed public health literature.",
+    "Headline findings indicate that mass drug administration for soil-transmitted helminths and schistosomiasis costs under $0.05 per treatment, while micronutrient powders and iron supplementation cost cents per child and prevent lifelong cognitive and productivity losses. Oral rehydration salts and zinc for childhood diarrhea remain among the most cost-effective health interventions globally, and generic antihypertensives—including propranolol where clinically indicated under WHO EML guidelines—enable non-specialist, community-delivered cardiovascular care.",
+    "Regional priorities diverge: Sub-Saharan Africa requires urgent investment in malaria prevention, maternal health, and community health worker expansion; South Asia faces the highest cardiovascular and tuberculosis burden, demanding generic medicine scale-up and hypertension screening; Southeast Asia benefits from digital health integration and regional pharmaceutical cooperation. Pooled procurement, task-shifting, offline-first digital triage, and solar cold-chain last-mile distribution emerge as the highest-leverage resilience enablers under climate, economic, and infrastructure stress. Clinical discussions reflect public-health and WHO EML guidelines, not individual medical advice."
+  ],
+  "themes": [
+    "Global South Healthcare",
+    "Essential Medicines",
+    "Polycrisis Resilience",
+    "Public Health",
+    "Primary Healthcare"
+  ],
+  "keywords": [
+    "Global South healthcare",
+    "essential medicines",
+    "propranolol",
+    "deworming",
+    "cardiovascular health",
+    "infectious diseases",
+    "maternal and child health",
+    "generic pharmaceuticals",
+    "digital health",
+    "polycrisis resilience",
+    "primary healthcare",
+    "cost-effectiveness"
+  ],
+  "coreProposition": "A focused set of inexpensive, generic, ambient-stable, community-deliverable interventions—procured through pooled mechanisms and supported by task-shifting and offline-first digital tools—can prevent the majority of avoidable deaths in the Global South while maintaining service continuity under compounding climate, economic, and infrastructure shocks.",
+  "keyFindings": [
+    {
+      "title": "Global health access deficit:",
+      "text": "4.5 billion people worldwide lack access to essential health services (UHC service coverage index: 67.0), and 930 million face catastrophic health spending each year amid 44.0% average out-of-pocket expenditure in LMICs."
+    },
+    {
+      "title": "Cardiovascular & generic antihypertensives:",
+      "text": "Cardiovascular diseases cause ~19.8 million deaths annually; 1.28 billion adults have hypertension yet only 21.0% achieve control. WHO EML generics—including antihypertensives and propranolol where clinically indicated—support ambient-stable, non-specialist community delivery."
+    },
+    {
+      "title": "Ultra-low-cost preventive interventions:",
+      "text": "Soil-transmitted helminth deworming costs ~$0.02 per treatment (under $0.05 with delivery), multiple micronutrient powders cost ~$0.03 per sachet (addressing anemia affecting 40% of under-fives), and ORS/zinc for diarrhea costs ~$0.10 per packet."
+    },
+    {
+      "title": "Infectious disease & maternal mortality concentration:",
+      "text": "Sub-Saharan Africa carries 94% of global malaria cases (249M cases, 608k deaths) and 70% of global maternal deaths (MMR 545 per 100,000 live births); WHO South-East Asia accounts for 45% of global TB cases (10.6M new cases)."
+    },
+    {
+      "title": "Pooled procurement & preparedness leverage:",
+      "text": "Generic competition reduced hepatitis C drug prices by up to 99% versus originators; globally, an estimated $15 billion/year in pandemic preparedness compares against $500 billion/year in costs of inaction."
+    },
+    {
+      "title": "Community workforce & offline-first digital resilience:",
+      "text": "With physician density at ~2.6 per 10,000 in Africa, ~700,000 CHWs across Sub-Saharan Africa—paired with offline-first triage (85 mobile subscriptions per 100 people) and solar direct-drive cold chains—form the core last-mile resilience backbone."
+    }
+  ],
+  "bottomLine": "Aligning national formularies with the WHO Essential Medicines List, shifting spending toward community health worker delivery, expanding pooled generic procurement, and deploying offline-first digital and solar cold-chain infrastructure build durable health-system resilience across Sub-Saharan Africa, South Asia, and Southeast Asia.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "Executive Summary & Core Findings",
+      "description": "Polycrisis health imperative, methodology and roadmap",
+      "page": 3
+    },
+    {
+      "number": "02",
+      "title": "Cardiovascular Health and Essential Medicines",
+      "description": "Hypertension screening, generic antihypertensives and propranolol",
+      "page": 5
+    },
+    {
+      "number": "03",
+      "title": "Parasite Prevention and Infectious Disease Control",
+      "description": "Deworming, malaria, tuberculosis and immunization systems",
+      "page": 7
+    },
+    {
+      "number": "04",
+      "title": "General Medicine, Nutrition, and Maternal-Child Health",
+      "description": "WHO EML, MNPs, ORS/zinc and CHW preventive screening",
+      "page": 10
+    },
+    {
+      "number": "05",
+      "title": "Digital Healthcare and Pharmaceutical Accessibility",
+      "description": "Offline-first triage, pooled procurement, solar cold chains and literacy",
+      "page": 13
+    },
+    {
+      "number": "06",
+      "title": "Regional Priority Strategies",
+      "description": "Sub-Saharan Africa, South Asia, Southeast Asia and cross-regional framework",
+      "page": 16
+    },
+    {
+      "number": "07",
+      "title": "Evaluation Framework, Polycrisis Resilience, and Implementation",
+      "description": "Eight-criteria scoring rubric, financing and limitations",
+      "page": 19
+    },
+    {
+      "number": "REF",
+      "title": "References & Verified Source Ledger",
+      "description": "22 verified multilateral and peer-reviewed sources",
+      "page": 21
+    }
+  ]
+}
