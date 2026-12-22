@@ -1,0 +1,145 @@
+{
+  "seriesNumber": 146,
+  "title": "Integrating Clean Cooking into Africa's Expansion This Century",
+  "subtitle": "A Framework for Demographic Growth, Electrification, and the Transition Toward Universal Electric Cooking",
+  "type": "Research Report",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "doi": "10.5281/zenodo.25527569",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25527569"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 22,
+  "language": "en",
+  "description": "A century-scale economic and infrastructural framework for embedding electric cooking (e-cooking) into Africa's demographic, urban, housing, and energy expansion through 2100.",
+  "contribution": "Reframes clean cooking in Africa as a core urban, grid, and industrial infrastructure opportunity rather than a standalone retrofit—pairing e-cooking anchor-load economics with building codes, local appliance assembly, and blended finance across 2026–2100.",
+  "abstract": [
+    "This report develops a century-scale economic and infrastructural framework for integrating electric cooking (e-cooking) into Africa’s demographic, urban, housing, and energy expansion through 2100. Addressing the research question of how rapid population growth—projected to rise from 1.5 billion in 2024 to 3.8 billion by 2100—can be leveraged to embed modern electric cooking into new grids and housing stock rather than reproducing biomass dependence, the analysis synthesizes data from UN DESA, UN-Habitat, IEA, ESMAP, MECS, and WHO.",
+    "Headline quantitative findings indicate that business-as-usual biomass reliance compounds annual deforestation of 3.9 million hectares, household air pollution affecting 900 million people, and significant fiscal drains on health systems, whereas electric pressure cookers achieve approximately 80 percent thermal efficiency versus 40 percent for LPG and 10 percent for traditional biomass stoves.",
+    "Strategically, the report positions e-cooking as a high-value anchor load that improves utility and mini-grid financial viability, mitigates foreign-exchange vulnerability associated with imported LPG, and drives Clean Economic Convergence through public health gains, reductions in women’s time poverty, and local appliance assembly. It outlines a phased 2026–2100 roadmap and a blended financing architecture—including PAYGO, utility on-bill financing, and results-based climate and carbon-health telemetry finance—to bridge the estimated $8–10 billion annual investment gap required for universal clean cooking access by 2030. Companion dataset: <em>H Heuristics Clean Cooking Economics Dataset (2000–2024)</em> (Series No. 145, doi:10.5281/zenodo.25526842)."
+  ],
+  "themes": [
+    "Clean Cooking",
+    "Electric Cooking",
+    "Africa",
+    "Energy Access",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "electric cooking",
+    "e-cooking",
+    "clean cooking",
+    "Africa",
+    "demographic expansion",
+    "electrification",
+    "solar mini-grids",
+    "urbanization",
+    "clean economic convergence",
+    "energy access",
+    "household air pollution",
+    "blended finance",
+    "2100 outlook"
+  ],
+  "coreProposition": "Embedding e-cooking into Africa's century-scale urban and housing expansion is cheaper than retrofitting biomass dependence later, converting cooking from a fiscal and health drain into an anchor load for utilities and a platform for local industrialization.",
+  "keyFindings": [
+    {
+      "title": "Century-scale structural window:",
+      "text": "Africa's population is projected to grow from 1.5 billion (2024) to 2.5 billion (2050) and 3.8 billion (2100), with urban population reaching 1.5 billion by 2050 at ~3.5%/year growth."
+    },
+    {
+      "title": "Biomass lock-in and baseline deficit:",
+      "text": "About 950 million people in Sub-Saharan Africa lacked clean cooking in 2022 (80% continent-wide), driving 3.9 million hectares of annual deforestation and contributing to 3.2 million global premature deaths per year from household air pollution."
+    },
+    {
+      "title": "E-cooking efficiency advantage:",
+      "text": "Electric pressure cookers operate at ~80% thermal efficiency versus ~40% for LPG and ~10% for traditional biomass stoves, reducing daily household cooking demand to roughly 1 kWh/day."
+    },
+    {
+      "title": "Anchor-load utility economics:",
+      "text": "Adding ~1 kWh/day of cooking demand can raise mini-grid load factors from 15–25% to 35–50% and shorten investment payback periods by 3–5 years, helping de-risk the $127 billion global mini-grid investment need."
+    },
+    {
+      "title": "Avoiding imported-LPG traps:",
+      "text": "Domestic solar, hydro, and geothermal electricity insulates households and budgets from hard-currency LPG imports amid high debt-to-GDP (~60%) and inflation (~16%) pressures in Sub-Saharan Africa."
+    },
+    {
+      "title": "Financing gap and phased roadmap:",
+      "text": "Current clean cooking investment (~$200 million/year) must scale 40–50× to $8–10 billion/year through PAYGO, utility on-bill financing, carbon-health telemetry RBF, and DFI blended stacks across three phases (2026–2035, 2035–2050, 2050–2100)."
+    }
+  ],
+  "bottomLine": "Mandating e-cooking readiness in new building codes, aligning clean cooking finance with electrification finance, de-risking local appliance assembly, and valuing health and gender spillovers turn Africa's expansion into a durable catalyst for Clean Economic Convergence.",
+  "contents": [
+    {
+      "number": "01",
+      "title": "Executive Summary & Core Findings",
+      "description": "Structural opportunity and policy imperatives",
+      "page": 3
+    },
+    {
+      "number": "02",
+      "title": "Demographic and Urban Expansion Trajectory",
+      "description": "Population, urbanization and biomass trap",
+      "page": 5
+    },
+    {
+      "number": "03",
+      "title": "Technical and Economic Viability of Electric Cooking",
+      "description": "Efficiency, grid vs. off-grid and FX stability",
+      "page": 7
+    },
+    {
+      "number": "04",
+      "title": "Grid-Coupling Economics and Utility Viability",
+      "description": "Anchor load, load factor and mini-grid finance",
+      "page": 9
+    },
+    {
+      "number": "05",
+      "title": "Embedding E-Cooking in Housing, Urban Planning, and Local Manufacturing",
+      "description": "Building codes, value chains and informal settlements",
+      "page": 12
+    },
+    {
+      "number": "06",
+      "title": "Financing Architecture for Universal E-Cooking Access",
+      "description": "PAYGO, on-bill, RBF telemetry and DFI stacks",
+      "page": 14
+    },
+    {
+      "number": "07",
+      "title": "Economic Spillovers: Health, Gender, Climate, and Macro-Fiscal Stability",
+      "description": "Second- to fourth-order effects",
+      "page": 17
+    },
+    {
+      "number": "08",
+      "title": "Phased Policy and Investment Roadmap to 2100",
+      "description": "Three-phase implementation and MEAM framework",
+      "page": 19
+    },
+    {
+      "number": "REF",
+      "title": "References & Verified Source Ledger",
+      "description": "24 multilateral and peer-reviewed sources",
+      "page": 22
+    }
+  ]
+}
