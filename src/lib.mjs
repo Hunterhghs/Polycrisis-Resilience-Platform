@@ -113,11 +113,11 @@ export function bibtex(r, site) {
     r.license ? ['copyright', `{${bibEscape(r.license.shortName || r.license.name)}}`] : null,
     r.keywords?.length ? ['keywords', `{${bibEscape(r.keywords.join(', '))}}`] : null,
   ].filter(Boolean);
-  return `@techreport{${key},\n${fields.map(([k, v]) => `  ${k} = ${v}`).join(',\n')}\n}\n`;
+  return `@${r.isDataset ? 'misc' : 'techreport'}{${key},\n${fields.map(([k, v]) => `  ${k} = ${v}`).join(',\n')}\n}\n`;
 }
 
 export function ris(r, site) {
-  const lines = [['TY', 'RPRT'], ['TI', fullTitle(r)]];
+  const lines = [['TY', r.isDataset ? 'DATA' : 'RPRT'], ['TI', fullTitle(r)]];
   r.authors.forEach((a) => {
     const { family, given } = splitName(a);
     lines.push(['AU', given ? `${family}, ${given}` : family]);

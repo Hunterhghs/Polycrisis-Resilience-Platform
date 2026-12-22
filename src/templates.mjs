@@ -141,7 +141,7 @@ function reportHead(r, site) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': ['ScholarlyArticle', 'Report'],
+        '@type': r.isDataset ? 'Dataset' : ['ScholarlyArticle', 'Report'],
         '@id': `${r.url}#report`,
         url: r.url,
         mainEntityOfPage: r.url,
@@ -186,9 +186,9 @@ function reportHead(r, site) {
         encoding: {
           '@type': 'MediaObject',
           contentUrl: r.pdfUrl,
-          encodingFormat: 'application/pdf',
+          encodingFormat: r.assetMime,
           contentSize: r.pdfSize,
-          name: `${r.title} (PDF)`,
+          name: `${r.title} (${r.assetShort})`,
         },
         citation: (r.references || []).map((ref) => ({
           '@type': 'CreativeWork',
@@ -220,7 +220,7 @@ ${meta('citation_technical_report_number', r.seriesNumber ? seriesLabel(r, site)
 ${meta('citation_series_title', site.series.name)}
 ${meta('citation_doi', r.doi)}
 ${meta('citation_abstract_html_url', r.url)}
-${meta('citation_pdf_url', r.pdfUrl)}
+${r.isDataset ? '' : meta('citation_pdf_url', r.pdfUrl)}
 ${meta('citation_language', r.language || site.language)}
 ${meta('citation_keywords', (r.keywords || []).join('; '))}
 ${meta('citation_num_pages', r.pages)}
@@ -235,8 +235,8 @@ ${meta('DCTERMS.issued', r.datePublished)}
 ${meta('DC.identifier', r.doi ? `doi:${r.doi}` : r.url)}
 ${meta('DC.identifier', r.url)}
 ${meta('DC.publisher', site.publisher.name)}
-${meta('DC.type', 'Text')}
-${meta('DC.format', 'application/pdf')}
+${meta('DC.type', r.isDataset ? 'Dataset' : 'Text')}
+${meta('DC.format', r.assetMime)}
 ${meta('DC.language', r.language || site.language)}
 ${meta('DC.description', r.abstractText)}
 ${(r.keywords || []).map((k) => meta('DC.subject', k)).join('\n')}
@@ -267,11 +267,11 @@ ${meta('twitter:description', r.description)}
 ${meta('twitter:image', r.coverUrl)}
 <!-- Signposting -->
 ${r.doi ? `<link rel="cite-as" href="${esc(doiUrl(r.doi))}">` : ''}
-<link rel="item" href="${esc(r.pdfUrl)}" type="application/pdf">
+<link rel="item" href="${esc(r.pdfUrl)}" type="${esc(r.assetMime)}">
 <link rel="describedby" href="${esc(r.bibUrl)}" type="application/x-bibtex">
 <link rel="describedby" href="${esc(r.risUrl)}" type="application/x-research-info-systems">
 ${r.license?.url ? `<link rel="license" href="${esc(r.license.url)}">` : ''}
-<link rel="alternate" type="application/pdf" href="${esc(r.pdfUrl)}">
+<link rel="alternate" type="${esc(r.assetMime)}" href="${esc(r.pdfUrl)}">
 ${jsonLd(ld)}`
     .split('\n')
     .filter((l) => l.trim() !== '')
@@ -296,6 +296,7 @@ export function reportPage(r, site, { prev, next } = {}) {
     ['Published', `<time datetime="${r.datePublished}">${humanDate(r.datePublished)}</time>`],
     r.doi && ['DOI', `<a href="${esc(doiUrl(r.doi))}" class="doi">${esc(r.doi)}</a>`],
     r.pages && ['Pages', String(r.pages)],
+    r.isDataset && ['Format', esc(r.assetLabel)],
     r.license && ['License', r.license.url ? `<a href="${esc(r.license.url)}" rel="license">${esc(r.license.shortName || r.license.name)}</a>` : esc(r.license.shortName || r.license.name)],
     ['Language', r.language === 'en' || !r.language ? 'English' : esc(r.language)],
     r.repository && ['Archived at', `<a href="${esc(r.repository.url)}">${esc(r.repository.name)}</a>`],
@@ -305,7 +306,7 @@ export function reportPage(r, site, { prev, next } = {}) {
 <section class="hero hero-report">
   ${heroLines()}
   <div class="container hero-inner">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${esc(site.series.shortName)}</a><span aria-hidden="true">/</span><span>Report${r.seriesNumber ? ` No. ${r.seriesNumber}` : ''}</span></nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${esc(site.series.shortName)}</a><span aria-hidden="true">/</span><span>${r.isDataset ? 'Dataset' : 'Report'}${r.seriesNumber ? ` No. ${r.seriesNumber}` : ''}</span></nav>
     <p class="kicker">${esc(r.type || 'Research Report')} · ${monthYear(r.datePublished)}</p>
     <h1>${esc(r.title)}</h1>
     ${r.subtitle ? `<p class="subtitle">${esc(r.subtitle)}</p>` : ''}
@@ -316,14 +317,16 @@ export function reportPage(r, site, { prev, next } = {}) {
 
 <div class="container report-layout">
   <aside class="report-aside" aria-label="Report details">
-    <a class="cover" href="${esc(r.pdfPath)}" target="_blank" rel="noopener" aria-label="Open the PDF in a new tab">
-      ${r.coverPath ? `<img src="${esc(r.coverPath)}" alt="Cover of ${esc(r.title)}" width="${r.coverWidth || 935}" height="${r.coverHeight || 1210}" loading="eager" decoding="async">` : ''}
-    </a>
+    ${r.coverPath ? `<a class="cover" href="${esc(r.pdfPath)}" ${r.isDataset ? 'download' : 'target="_blank" rel="noopener"'} aria-label="${r.isDataset ? 'Download dataset' : 'Open the PDF in a new tab'}">
+      <img src="${esc(r.coverPath)}" alt="Cover of ${esc(r.title)}" width="${r.coverWidth || 935}" height="${r.coverHeight || 1210}" loading="eager" decoding="async">
+    </a>` : ''}
     <div class="actions">
-      <a class="btn btn-primary" href="${esc(r.pdfPath)}" target="_blank" rel="noopener">${icon.read}<span>Open PDF in browser</span></a>
-      <a class="btn" href="${esc(r.pdfPath)}" download>${icon.pdf}<span>Download PDF</span><small>${esc(r.pdfSizeLabel)}</small></a>
+      ${r.isDataset
+        ? `<a class="btn btn-primary" href="${esc(r.pdfPath)}" download>${icon.pdf}<span>Download Dataset (${esc(r.assetShort)})</span><small>${esc(r.pdfSizeLabel)}</small></a>`
+        : `<a class="btn btn-primary" href="${esc(r.pdfPath)}" target="_blank" rel="noopener">${icon.read}<span>Open PDF in browser</span></a>
+      <a class="btn" href="${esc(r.pdfPath)}" download>${icon.pdf}<span>Download PDF</span><small>${esc(r.pdfSizeLabel)}</small></a>`}
       ${r.doi ? `<a class="btn" href="${esc(doiUrl(r.doi))}">${icon.ext}<span>DOI landing page</span></a>` : ''}
-      <a class="btn" href="#cite">${icon.copy}<span>Cite this report</span></a>
+      <a class="btn" href="#cite">${icon.copy}<span>Cite this ${r.isDataset ? 'dataset' : 'report'}</span></a>
     </div>
     <dl class="meta-list">
       ${metaRows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n      ')}
@@ -350,9 +353,11 @@ export function reportPage(r, site, { prev, next } = {}) {
     </section>` : ''}
 
     ${r.contents?.length ? `<section id="contents">
-      <h2>Contents</h2>
-      <ol class="contents">${r.contents.map((c) => `<li><a href="${esc(r.pdfPath)}#page=${c.page}" target="_blank" rel="noopener"><span class="c-num">${esc(c.number)}</span><span class="c-text"><span class="c-title">${esc(c.title)}</span>${c.description ? `<span class="c-desc">${esc(c.description)}</span>` : ''}</span><span class="c-page">p.&nbsp;${c.page}</span></a></li>`).join('')}</ol>
-      <p class="muted small">Section links open the PDF at the corresponding page in a new tab.</p>
+      <h2>${r.isDataset ? 'Workbook Sheets' : 'Contents'}</h2>
+      <ol class="contents">${r.contents.map((c) => r.isDataset
+        ? `<li><a href="${esc(r.pdfPath)}" download><span class="c-num">${esc(c.number)}</span><span class="c-text"><span class="c-title">${esc(c.title)}</span>${c.description ? `<span class="c-desc">${esc(c.description)}</span>` : ''}</span>${c.scope ? `<span class="c-page">${esc(c.scope)}</span>` : ''}</a></li>`
+        : `<li><a href="${esc(r.pdfPath)}#page=${c.page}" target="_blank" rel="noopener"><span class="c-num">${esc(c.number)}</span><span class="c-text"><span class="c-title">${esc(c.title)}</span>${c.description ? `<span class="c-desc">${esc(c.description)}</span>` : ''}</span><span class="c-page">p.&nbsp;${c.page}</span></a></li>`).join('')}</ol>
+      <p class="muted small">${r.isDataset ? 'Links download the full Excel (.xlsx) workbook containing all sheets, formulas, and embedded charts.' : 'Section links open the PDF at the corresponding page in a new tab.'}</p>
     </section>` : ''}
 
     ${r.glossary?.length ? `<section id="glossary">
@@ -416,7 +421,9 @@ function reportCard(r, { featured = false } = {}) {
     ${r.subtitle ? `<p class="card-sub">${esc(r.subtitle)}</p>` : ''}
     ${featured ? `<p class="card-desc">${esc(r.description)}</p>` : ''}
     <p class="card-meta">${esc(r.authors.map((a) => a.name).join(', '))}${r.doi ? ` · <span class="doi">doi:${esc(r.doi)}</span>` : ''}</p>
-    ${featured ? `<div class="card-actions"><a class="btn btn-primary" href="${esc(r.path)}"><span>Read the report</span></a><a class="btn" href="${esc(r.pdfPath)}" target="_blank" rel="noopener">${icon.read}<span>Open PDF</span></a></div>` : ''}
+    ${featured ? `<div class="card-actions"><a class="btn btn-primary" href="${esc(r.path)}"><span>${r.isDataset ? 'View dataset' : 'Read the report'}</span></a>${r.isDataset
+      ? `<a class="btn" href="${esc(r.pdfPath)}" download>${icon.pdf}<span>Download ${esc(r.assetShort)}</span></a>`
+      : `<a class="btn" href="${esc(r.pdfPath)}" target="_blank" rel="noopener">${icon.read}<span>Open PDF</span></a>`}</div>` : ''}
   </div>
 </article>`;
 }

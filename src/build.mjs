@@ -89,7 +89,8 @@ async function loadReports(site) {
     if (!parseDate(r.datePublished)) problems.push('"datePublished" must be YYYY-MM-DD');
     if (!Array.isArray(r.authors) || !r.authors.length || r.authors.some((a) => !a.name)) problems.push('"authors" needs at least one { "name": ... }');
     if (!r.abstract && !r.description) problems.push('"abstract" or "description" is required');
-    if (!r.pdf || !existsSync(path.join(dir, r.pdf))) problems.push(`PDF "${r.pdf}" not found in folder`);
+    const assetField = r.pdf || r.file;
+    if (!assetField || !existsSync(path.join(dir, assetField))) problems.push(`File "${assetField}" not found in folder`);
     if (r.cover && !existsSync(path.join(dir, r.cover))) problems.push(`cover "${r.cover}" not found in folder`);
     if (r.doi && /^https?:/.test(r.doi)) problems.push('"doi" should be the bare DOI (10.xxxx/...), not a URL');
     if (problems.length) {
@@ -101,10 +102,22 @@ async function loadReports(site) {
     r.srcDir = dir;
     r.path = `/reports/${slug}/`;
     r.url = `${site.siteUrl}${r.path}`;
-    r.pdfFile = `${slug}.pdf`;
+    const srcAsset = r.pdf || r.file;
+    const ext = path.extname(srcAsset).toLowerCase();
+    r.isDataset = r.type === 'Dataset' || (!r.pdf && Boolean(r.file));
+    r.assetExt = ext;
+    r.assetMime = ext === '.xlsx'
+      ? 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+      : ext === '.csv' ? 'text/csv; charset=utf-8'
+      : ext === '.zip' ? 'application/zip'
+      : 'application/pdf';
+    r.assetLabel = ext === '.xlsx' ? 'Excel (.xlsx)' : ext === '.csv' ? 'CSV (.csv)' : ext === '.zip' ? 'ZIP (.zip)' : 'PDF';
+    r.assetShort = ext.replace(/^\./, '').toUpperCase() || 'PDF';
+    r.assetSrc = srcAsset;
+    r.pdfFile = `${slug}${ext}`;
     r.pdfPath = `${r.path}${r.pdfFile}`;
     r.pdfUrl = `${site.siteUrl}${r.pdfPath}`;
-    const pdfBytes = (await stat(path.join(dir, r.pdf))).size;
+    const pdfBytes = (await stat(path.join(dir, srcAsset))).size;
     r.pdfSize = `${pdfBytes} B`;
     r.pdfSizeLabel = sizeLabel(pdfBytes);
     r.bibPath = `${r.path}${slug}.bib`;
@@ -181,7 +194,7 @@ ${reports
     (r) => `  <entry>
     <title>${xmlEsc(r.title)}</title>
     <link href="${xmlEsc(r.url)}"/>
-    <link rel="enclosure" type="application/pdf" href="${xmlEsc(r.pdfUrl)}"/>
+    <link rel="enclosure" type="${xmlEsc(r.assetMime)}" href="${xmlEsc(r.pdfUrl)}"/>
     <id>${xmlEsc(r.doi ? doiUrl(r.doi) : r.url)}</id>
     <published>${r.datePublished}T00:00:00Z</published>
     <updated>${r.dateModified || r.datePublished}T00:00:00Z</updated>
@@ -250,16 +263,17 @@ function headers(reports, site) {
   for (const r of reports) {
     const landing = [
       r.doi && `<${doiUrl(r.doi)}>; rel="cite-as"`,
-      `<${r.pdfUrl}>; rel="item"; type="application/pdf"`,
+      `<${r.pdfUrl}>; rel="item"; type="${r.assetMime}"`,
       `<${r.bibUrl}>; rel="describedby"; type="application/x-bibtex"`,
       r.license?.url && `<${r.license.url}>; rel="license"`,
-      `<https://schema.org/ScholarlyArticle>; rel="type"`,
+      `<https://schema.org/${r.isDataset ? 'Dataset' : 'ScholarlyArticle'}>; rel="type"`,
     ].filter(Boolean);
     blocks.push(`${r.path}
   Link: ${landing.join(', ')}`);
     blocks.push(`${r.pdfPath}
   Link: <${r.url}>; rel="collection"${r.doi ? `, <${doiUrl(r.doi)}>; rel="cite-as"` : ''}
-  Content-Disposition: inline; filename="${r.pdfFile}"
+  Content-Type: ${r.assetMime}
+  Content-Disposition: ${r.assetExt === '.pdf' ? 'inline' : 'attachment'}; filename="${r.pdfFile}"
   Cache-Control: public, max-age=86400`);
   }
   return blocks.join('\n\n') + '\n';
@@ -297,7 +311,7 @@ async function main() {
     const r = reports[i];
     const outDir = path.join('reports', r.slug);
     await mkdir(path.join(OUT, outDir), { recursive: true });
-    await copyFile(path.join(r.srcDir, r.pdf), path.join(OUT, outDir, r.pdfFile));
+    await copyFile(path.join(r.srcDir, r.assetSrc), path.join(OUT, outDir, r.pdfFile));
     if (r.cover) await copyFile(path.join(r.srcDir, r.cover), path.join(OUT, outDir, r.coverFile));
     await write(path.join(outDir, `${r.slug}.bib`), bibtex(r, site));
     await write(path.join(outDir, `${r.slug}.ris`), ris(r, site));

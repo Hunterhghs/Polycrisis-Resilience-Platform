@@ -1,0 +1,131 @@
+{
+  "seriesNumber": 145,
+  "title": "H Heuristics Clean Cooking Economics Dataset (2000–2024)",
+  "subtitle": "Global Panel, Unit Economics, Macroeconomic Externalities, and Blended Finance Architecture",
+  "type": "Dataset",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "doi": "10.5281/zenodo.25526842",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25526842"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "file": "dataset.xlsx",
+  "language": "en",
+  "description": "Open-access 7-sheet Excel dataset (2000–2024) covering 192 countries, 16 regional aggregates, a 25-country priority panel, interactive fuel unit economics, and macroeconomic externalities for Clean Cooking Economics.",
+  "contribution": "Compiles a reproducible, formula-linked Excel workbook pairing live World Bank WDI API series (2000–2024) with WHO, IEA, ESMAP, and MECS reference baselines to evaluate clean cooking access gaps, technology unit economics, blended finance stacks, and 1st–4th order spillovers.",
+  "abstract": [
+    "<strong>H Heuristics — Clean Cooking Economics Dataset (2000–2024)</strong> (Version 1.0, December 2026) is an open-access, seven-sheet Excel workbook compiling longitudinal, cross-sectional, unit-economics, and macroeconomic externality data for the study of <em>Clean Cooking Economics</em>—a formalized subfield within H Heuristics' Clean Economic Convergence and Polycrisis Resilience research portfolios.",
+    "The workbook tracks <strong>192 countries</strong> and <strong>16 global/regional aggregates</strong> across 25 years (2000–2024), including a <strong>625-row priority panel</strong> (25 countries × 25 years) integrating urban and rural clean cooking access, electricity access, population, GDP (PPP), and under-5 mortality (U5MR). An interactive unit-economics model compares 7 cooking technologies across editable tariff and fuel-price inputs, PM2.5 exposure multiples, payback periods, 5-year total cost of ownership (TCO), and carbon-revenue offsets.",
+    "Macroeconomic and finance panels synthesize the annual global cost of inaction ($2.4 trillion/year: $1.4 trillion health, $800 billion gender and time poverty, $200 billion climate; ESMAP), the annual universal-access investment requirement ($8.0 billion/year to 2030, $4 billion Africa; IEA), a blended-finance capital stack, and a 1st–4th order spillover matrix. Primary time-series and panel indicators were retrieved live from the World Bank World Development Indicators (WDI) API (fetched 2026-12-22T12:35:06Z) and integrated with published reference baselines from WHO, IEA, World Bank/ESMAP, and MECS. Companion report: <em>The Establishment of Clean Cooking Economics by Hunter Hughes and the Development of a New Economic Field</em> (Series No. 143, doi:10.5281/zenodo.25490232)."
+  ],
+  "themes": [
+    "Clean Cooking",
+    "Energy Access",
+    "Development Economics",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "clean cooking economics",
+    "dataset",
+    "energy access",
+    "SDG 7.1.2",
+    "household air pollution",
+    "e-cooking",
+    "unit economics",
+    "blended finance",
+    "World Bank WDI",
+    "JEL O13",
+    "JEL Q42",
+    "JEL I15",
+    "JEL Q53",
+    "JEL J16"
+  ],
+  "coreProposition": "Universal clean cooking access requires an estimated USD 8 billion per year through 2030—a fraction of the USD 2.4 trillion annual economic, health, gender, and climate cost of inaction (300× gross externality-to-capex ratio).",
+  "keyFindings": [
+    {
+      "title": "Global access deficit (2024):",
+      "text": "Global clean cooking access reached 75.4% in 2024, leaving 2,000.7 million people (~2.00 billion) lacking access."
+    },
+    {
+      "title": "Sub-Saharan Africa concentration:",
+      "text": "Access in Sub-Saharan Africa stands at 22.9% (2024), with 994.3 million people lacking access—roughly 49.7% of the global deficit."
+    },
+    {
+      "title": "Acute deficit countries:",
+      "text": "37 of 192 tracked countries remain below 30% clean cooking access."
+    },
+    {
+      "title": "Cost of inaction vs. investment need:",
+      "text": "ESMAP estimates USD 2.4 trillion/year in damages ($1.4T health, $800B gender/time, $200B climate) versus IEA's USD 8.0 billion/year universal-access requirement ($4B Africa; $2.5B current flows, $5.5B gap)—a 300× gross externality-to-capex ratio."
+    },
+    {
+      "title": "Household unit economics (default model):",
+      "text": "At default tariff and fuel inputs, an electric pressure cooker (EPC) delivers USD 95/year in savings versus charcoal ($65 capex, 8.2-month payback, $278 5-year TCO vs. $568 charcoal)."
+    },
+    {
+      "title": "Empirical provenance:",
+      "text": "Live World Bank WDI API series (fetched 2026-12-22T12:35:06Z) paired with documented WHO, IEA, ESMAP, and MECS baselines; JEL codes O13, Q42, I15, Q53, J16."
+    }
+  ],
+  "bottomLine": "A reproducible, CC BY 4.0 Excel workbook (209 KB, 7 sheets, 4 embedded charts, live cross-sheet formulas) supporting empirical benchmarking, project-finance modeling, and policy design in Clean Cooking Economics.",
+  "contents": [
+    {
+      "number": "00",
+      "title": "00_Overview_Metadata",
+      "description": "Executive dashboard with dynamic cross-sheet KPIs, metadata, JEL codes (O13, Q42, I15, Q53, J16) & workbook guide",
+      "scope": "Dashboard"
+    },
+    {
+      "number": "01",
+      "title": "01_Regional_TimeSeries",
+      "description": "2000–2024 scorecard, SDG 7.1.2 pace, urban–rural & e-cooking gaps, and 2 embedded charts",
+      "scope": "16 agg. × 25 yrs"
+    },
+    {
+      "number": "02",
+      "title": "02_Country_Panel_CrossSection",
+      "description": "Sorted by deficit headcount; 2010–2024 pace, deficit tier & leapfrog pathway",
+      "scope": "192 countries"
+    },
+    {
+      "number": "03",
+      "title": "03_Priority_25_Countries_Panel",
+      "description": "Longitudinal panel with rural/urban cooking access, electricity, population, GDP (PPP) & U5MR",
+      "scope": "625 rows"
+    },
+    {
+      "number": "04",
+      "title": "04_Fuel_Unit_Economics_Model",
+      "description": "Interactive tariff/fuel inputs, PM2.5 multiples, payback, 5-yr TCO, carbon revenue & 2 embedded charts",
+      "scope": "7 technologies"
+    },
+    {
+      "number": "05",
+      "title": "05_Macro_Externalities_Finance",
+      "description": "$2.4T cost of inaction, $8B capex gap, blended finance stack & 1st–4th order spillover matrix",
+      "scope": "4 panels"
+    },
+    {
+      "number": "06",
+      "title": "06_Data_Dictionary_Sources",
+      "description": "13-variable codebook, live WDI API timestamps (2026-12-22T12:35:06Z), external citations & attribution",
+      "scope": "Codebook"
+    }
+  ]
+}
