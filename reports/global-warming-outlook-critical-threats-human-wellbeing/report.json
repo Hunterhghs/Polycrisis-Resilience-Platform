@@ -1,0 +1,164 @@
+{
+  "seriesNumber": 149,
+  "title": "Global Warming Outlook: Critical Threats to Human Wellbeing",
+  "subtitle": "An Empirical and Policy Synthesis of Extreme Heat, Human Climate Niche Displacement, Food and Water Insecurity, Disease, Sea-Level Rise, Economic Damages, and Tipping Points Through 2100",
+  "type": "Research Report",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "doi": "10.5281/zenodo.25604497",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25604497"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Synthesizes observed warming, extreme heat, human climate niche displacement, food and water insecurity, disease, sea-level rise, economic losses, and tipping points through 2100, and the pathways that protect human wellbeing.",
+  "contribution": "Integrates nine primary climate threat channels into one wellbeing-centered assessment anchored in verified 2026 sources, and documents the December 2025 Nature retraction of Kotz et al. (2024) rather than repeating superseded damage figures.",
+  "abstract": [
+    "With annual global mean surface temperature reaching +1.55°C above the 1850–1900 baseline in 2024 and remaining near +1.43°C in 2025, holding warming below 1.5°C with no or limited overshoot is no longer feasible. Under current policies the world tracks toward roughly 2.8°C by 2100 (UNEP, 2026), a regime in which compounding physiological, hydrological, ecological, and fiscal shocks threaten human wellbeing on every inhabited continent.",
+    "This report traces nine threat channels: extreme heat and wet-bulb thresholds, human climate niche displacement, food and crop-yield shocks, water scarcity and glacial melt, vector-borne disease and air quality, sea-level rise and migration, economic and insurance losses, and climate tipping points. It then evaluates the adaptation, mitigation, and finance pathways emerging after COP31. Findings include 546,000 annual heat-related deaths, roughly US$1.07 trillion in 2025 labor earnings lost to heat, more than 600 million people already outside the human climate niche, and up to 216 million projected internal climate migrants by 2050.",
+    "Quantitative claims are drawn from WMO, Copernicus C3S, UNEP, IPCC AR6, the Lancet Countdown, WRI, the World Bank, ILO, and Swiss Re, and distinguish observed series from model projections and tail-risk bands."
+  ],
+  "themes": [
+    "Climate Change",
+    "Human Wellbeing",
+    "Extreme Heat",
+    "Climate Adaptation",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "global warming",
+    "climate change",
+    "human wellbeing",
+    "extreme heat",
+    "wet-bulb temperature",
+    "human climate niche",
+    "food security",
+    "water scarcity",
+    "sea-level rise",
+    "climate migration",
+    "tipping points",
+    "climate adaptation",
+    "COP31",
+    "H Heuristics"
+  ],
+  "coreProposition": "Every tenth of a degree of avoided warming lowers peak heat stress, preserves agricultural resilience, narrows the climate-migration corridor, and reduces the probability of crossing irreversible tipping points; policy can still govern the height and duration of overshoot and the share of humanity insulated from it.",
+  "keyFindings": [
+    {
+      "title": "Overshoot is now the baseline:",
+      "text": "UNEP (2026) concludes 1.5°C without overshoot is no longer possible; current policies imply ~2.8°C by 2100, with a 10% chance of exceeding 3.4°C."
+    },
+    {
+      "title": "Heat is the most direct threat:",
+      "text": "Heat-related deaths averaged 546,000 per year in 2012–21 (+63% vs. the 1990s), and heat erased 573 billion potential work hours (US$1.07 trillion) in 2025."
+    },
+    {
+      "title": "Climate niche exit:",
+      "text": "Over 600 million people already live outside the human climate niche; about one billion are relieved for every 1°C of avoided warming, and roughly 3 billion could be exposed at 2.7°C."
+    },
+    {
+      "title": "Food and water stress compound:",
+      "text": "Extreme drought covered 61% of land in 2024, and ~4 billion people face high water stress at least one month a year, with US$70 trillion of GDP exposed by 2050."
+    },
+    {
+      "title": "Displacement and losses:",
+      "text": "Up to 216 million people could migrate internally by 2050 (reducible by up to 80% with early action), while uninsured catastrophe losses reached US$181 billion in 2024."
+    },
+    {
+      "title": "Tipping points sit inside the policy corridor:",
+      "text": "Warm-water reefs have likely crossed ~1.2°C, and the 2.6–2.8°C current-policies path enters the activation zone for several interacting tipping elements."
+    }
+  ],
+  "bottomLine": "Aligning rapid clean-energy and methane cuts with clean cooling, early-warning systems, drought-resilient agriculture, and scaled risk-transfer finance offers the highest-return pathway to protect human wellbeing across 2026–2100; decisions before 2035 largely determine which trajectory humanity follows.",
+  "contents": [
+    {
+      "number": "00",
+      "title": "Executive Summary",
+      "description": "Warming baseline, nine threat channels and policy takeaways",
+      "page": 2
+    },
+    {
+      "number": "01",
+      "title": "Global Warming Baseline and the 2026–2100 Emissions Trajectory",
+      "description": "WMO and C3S observations, UNEP scenarios, decarbonization benchmarks",
+      "page": 4
+    },
+    {
+      "number": "02",
+      "title": "Extreme Heat, Wet-Bulb Thresholds, and Human Mortality",
+      "description": "Heat deaths, urban heat islands, occupational productivity loss",
+      "page": 6
+    },
+    {
+      "number": "03",
+      "title": "Human Climate Niche Displacement and Compound Extremes",
+      "description": "Population exposure by warming level and compound hazards",
+      "page": 8
+    },
+    {
+      "number": "04",
+      "title": "Food Security, Crop Yields, Fisheries, and Nutrition",
+      "description": "Staple crop sensitivity, breadbasket failure, coral and nutrient dilution",
+      "page": 10
+    },
+    {
+      "number": "05",
+      "title": "Water Scarcity, Glacial Melt, and Hydrological Volatility",
+      "description": "Water stress, groundwater depletion, transboundary basins",
+      "page": 12
+    },
+    {
+      "number": "06",
+      "title": "Public Health, Vector-Borne Disease, and Air Quality",
+      "description": "Disease range shifts, wildfire PM2.5, health-system resilience",
+      "page": 14
+    },
+    {
+      "number": "07",
+      "title": "Sea-Level Rise, Coastal Cities, SIDS, and Forced Displacement",
+      "description": "IPCC AR6 projections and World Bank Groundswell migration",
+      "page": 16
+    },
+    {
+      "number": "08",
+      "title": "Economic Damages, Productivity Loss, and Inequality",
+      "description": "Protection gaps, sovereign strain, the Kotz et al. retraction",
+      "page": 18
+    },
+    {
+      "number": "09",
+      "title": "Climate Tipping Points and Tail-Risk Nonlinearities",
+      "description": "Cryosphere, ocean circulation and Amazon thresholds",
+      "page": 20
+    },
+    {
+      "number": "10",
+      "title": "Adaptation, Mitigation, and Wellbeing-Protection Pathways",
+      "description": "COP31 outcomes, intervention matrix, outlook through 2100",
+      "page": 22
+    },
+    {
+      "number": "REF",
+      "title": "References and Publication Colophon",
+      "description": "Verified external peer-reviewed and institutional sources",
+      "page": 24
+    }
+  ]
+}
