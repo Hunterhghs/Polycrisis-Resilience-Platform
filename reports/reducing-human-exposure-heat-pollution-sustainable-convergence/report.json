@@ -1,0 +1,158 @@
+{
+  "seriesNumber": 150,
+  "title": "Reducing Human Exposure to Heat and Pollution Through Sustainable Convergence",
+  "subtitle": "An Integrated Economic and Public-Health Framework for Clean Energy, Clean Cooking, Resilient Infrastructure, and Environmental Protection",
+  "type": "Research Report",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "doi": "10.5281/zenodo.25665450",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25665450"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Develops an integrated economic and public-health framework for reducing everyday human exposure to extreme heat and hazardous pollution through clean energy, clean cooking, resilient infrastructure, urban greening, and public-health shields.",
+  "contribution": "Separates aggregate emissions policy from direct human-exposure reduction—organizing eight complementary interventions, five sequenced LMIC priorities, six enabling factors, and a 2026–2030 exposure-convergence metric framework.",
+  "abstract": [
+    "The most important development challenge of the 21st century is not simply reducing global temperatures or lowering pollution emissions—it is reducing the amount of heat and pollution that people are exposed to in their everyday lives. Combined ambient and household air pollution drives roughly 6.7 million premature deaths annually (WHO), 99% of humanity breathes air exceeding 2021 WHO PM2.5 guidelines, 2.1 billion people still rely on polluting cooking fuels, and heat-related mortality has risen 23% since the 1990s to roughly 546,000 deaths per year alongside 640 billion lost potential labor hours in 2024 (Lancet Countdown 2025).",
+    "This 24-page monograph develops an integrated economic and public-health framework for Sustainable Convergence—pairing source reduction (clean electricity, clean cooking, clean transportation, industrial pollution controls, and waste/agricultural reform) with direct exposure shields (sustainable housing and passive cooling, urban greening, exposure monitoring, and heat-health early-warning systems). Neither pillar substitutes for the other: clean grids alone do not shield informal settlements beneath uninsulated metal roofs, while inefficient air conditioning powered by coal worsens ambient heat and pollution.",
+    "Focused on actionable sequencing for low- and middle-income countries, the study outlines five interconnected development priorities, six critical enabling factors (affordable finance, technology transfer, infrastructure, local manufacturing, institutional capacity, and sustained adoption), indicative USD-per-DALY-averted cost-effectiveness bands, and a standardized 2026–2030 monitoring roadmap grounded in 28 verified external references."
+  ],
+  "themes": [
+    "Human Exposure",
+    "Heat & Air Pollution",
+    "Clean Cooking",
+    "Cooling Access",
+    "Sustainable Convergence"
+  ],
+  "keywords": [
+    "Human Exposure",
+    "Heat Stress",
+    "Air Pollution",
+    "PM2.5",
+    "Clean Cooking",
+    "Clean Energy",
+    "Sustainable Convergence",
+    "Passive Cooling",
+    "Urban Greening",
+    "Public Health Resilience",
+    "Polycrisis Resilience",
+    "H Heuristics"
+  ],
+  "coreProposition": "Reducing emissions is an environmental objective; reducing human exposure is a direct human-development objective. Co-optimizing cleaner energy and industrial systems alongside passive cooling, urban greening, clean cooking, and last-mile public-health shields protects more lives and labor hours per dollar spent.",
+  "keyFindings": [
+    {
+      "title": "Dual mortality burden:",
+      "text": "Combined ambient and household air pollution causes ~6.7 million premature deaths annually (WHO), while heat-related mortality reached ~546,000 deaths/year (+23% vs. 1990s; Lancet Countdown 2025)."
+    },
+    {
+      "title": "Indoor smoke and clean cooking:",
+      "text": "Roughly 2.1 billion people still rely on polluting cooking fuels and kerosene (WHO, Dec 2025); electric induction and EPCs cut indoor kitchen PM2.5 most steeply while reducing kitchen heat waste."
+    },
+    {
+      "title": "Passive cooling and urban shade:",
+      "text": "Modular cool roofs in Indian informal housing cut indoor peaks by 3–8°C, urban trees/green corridors reduce ambient heat by 2–8°C, and high-albedo road coatings lower peak surface temperatures up to 17°C."
+    },
+    {
+      "title": "High-return exposure shields:",
+      "text": "Indicative LMIC cost-effectiveness benchmarks highlight heat-warning alerts (~$45/DALY), cool roofs (~$95/DALY), and targeted clean cooking (~$160/DALY) as top-tier public-health investments."
+    },
+    {
+      "title": "Avoiding the pilot graveyard:",
+      "text": "Six enabling factors—affordable finance, technology transfer, infrastructure, local manufacturing, institutional capacity, and sustained adoption—determine whether hardware translates into durable protection."
+    }
+  ],
+  "bottomLine": "Aligning source reduction with direct heat and pollution shields—and tracking population-weighted PM2.5, indoor smoke, and WBGT-adjusted labor losses alongside carbon inventories—delivers immediate health, productivity, and resilience gains while accelerating sustainable convergence through 2030 and beyond.",
+  "contents": [
+    {
+      "number": "00",
+      "title": "Executive Summary",
+      "description": "Core framing, eight-intervention matrix and thesis",
+      "page": 2
+    },
+    {
+      "number": "01",
+      "title": "Emissions vs. Exposure: Reframing Development",
+      "description": "Two complementary axes of protection and co-optimization",
+      "page": 4
+    },
+    {
+      "number": "02",
+      "title": "Global Burden of Heat & Pollution Exposure",
+      "description": "Mortality, labor losses, WHO guidelines and compounding hazards",
+      "page": 6
+    },
+    {
+      "number": "03",
+      "title": "Source Reduction: Clean Energy & Cooking",
+      "description": "Power decarbonization, e-cooking, stove stacking and equity",
+      "page": 8
+    },
+    {
+      "number": "04",
+      "title": "Urban & Industrial Systems",
+      "description": "Clean transport, brick kilns, cement/steel and fenceline justice",
+      "page": 10
+    },
+    {
+      "number": "05",
+      "title": "Direct Heat Protection: Housing & Greening",
+      "description": "Cool roofs, informal settlements, urban trees and shade equity",
+      "page": 12
+    },
+    {
+      "number": "06",
+      "title": "Waste, Water & Agricultural Systems",
+      "description": "Open burning, crop residue, sanitation and airshed coordination",
+      "page": 14
+    },
+    {
+      "number": "07",
+      "title": "Exposure Monitoring & Public-Health Shields",
+      "description": "Sensors, heat-action plans, cooling centers and labor protection",
+      "page": 16
+    },
+    {
+      "number": "08",
+      "title": "Five LMIC Priorities & Enabling Factors",
+      "description": "Sequencing, six enablers and blended health-climate finance",
+      "page": 18
+    },
+    {
+      "number": "09",
+      "title": "Metrics & 2026–2030 Policy Roadmap",
+      "description": "DALY cost-effectiveness and exposure-convergence dashboard",
+      "page": 20
+    },
+    {
+      "number": "10",
+      "title": "Conclusion & External Scholarly References",
+      "description": "Integrated urban package and 28 verified references",
+      "page": 22
+    },
+    {
+      "number": "APP",
+      "title": "Operational Glossary & Methodological Scope",
+      "description": "Standardized heat, pollution, cooking and convergence definitions",
+      "page": 24
+    }
+  ]
+}
