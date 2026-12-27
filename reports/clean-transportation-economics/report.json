@@ -1,0 +1,137 @@
+{
+  "seriesNumber": 153,
+  "title": "Clean Transportation Economics: Formally Establishing the Field",
+  "subtitle": "Zero-Emission Mobility, Total Cost of Ownership, Public Transit & Active Infrastructure, Air-Quality Dividends, and Clean Economic Convergence",
+  "type": "Research Report",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "doi": "10.5281/zenodo.25674353",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25674353"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 28,
+  "language": "en",
+  "description": "Formally establishes Clean Transportation Economics as a distinct subfield examining ZEV total cost of ownership, multimodal public transit and active infrastructure, charging and V2G grid integration, petroleum-import and health dividends, and emerging-economy leapfrogging via electric two-/three-wheelers and BaaS-financed e-buses.",
+  "contribution": "Synthesizes transport economics, electrification economics, and clean transition economics under four axioms—technology-neutral decarbonization, infrastructure endogeneity, multimodal integration, and convergence-oriented distributional analysis.",
+  "abstract": [
+    "This report formally establishes Clean Transportation Economics as a distinct economic subfield and addresses the central research question: how does the transition from high-emission mobility to zero-emission transportation generate measurable microeconomic and macroeconomic benefits beyond technological substitution? Grounded in four axioms—technology-neutral decarbonization, infrastructure endogeneity, multimodal integration, and convergence-oriented distributional analysis—the study delineates the field’s taxonomic boundaries relative to traditional transport economics, Electrification Economics, and Clean Transition Economics. Drawing on IEA Global EV Outlook, ITF-OECD Transport Outlook, World Bank, ICCT, WHO, IRENA, UNEP, IPCC AR6, and peer-reviewed transport economics, the analysis spans total cost of ownership (TCO) for passenger EVs, electric two- and three-wheelers, e-buses, and commercial freight; multimodal urban transit and active infrastructure; charging networks, smart charging/V2G grid integration, and hard-to-abate aviation and maritime corridors; and macroeconomic dividends including petroleum-import reduction, energy security, PM2.5/NOx health expenditure savings, and clean industrial value chains.",
+    "Headline findings indicate that battery learning curves are driving ZEV TCO parity, with electric two- and three-wheelers already realizing approximately 30% TCO advantages in key emerging markets, while commercial freight and e-bus parity lag due to duty-cycle and charging-duration constraints. Clean transportation displacing an estimated 5 million barrels per day by 2030 materially improves energy security and trade balances for oil importers, while transport-related air-pollution health costs present a direct fiscal recovery opportunity. In emerging economies—Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America—electric two- and three-wheelers enable rapid decarbonization leapfrogging, and Battery-as-a-Service plus concessional development finance institution lending addresses e-bus upfront capital constraints. Policy implications prioritize fossil fuel transport subsidy reform (approximately USD 1.2 trillion), carbon pricing near USD 85/tCO2 by 2030 to internalize externalities, and a formal empirical research agenda centered on TCO measurement, infrastructure network effects, and convergence metrics in lower-income regions."
+  ],
+  "themes": [
+    "Clean Transportation Economics",
+    "Zero-Emission Mobility",
+    "Public Transit",
+    "Urban Air Quality",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Clean Transportation Economics",
+    "Zero-Emission Mobility",
+    "Electric Vehicles",
+    "Electric Two- and Three-Wheelers",
+    "Public Transit",
+    "Total Cost of Ownership",
+    "Charging Infrastructure",
+    "Urban Air Quality",
+    "Energy Security",
+    "Clean Economic Convergence"
+  ],
+  "coreProposition": "Clean transportation is not merely EV technology substitution—it is a coupled mobility, energy, and urban-development transformation delivering energy security, public-health savings, industrial convergence, and leapfrogging opportunities across emerging economies.",
+  "keyFindings": [
+    {
+      "title": "Market scale & oil displacement:",
+      "text": "Global EV stock reached 40 million vehicles (18% sales share) in 2023; IEA projects EVs will displace ~5.0 million barrels/day of oil demand (~$150–200B/yr) by 2030."
+    },
+    {
+      "title": "Transport air-pollution dividend:",
+      "text": "Global air-pollution health costs reached $8.1T (6.1% of GDP) in 2019 (World Bank), with transport-attributable pollution accounting for ~$1.0T/yr and ~500,000 premature deaths."
+    },
+    {
+      "title": "Segment TCO parity:",
+      "text": "Electric two-wheelers in India already hold a ~30% TCO advantage; BEV sedans hit parity in 2026 and SUVs in 2027 as battery packs fall from $128/kWh (2022) toward $80/kWh (2030)."
+    },
+    {
+      "title": "Grid flexibility & infrastructure:",
+      "text": "Global public charging hit 2.7M points in 2023 ($50B/yr investment, +40% YoY); smart charging and V2G could unlock up to 200 GW of grid flexibility by 2030 (IRENA)."
+    },
+    {
+      "title": "Subsidy reform & carbon pricing:",
+      "text": "Transport fossil-fuel subsidies reached ~$1.2T in 2022 (IMF), while carbon pricing covers 23% of emissions at ~$32/tCO2 versus the $85/tCO2 needed by 2030."
+    }
+  ],
+  "bottomLine": "Sequencing fossil-fuel subsidy reform, carbon pricing near $85/tCO2, infrastructure-matched ZEV mandates, and BaaS/DFI blended finance turns clean transportation into a high-return engine of energy security, air-quality recovery, and economic convergence.",
+  "contents": [
+    {
+      "number": "S01",
+      "title": "Executive Summary & Core Findings",
+      "description": "Canonical definition, central thesis, and headline dividends",
+      "page": 3
+    },
+    {
+      "number": "S02",
+      "title": "Disciplinary Foundations and Formal Definition",
+      "description": "Four axioms, genealogy, and taxonomic comparison matrix",
+      "page": 5
+    },
+    {
+      "number": "S03",
+      "title": "Microeconomics of Zero-Emission Mobility and Fleet TCO",
+      "description": "Battery learning curves, E-2W/3W, e-buses, and freight TCO",
+      "page": 10
+    },
+    {
+      "number": "S04",
+      "title": "Multimodal Urban Economics and Active Infrastructure",
+      "description": "Rail, BRT, e-buses, walking/cycling, and Avoid-Shift-Improve",
+      "page": 13
+    },
+    {
+      "number": "S05",
+      "title": "Charging Infrastructure, Grid Integration, and Hard-to-Abate Corridors",
+      "description": "Public charging, swapping, V2G, aviation, and maritime",
+      "page": 16
+    },
+    {
+      "number": "S06",
+      "title": "Macroeconomic Dividends: Energy Security, Health, and Industrial Convergence",
+      "description": "Oil import savings, PM2.5/NOx health dividends, and value chains",
+      "page": 19
+    },
+    {
+      "number": "S07",
+      "title": "Clean Transportation in Emerging Economies",
+      "description": "2W/3W leapfrogging, BaaS e-bus finance, and regional pathways",
+      "page": 22
+    },
+    {
+      "number": "S08",
+      "title": "Policy Roadmap, Financing Architecture, and Research Agenda",
+      "description": "Subsidy reform, carbon pricing, blended finance, and empirics",
+      "page": 25
+    },
+    {
+      "number": "REF",
+      "title": "References & Verified Source Ledger",
+      "description": "Verified multilateral and peer-reviewed sources (IEA, ITF, IPCC, WB)",
+      "page": 28
+    }
+  ]
+}
