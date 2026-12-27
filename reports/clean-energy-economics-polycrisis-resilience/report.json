@@ -1,0 +1,170 @@
+{
+  "seriesNumber": 152,
+  "title": "Clean Energy Economics and Polycrisis Resilience",
+  "subtitle": "The Role of Clean Energy in Reducing Interconnected Economic and Environmental Vulnerabilities",
+  "type": "Research Report",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "doi": "10.5281/zenodo.25674241",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25674241"
+  },
+  "authors": [
+    {
+      "name": "Hunter R. Hughes",
+      "givenName": "Hunter R.",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Analyzes clean energy as structural macroeconomic, geopolitical, and climate shock insurance against entangled polycrises—synthesizing IMF fossil subsidy data ($7.0T in 2022), EIA maritime chokepoint flows (20.9 mb/d Hormuz), IRENA battery declines (-93% 2010–2024), critical-mineral concentration (86% top-3 refining), and emerging-market WACC compression.",
+  "contribution": "Reframes clean energy as structural macroeconomic, geopolitical, and climate shock insurance—contrasting volatile fossil-fuel flows with recyclable clean-energy stocks while specifying safeguards for refining concentration, dunkelflaute risk, cybersecurity, and frontier WACC spreads.",
+  "abstract": [
+    "In an era of entangled shocks spanning energy markets, inflation, geopolitical chokepoints, climate extremes, public health, and sovereign debt, clean energy functions not merely as a decarbonization instrument but as a structural resilience asset. While conventional energy policy evaluates power technologies in narrow single-metric silos, correlated tail risks turn hydrocarbon shocks into simultaneous inflation spikes, currency depreciations, emergency fiscal subsidies—reaching a record $7.0 trillion (7% of world GDP) in 2022 (IMF 2023)—and sovereign debt stress.",
+    "This 24-page monograph maps the transmission channels of polycrisis shocks across geopolitical chokepoints (20.9 mb/d oil and ~20% LNG transiting the Strait of Hormuz, EIA 2026), macroeconomic contagion, physical climate extremes, and the air-pollution/food-water-health nexus. Grounded in Lawrence et al. (2024), IRENA (2025), Ember (2026), IEA (2025), and Steffen (2020), it contrasts unrecyclable daily fossil-fuel flows against durable, recyclable clean-energy stocks—highlighting that 91% of new 2024 renewables outperformed fossil alternatives on direct cost while battery storage project costs dropped 93% between 2010 and 2024 to $192/kWh.",
+    "Confronting emerging transition risks candidly—including 86% top-3 critical-mineral refining concentration, interconnection queues, dunkelflaute cold snaps, inverter cybersecurity, and punitive 11%–15%+ frontier-market WACCs—the report closes with a five-phase 2026–2030 policy roadmap centered on joint macro-grid stress testing, resilience-adjusted VALCOE procurement, multilateral FX hedging, build-before-retire sequencing, and islandable solar-plus-LFP backup for critical public facilities."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Clean Energy Economics",
+    "Energy Security",
+    "Fossil Fuel Subsidies",
+    "WACC Compression"
+  ],
+  "keywords": [
+    "Clean Energy Economics",
+    "Polycrisis Resilience",
+    "Energy Security",
+    "Fossil Fuel Subsidies",
+    "Maritime Chokepoints",
+    "Critical Minerals",
+    "Battery Storage",
+    "WACC Compression",
+    "Grid Resilience",
+    "Food-Water-Energy Nexus",
+    "VALCOE",
+    "H Heuristics"
+  ],
+  "coreProposition": "In an era of entangled shocks across energy, inflation, geopolitics, climate, health, and sovereign debt, substituting predictable domestic clean-energy capital stocks for volatile imported fuel flows breaks the contagion channels that turn isolated disruptions into systemic polycrises.",
+  "keyFindings": [
+    {
+      "title": "Record fiscal exposure:",
+      "text": "Global explicit and implicit fossil-fuel subsidies reached $7.0 trillion (~7% of world GDP) in 2022 (IMF), draining fiscal space during correlated inflation and debt shocks."
+    },
+    {
+      "title": "Acute maritime chokepoints:",
+      "text": "20.9 mb/d of oil (~25% of seaborne trade) and ~20% of global LNG transited the Strait of Hormuz in 1H25 (EIA); Red Sea conflict cut Bab el-Mandeb flows from 9.3 to 4.2 mb/d."
+    },
+    {
+      "title": "Clean-cost deflation & storage:",
+      "text": "91% of new 2024 renewable projects outperformed fossil alternatives (IRENA), while battery storage project costs plunged 93% from 2010 to 2024 ($2,571/kWh down to $192/kWh)."
+    },
+    {
+      "title": "Flow vs. stock security:",
+      "text": "Temporary mineral disruptions slow new builds only, whereas fuel-flow halts idle economies within weeks—yet top-3 critical-mineral refining tightened to 86% in 2024 (IEA), demanding diversification and recycling."
+    },
+    {
+      "title": "Emerging-market WACC trap:",
+      "text": "Moving project WACC from 4.5% to 12.5% pushes solar LCOE from ~$0.043/kWh to ~$0.074/kWh, making FX hedging, MDB guarantees, and blended first-loss pools essential to unlock resilience."
+    }
+  ],
+  "bottomLine": "Pairing resilience-adjusted VALCOE procurement, joint macro-grid stress testing, and multilateral FX hedging with diversified refining, build-before-retire pacing, and islandable solar-plus-LFP clinic/water backup turns clean energy into a durable shock absorber against entangled 21st-century crises.",
+  "contents": [
+    {
+      "number": "ES",
+      "title": "Executive Summary",
+      "description": "Vulnerability-mitigation matrix and shock-insurance framing",
+      "page": 2
+    },
+    {
+      "number": "01",
+      "title": "Defining the Polycrisis and Energy-System Vulnerability",
+      "description": "Common stresses, domino effects, and inter-systemic feedbacks",
+      "page": 3
+    },
+    {
+      "number": "02",
+      "title": "Fossil Import Dependence, Macroeconomic Contagion and Fiscal Risk",
+      "description": "Terms-of-trade shocks, $7T fossil subsidies, and fossilflation",
+      "page": 5
+    },
+    {
+      "number": "03",
+      "title": "Clean Energy as Structural Price and Supply Insurance",
+      "description": "Zero-marginal-cost generation, learning curves, and fixed-price PPAs",
+      "page": 7
+    },
+    {
+      "number": "04",
+      "title": "Geopolitical Chokepoints and Critical Mineral Resilience",
+      "description": "Hormuz/Bab el-Mandeb flows vs. recyclable clean-energy stocks",
+      "page": 9
+    },
+    {
+      "number": "05",
+      "title": "Climate Extremes, Physical Grid Resilience and Extreme Heat",
+      "description": "Thermal derating, islandable PV+LFP microgrids, and VoLL",
+      "page": 11
+    },
+    {
+      "number": "06",
+      "title": "Public Health, Air Pollution and the Food-Water-Energy Nexus",
+      "description": "PM2.5 mortality, solar irrigation, cold-chains, and clean cooking",
+      "page": 13
+    },
+    {
+      "number": "07",
+      "title": "Emerging Markets, Debt Distress and the Cost-of-Capital Trap",
+      "description": "Double energy penalty, WACC spreads, and de-risking instruments",
+      "page": 15
+    },
+    {
+      "number": "08",
+      "title": "New Vulnerabilities and Trade-Offs of the Clean Transition",
+      "description": "Refining concentration, queues, dunkelflaute, and cybersecurity",
+      "page": 17
+    },
+    {
+      "number": "09",
+      "title": "Policy Architecture, Resilience Metrics and 2026–2030 Roadmap",
+      "description": "VALCOE, macro-grid stress testing, and five-phase milestones",
+      "page": 19
+    },
+    {
+      "number": "10",
+      "title": "Conclusion: Building Resilient Economies for an Entangled Century",
+      "description": "Synthesis of resilience dividends and strategic priorities",
+      "page": 21
+    },
+    {
+      "number": "REF",
+      "title": "External Scholarly and Institutional References",
+      "description": "30 verified external sources (IMF, EIA, IEA, IRENA, Ember, NREL)",
+      "page": 22
+    },
+    {
+      "number": "APP A",
+      "title": "Operational Glossary",
+      "description": "Standardized polycrisis and clean-energy resilience terms",
+      "page": 23
+    },
+    {
+      "number": "APP B",
+      "title": "Empirical Data Boundaries, Modeling Scope & Colophon",
+      "description": "Source hierarchy, stylized visuals, and attribution",
+      "page": 24
+    }
+  ]
+}
