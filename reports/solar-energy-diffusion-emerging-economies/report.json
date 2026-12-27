@@ -1,0 +1,164 @@
+{
+  "seriesNumber": 154,
+  "title": "Solar Energy Diffusion in Emerging Economies",
+  "subtitle": "Accelerating Solar Adoption, Affordability, Local Financing, and Productive Energy Access Across Underserved Populations",
+  "type": "Research Report",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "doi": "10.5281/zenodo.25674545",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25674545"
+  },
+  "authors": [
+    {
+      "name": "Hunter R. Hughes",
+      "givenName": "Hunter R.",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Analyzes last-mile solar adoption across emerging and developing economies—explaining why 666 million people still lack electricity despite 93% battery declines and $0.043/kWh utility PV, and mapping PAYGO finance, third-generation mini-grids ($0.20/kWh by 2030), productive-use bundling, FX hedging, VeraSol quality standards, and Mission 300 policy sequencing.",
+  "contribution": "Distinguishes last-mile EMDE solar diffusion from utility-scale S-curves—integrating PAYGO liquidity mechanics, ABC anchor-load mini-grids, productive-use appliance bundling, FX risk mitigation, VeraSol standards, and binding grid-arrival regulation.",
+  "abstract": [
+    "Global photovoltaic cost collapse has turned solar energy into the cheapest electricity technology on Earth ($0.043/kWh global utility-scale PV LCOE; battery packs 93% below 2010 cost; 647 GW added in 2025), yet 666 million people remained without electricity in 2023—85% (565 million) in Sub-Saharan Africa (Tracking SDG 7, 2025). Decentralized renewables already deliver 55% of new SSA connections and GOGLA affiliates sold more than 10 million solar energy kits in 2025, an all-time record.",
+    "This 24-page monograph focuses on the last-mile institutional, financial, and behavioral realities governing adoption in emerging and developing economies (EMDEs): household liquidity constraints, 2–3× cost-of-capital penalties, unhedged foreign-exchange exposure, counterfeit equipment, import-tax wedges, and ambiguous grid-arrival rules. Through five comparative country case studies—Pakistan (~10 GW distributed surge in 2025), Kenya, India (24 GWac added in 2024 + PM-KUSUM), Nigeria, and Bangladesh (>4.1M legacy IDCOL SHS)—it evaluates PAYGO consumer finance, third-generation solar-hybrid mini-grids (projected $0.20/kWh LCOE by 2030), and productive-use solar (30+ appliances achieving <12-month payback).",
+    "To mobilize $95 billion in off-grid solar and $220 billion in mini-grid investment toward SDG 7 and Mission 300, the report concludes with a sequenced five-phase 2026–2030 policy playbook prioritizing zero-duty VeraSol-certified supply chains, programmatic results-based financing (RBF), local-currency credit lines and MDB FX-hedging pools, binding mini-grid grid-arrival buyout formulas, and progressive demand-side vouchers for the poorest households."
+  ],
+  "themes": [
+    "Solar Energy Diffusion",
+    "Energy Access",
+    "Blended Finance",
+    "Productive-Use Solar",
+    "Polycrisis Resilience"
+  ],
+  "keywords": [
+    "Solar Energy Diffusion",
+    "Emerging Economies",
+    "Energy Access",
+    "PAYGO Solar",
+    "Solar-Hybrid Mini-Grids",
+    "Productive-Use Solar",
+    "Blended Finance",
+    "WACC Compression",
+    "FX Risk",
+    "VeraSol Standards",
+    "Mission 300",
+    "Polycrisis Resilience"
+  ],
+  "coreProposition": "Closing the 666-million-person electricity gap is no longer a technology or factory-cost problem—it is governed by household liquidity, FX risk, local servicing ecosystems, quality standards, and utility-coexistence rules that convert decentralized solar into bankable economic convergence.",
+  "keyFindings": [
+    {
+      "title": "Hardening access deficit:",
+      "text": "666 million people lacked electricity in 2023—85% (565M) in Sub-Saharan Africa—requiring 136M new connections/year to achieve SDG 7 by 2030 (Tracking SDG 7, 2025)."
+    },
+    {
+      "title": "Decentralized momentum:",
+      "text": "Decentralized renewables delivered 55% of new SSA connections (2020–22), while GOGLA affiliates sold a record 10M+ solar energy kits in 2025."
+    },
+    {
+      "title": "Mini-grid cost crossover:",
+      "text": "210,000 third-generation solar-hybrid mini-grids ($220B investment) can serve ~490M people at least cost, targeting $0.20/kWh LCOE and >97% uptime by 2030 (ESMAP)."
+    },
+    {
+      "title": "Productive-use payback:",
+      "text": "More than 30 income-generating solar appliances (irrigation pumps, mills, cold rooms) achieve payback under 12 months on modern mini-grids (ESMAP)."
+    },
+    {
+      "title": "Capital & FX barrier:",
+      "text": "Off-grid solar requires $95B through 2030 versus $1.2B invested in 2022–23; 2–3× EMDE WACC spreads and currency depreciation make local-currency credit and MDB FX hedging decisive."
+    }
+  ],
+  "bottomLine": "Eliminating duties on VeraSol-certified solar kits, scaling programmatic RBF and MDB FX hedging, bundling productive-use appliances, and enforcing binding mini-grid grid-arrival rules unlocks rapid, resilient energy access and convergence toward Mission 300 and SDG 7.",
+  "contents": [
+    {
+      "number": "ES",
+      "title": "Executive Summary",
+      "description": "Segment comparison matrix, structural findings, and policy architecture",
+      "page": 2
+    },
+    {
+      "number": "01",
+      "title": "The Electricity Access Gap & Case for Solar Leapfrogging",
+      "description": "Regional concentration of 666M deficit and geospatial least-cost evidence",
+      "page": 4
+    },
+    {
+      "number": "02",
+      "title": "Affordability, Liquidity Constraints & Unit Economics",
+      "description": "Capex-vs.-opex trap, MTF ladder, and PAYGO ownership crossover",
+      "page": 6
+    },
+    {
+      "number": "03",
+      "title": "Business Models: PAYGO, Mini-Grids & Productive-Use Solar",
+      "description": "ABC anchor loads, cooling-as-a-service, and smart metering",
+      "page": 8
+    },
+    {
+      "number": "04",
+      "title": "Case Studies in Rapid Adoption & Bottom-Up Surges",
+      "description": "Pakistan, Kenya, India, Nigeria, and Bangladesh IDCOL blueprint",
+      "page": 10
+    },
+    {
+      "number": "05",
+      "title": "Cost of Capital, FX Risk & Blended Finance Architecture",
+      "description": "RBF, first-loss guarantees, FX pools, and Mission 300 aggregation",
+      "page": 12
+    },
+    {
+      "number": "06",
+      "title": "Supply Chains, Quality Standards & Local Value Creation",
+      "description": "VeraSol certification, tariff clearing, O&M, and e-waste EPR",
+      "page": 14
+    },
+    {
+      "number": "07",
+      "title": "Grid Integration, Regulatory Certainty & Utility Coexistence",
+      "description": "Grid-arrival buyout rules, under-grid mini-grids, and net billing",
+      "page": 16
+    },
+    {
+      "number": "08",
+      "title": "Equity, Gender Inclusion & Last-Mile Household Outcomes",
+      "description": "Clinics, schools, women-led networks, and progressive vouchers",
+      "page": 18
+    },
+    {
+      "number": "09",
+      "title": "Policy Playbook, Scaling Metrics & 2026–2030 Roadmap",
+      "description": "Five-phase sequencing and KPI tracking matrix",
+      "page": 20
+    },
+    {
+      "number": "10",
+      "title": "Conclusion & External Scholarly References",
+      "description": "Synthesis and 26 verified institutional and peer-reviewed sources",
+      "page": 22
+    },
+    {
+      "number": "APP A",
+      "title": "Technical Glossary & Abbreviations",
+      "description": "Standardized energy-access and project-finance definitions",
+      "page": 23
+    },
+    {
+      "number": "APP B",
+      "title": "Methodological Note, Data Provenance & Colophon",
+      "description": "Empirical anchoring, stylized models, and open-access record",
+      "page": 24
+    }
+  ]
+}
