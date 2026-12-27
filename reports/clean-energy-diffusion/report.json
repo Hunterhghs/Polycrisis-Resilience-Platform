@@ -1,0 +1,134 @@
+{
+  "seriesNumber": 151,
+  "title": "Clean Energy Diffusion: From Lab Prototypes to Global Mass-Market Infrastructure",
+  "subtitle": "Technology Learning Curves, S-Curve Adoption Dynamics, Capital Allocation, Institutional Adaptation, and Global South Convergence Across Solar, Wind, Storage, EVs, and Clean Hydrogen",
+  "type": "Research Report",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "doi": "10.5281/zenodo.25673190",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25673190"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 23,
+  "language": "en",
+  "description": "Establishes Clean Energy Diffusion as an economic framework governing how solar PV, wind, battery storage, EVs, heat pumps, and clean hydrogen move from lab prototypes to global mass-market infrastructure—examining Wright's Law learning curves, S-curve tipping points, emerging-market cost-of-capital gaps, and Clean Economic Convergence.",
+  "contribution": "Distinguishes modular Wright's Law clean technologies (solar PV, batteries, EVs) from lumpy infrastructure (grids, offshore wind, clean hydrogen), maps seven regional diffusion pathways, and specifies blended-finance and permitting levers to accelerate Clean Economic Convergence.",
+  "abstract": [
+    "This report establishes Clean Energy Diffusion as a distinct economic concept governing the spread of low-carbon technologies—solar PV, wind, battery storage, electric vehicles, heat pumps, and clean hydrogen—from laboratory prototypes to mass-market infrastructure. Drawing on IEA, IRENA, World Bank, IPCC AR6, and peer-reviewed technology diffusion literature, the analysis spans technology readiness levels (TRL 1–9), Wright’s Law modular learning curves, S-curve adoption tipping points, and cross-regional dynamics across seven world regions.",
+    "Headline findings indicate that modular technologies exhibit predictable cost declines enabling reliable diffusion forecasting—with global weighted-average solar PV LCOE falling 90% since 2010 to roughly USD 0.044/kWh and lithium-ion battery packs reaching USD 139/kWh in 2023—whereas lumpy infrastructure such as grids, offshore wind, and clean hydrogen faces systemic institutional and permitting bottlenecks. Cost-of-capital differentials exceeding ten percentage points in emerging markets constitute a primary diffusion brake independent of technology cost, while carbon pricing covers only about 23% of global emissions.",
+    "Policy and strategic implications emphasize blended finance to de-risk clean energy investment in the Global South, grid permitting reform, standards harmonization, and workforce development to compress diffusion lag times. Accelerating clean energy diffusion in Sub-Saharan Africa, South Asia, and Southeast Asia is the principal mechanism for achieving Clean Economic Convergence—expanding electricity access, cutting air pollution, and raising living standards through end-use electrification."
+  ],
+  "themes": [
+    "Clean Energy Diffusion",
+    "Technology Learning Curves",
+    "Blended Finance",
+    "Grid Infrastructure",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Clean Energy Diffusion",
+    "Technology Diffusion Economics",
+    "Wright's Law",
+    "S-Curve Adoption",
+    "Solar PV",
+    "Wind Power",
+    "Battery Storage",
+    "Electric Vehicles",
+    "Clean Hydrogen",
+    "Blended Finance",
+    "Grid Infrastructure",
+    "Clean Economic Convergence"
+  ],
+  "coreProposition": "Diffusion—not invention alone—determines whether the clean energy transition decarbonizes the global economy while raising living standards. Compressing emerging-market cost-of-capital gaps and clearing grid and permitting bottlenecks turns modular cost declines into universal infrastructure.",
+  "keyFindings": [
+    {
+      "title": "Modular cost declines:",
+      "text": "Global weighted-average solar PV LCOE fell roughly 90% since 2010 to ~USD 0.044/kWh (560 GW added in 2023), while lithium-ion battery packs declined ~90% to USD 139/kWh and EVs reached 18% of global car sales."
+    },
+    {
+      "title": "Bifurcated maturation pathways:",
+      "text": "Modular technologies (solar PV, wind, batteries, EVs) advance along 15–25% Wright's Law learning curves across TRL 1–9, whereas lumpy infrastructure (grids, offshore wind, clean hydrogen) stalls on permitting and system integration at TRL 6–8."
+    },
+    {
+      "title": "Capital-cost brake in EMDEs:",
+      "text": "Global clean energy investment reached ~USD 2,000B in 2024 versus USD 4,500B/yr needed by 2030 (IEA NZE); cost-of-capital spreads exceeding 10 percentage points in emerging markets choke diffusion independent of hardware prices."
+    },
+    {
+      "title": "Grid investment imperative:",
+      "text": "Achieving a net-zero-aligned electricity system requires roughly USD 800B/yr in grid investment through 2030 and ~15 million km of new or refurbished transmission lines globally by 2050."
+    },
+    {
+      "title": "Clean Economic Convergence:",
+      "text": "With 2.3 billion people lacking clean cooking access and Sub-Saharan Africa at 48% electricity access, accelerating Global South diffusion is the decisive lever for narrowing economic disparities and improving living standards this century."
+    }
+  ],
+  "bottomLine": "Pairing blended finance, currency hedging, and grid permitting reform with standards harmonization and workforce development unlocks modular clean-tech learning curves for the Global South—accelerating decarbonization, energy access, and resilient economic convergence.",
+  "contents": [
+    {
+      "number": "S01",
+      "title": "Executive Summary & Core Findings",
+      "description": "Central thesis, headline diffusion dashboard, and pathway findings",
+      "page": 3
+    },
+    {
+      "number": "S02",
+      "title": "Conceptual Foundations: Defining Clean Energy Diffusion",
+      "description": "Core mechanisms, scope, and Clean Economic Convergence stakes",
+      "page": 5
+    },
+    {
+      "number": "S03",
+      "title": "Technology Maturation Pathways and Adoption Dynamics",
+      "description": "TRL 1–9 progression, Wright's Law learning curves, and S-curve tipping points",
+      "page": 8
+    },
+    {
+      "number": "S04",
+      "title": "Cross-Country Diffusion Bottlenecks and Capital Allocation",
+      "description": "Investment gaps, emerging-market WACC spreads, and grid constraints",
+      "page": 12
+    },
+    {
+      "number": "S05",
+      "title": "Regional Diffusion Dynamics: Seven World Regions",
+      "description": "Comparative progress across mature adopters and Global South frontiers",
+      "page": 15
+    },
+    {
+      "number": "S06",
+      "title": "Policy, Blended Finance, and Institutional Levers",
+      "description": "Risk de-risking, permitting reform, standards, and workforce capacity",
+      "page": 18
+    },
+    {
+      "number": "S07",
+      "title": "Clean Economic Convergence and Human Development Outcomes",
+      "description": "Electricity access, air quality, productivity, and living-standards gains",
+      "page": 21
+    },
+    {
+      "number": "REF",
+      "title": "References & Verified Source Ledger",
+      "description": "Primary IEA, IRENA, World Bank, IPCC, and peer-reviewed sources",
+      "page": 23
+    }
+  ]
+}
