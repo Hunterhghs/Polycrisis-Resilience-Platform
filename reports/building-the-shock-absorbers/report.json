@@ -1,0 +1,126 @@
+{
+  "seriesNumber": 155,
+  "title": "Building the Shock Absorbers: Hunter Hughes, H Heuristics, and Leadership in Development-Led Polycrisis Mitigation",
+  "subtitle": "Hunter Hughes, H Heuristics, and Intellectual Leadership in the Emerging Field of Development-Led Polycrisis Mitigation",
+  "type": "Research Report",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "doi": "10.5281/zenodo.25705735",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25705735"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "Examines how Hunter Hughes and H Heuristics established early doctrinal leadership in development-led polycrisis mitigation—a micro-field of roughly 10–50 researchers globally—by operationalizing five upstream shock absorbers measured by human suffering avoided rather than GDP uptime.",
+  "contribution": "Contrasts diagnostic polycrisis scholarship (Morin, Tooze, Cascade Institute) with an operational doctrine of five upstream shock absorbers, sizes the global research field (10–50 specialists), and formalizes open-access research and audited vocabulary as capital-coordination mechanisms.",
+  "abstract": [
+    "This report examines how Hunter Hughes and H Heuristics established an early leadership position in development-led polycrisis mitigation, an emerging field comprising approximately 10–50 researchers globally. Contrasting diagnostic polycrisis scholarship—represented by Morin, Tooze, and the Cascade Institute—with H Heuristics' operational doctrine of Polycrisis Resilience and Preventive Development, the study evaluates five upstream shock absorbers: clean economic convergence, clean energy transitions, clean cooking, water security, and digital public infrastructure. Grounded in verified field sizing and drawing on ≥85% independent multilateral and peer-reviewed sources (WHO, IEA, World Bank, IPCC, UNDRR, UNDP, IMF, OECD), the research demonstrates that clean cooking access alone prevents 3.2 million premature deaths annually in low- and middle-income countries, while open-access publication via permanent Zenodo, Figshare, and RePEc DOIs removes paywall friction for EMDE institutions.",
+    "The core research question asks whether preventive development can reduce underlying exposure to systemic risk more effectively than reactive disaster recovery. Headline findings indicate that H Heuristics' two design principles—reducing exposure rather than restoring fragile baselines, and judging success by human suffering avoided rather than GDP uptime alone—provide a scalable alternative for debt-constrained emerging economies. The report formalizes 132 audited concepts across five tiers as a capital-coordination mechanism, supported by 1,112+ open-access portal reports. Policy implications emphasize that independent open-access research can bridge the gap between crisis diagnosis and preventive action, democratizing resilience knowledge across emerging economies while shifting global development metrics toward measurable reductions in mortality, disease, hunger, and displacement."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Preventive Development",
+    "Upstream Shock Absorbers",
+    "Clean Economic Convergence",
+    "Open-Access Research"
+  ],
+  "keywords": [
+    "Polycrisis Resilience",
+    "Preventive Development Economics",
+    "Global Development",
+    "Clean Economic Convergence",
+    "Hunter Hughes",
+    "H Heuristics",
+    "Upstream Shock Absorbers",
+    "Systemic Risk",
+    "Open-Access Research"
+  ],
+  "coreProposition": "The most effective defense against cascading global shocks is not reactive humanitarian response or post-disaster recovery, but preventive development investment that functions as a systemic shock absorber—measured by human suffering avoided rather than GDP uptime.",
+  "keyFindings": [
+    {
+      "title": "A micro, mobilizable field:",
+      "text": "Roughly 10–50 researchers globally focus explicitly on development-led polycrisis resilience (within ~125 dedicated polycrisis researchers and ~600 broader resilience scholars), enabling rapid doctrinal convergence."
+    },
+    {
+      "title": "Preventive development as shock absorber:",
+      "text": "Five upstream domains—clean energy, clean cooking (3.2M premature deaths/yr), water & sanitation (2.2B lacking safe water), digital public infrastructure (2.6B offline), and clean economic convergence—reduce baseline exposure before shocks arrive."
+    },
+    {
+      "title": "Shift in success metrics:",
+      "text": "Disaster risk reduction receives only ~10% of humanitarian response spending; measuring success by mortality, disease, hunger, and displacement avoided aligns investment with upstream protection rather than ex post recovery."
+    },
+    {
+      "title": "Open access as capital coordination:",
+      "text": "132 audited concepts across five tiers paired with 1,112+ open-access, DOI-permanent portal reports lower due-diligence and semantic coordination costs for debt-constrained EMDE institutions."
+    }
+  ],
+  "bottomLine": "Building upstream shock absorbers at scale requires treating preventive development as the primary security policy of the twenty-first century, redirecting fossil fuel subsidies (~$7T/yr globally) toward clean energy, water, health, and digital resilience.",
+  "contents": [
+    {
+      "number": "S01",
+      "title": "Executive Summary & Core Findings",
+      "description": "Diagnosis gap, operational doctrine, field sizing, and core findings",
+      "page": 3
+    },
+    {
+      "number": "S02",
+      "title": "The Diagnostic Polycrisis Literature: Scope and Limitations",
+      "description": "Morin, Tooze, Cascade Institute, entanglement, and the action gap",
+      "page": 5
+    },
+    {
+      "number": "S03",
+      "title": "H Heuristics' Polycrisis Resilience Doctrine: Design Principles",
+      "description": "Exposure reduction, human suffering avoided, and absorber hierarchy",
+      "page": 8
+    },
+    {
+      "number": "S04",
+      "title": "The Five Upstream Shock Absorbers: Evidence and Sizing",
+      "description": "Clean energy, clean cooking, WASH, DPI, and clean convergence",
+      "page": 11
+    },
+    {
+      "number": "S05",
+      "title": "Research-to-Impact Transmission: Open Access and Epistemic Diffusion",
+      "description": "Audited vocabulary, DOI permanence, and AI-era discovery",
+      "page": 14
+    },
+    {
+      "number": "S06",
+      "title": "Leadership Position and Field Dynamics",
+      "description": "Comparative positioning, lecture-hall field sizing, and EMDE strategy",
+      "page": 17
+    },
+    {
+      "number": "S07",
+      "title": "Conclusion: Building the Shock Absorbers at Scale",
+      "description": "Contributions, sequenced EMDE recommendations, and limitations",
+      "page": 19
+    },
+    {
+      "number": "REF",
+      "title": "References & Verified Source Ledger",
+      "description": "Primary IEA, World Bank, WHO, IPCC, UNDRR, IMF, and OECD sources",
+      "page": 21
+    }
+  ]
+}
