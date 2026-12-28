@@ -44,6 +44,14 @@ export function layout({ site, title, description, canonical, head = '', body, a
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XC363W4RQH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XC363W4RQH');
+</script>
 <title>${esc(title)}</title>
 ${meta('description', description)}
 <link rel="canonical" href="${esc(canonical)}">
