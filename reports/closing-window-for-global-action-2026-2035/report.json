@@ -1,0 +1,152 @@
+{
+  "seriesNumber": 156,
+  "title": "The Closing Window for Global Action: 2026–2035",
+  "subtitle": "Optimal Timing for Global Development Before Earth-System Tipping Points, Polycrisis Unraveling, and Western–East Asian Demographic Contraction",
+  "type": "Research Report",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "doi": "10.5281/zenodo.25732919",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25732919"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "Analyzes why 2026–2035 represents humanity’s highest-leverage window for coordinated global development, clean infrastructure buildout ($1.4–1.9T/yr ex-China), AI/robotics productivity substitution, and global industrial handoff before demographic contraction, fiscal crowding-out, and nonlinear Earth-system tipping points compress the capacity to act.",
+  "contribution": "Frames global resilience and clean infrastructure investment as an intertemporal optimization problem governed by three converging clocks—demography, fiscal capacity, and Earth-system tipping points—with a sequenced 2026–2035 action roadmap and KPIs.",
+  "abstract": [
+    "The decade 2026–2035 represents humanity’s highest-leverage window for coordinated global development, clean infrastructure buildout, and industrial handoff—combining peak East Asian manufacturing scale, peak Western R&D and capital surpluses, mature clean-energy and AI technologies, and 1.25 billion educated young adults aged 22–40. Synthesizing primary evidence from UN World Population Prospects 2024, McKinsey Global Institute (January 2025), the IMF April 2025 World Economic Outlook, the IEA, UNESCO GEM, and the University of Exeter Global Tipping Points Report (October 2025), this monograph demonstrates why timing is the hidden variable of twenty-first-century development.",
+    "After 2035, three structural clocks tighten together: 63 countries (28% of global population) had already passed their population peak before 2024, the global support ratio slides from 9.4 working-age adults per senior in 1997 to 6.5 today and 3.9 by 2050, and aging drives roughly three-fourths of the IMF’s projected 1.1 percentage-point annual global GDP growth slowdown. Simultaneously, warm-water coral reefs have crossed their central 1.2°C tipping threshold, while risks to ice sheets, boreal permafrost, and AMOC intensify near 1.5–2.0°C.",
+    "The monograph develops three interlocking pre-2035 strategic imperatives: (1) scaling EMDE (ex-China) clean energy investment roughly sevenfold from ~$260B to $1.4–1.9T/year via FX hedging, first-loss guarantees, and standardized PPAs; (2) accelerating AI and robotics capital substitution to achieve a 2×–4× labor productivity boost offsetting shrinking working-age ratios; and (3) executing a deliberate Track A to Track B global industrial handoff channeling aging-world capital surpluses into youthful South Asian and Sub-Saharan African hubs (+560M newly educated 22–40 workers by 2050)."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Global Demographics",
+    "Earth-System Tipping Points",
+    "Clean Infrastructure",
+    "Strategic Capital Allocation"
+  ],
+  "keywords": [
+    "Demographic Contraction",
+    "Global Support Ratio",
+    "Earth-System Tipping Points",
+    "Polycrisis",
+    "Clean Economic Convergence",
+    "EMDE Clean Energy Finance",
+    "AI and Robotics Productivity",
+    "Global Industrial Handoff",
+    "Strategic Capital Allocation",
+    "2026-2035"
+  ],
+  "coreProposition": "Humanity is not doomed by demography or climate—it is constrained by timing. Front-loading clean infrastructure, AI/robotics substitution, and industrial handoff during 2026–2035 buys decades of compound resilience before aging, debt, and tipping points tighten after 2035.",
+  "keyFindings": [
+    {
+      "title": "Global support ratio compression:",
+      "text": "63 countries (28% of global population) passed their population peak before 2024; the global support ratio falls from 9.4 working-age adults per senior (1997) to 6.5 today and 3.9 by 2050, driving roughly three-fourths of a projected 1.1 pp global GDP growth slowdown."
+    },
+    {
+      "title": "Educated youth cohort surge:",
+      "text": "While the total global 22–40 cohort grows only 8% (2.30B to 2.48B) between 2026 and 2050, upper-secondary-and-above educated young adults surge 45% (+560M, from 1.25B to 1.81B)—concentrated in Track B hubs (South Asia and Sub-Saharan Africa)."
+    },
+    {
+      "title": "Nonlinear Earth-system thresholds:",
+      "text": "Warm-water coral reefs have crossed their central 1.2°C tipping threshold (Exeter 2025), while Greenland/WAIS ice sheets (~1.5°C), boreal permafrost (~1.8°C), and AMOC (<2.0°C) cluster near mid-century warming trajectories."
+    },
+    {
+      "title": "Three pre-2035 imperatives:",
+      "text": "Scale EMDE (ex-China) clean energy investment ~7× from ~$260B to $1.4–1.9T/yr, drive 2×–4× labor productivity acceleration via AI and robotics, and execute a Track A → Track B global industrial handoff before capital surpluses recede."
+    }
+  ],
+  "bottomLine": "Treating 2026–2035 as an unrepeatable intertemporal arbitrage—pairing peak East Asian manufacturing scale and Track A savings with Track B youth hubs and positive tipping points—converts an impending polycrisis squeeze into durable twenty-first-century convergence.",
+  "contents": [
+    {
+      "number": "EX",
+      "title": "Executive Summary: Why Timing Is the Hidden Variable",
+      "description": "Exhibit 1 overview, three-phase timeline, and anchor verification",
+      "page": 2
+    },
+    {
+      "number": "S01",
+      "title": "Why 2026–2035 Is the Optimal Window for Action",
+      "description": "Four peak capabilities, nonlinear planning, and capital recycling",
+      "page": 4
+    },
+    {
+      "number": "S02",
+      "title": "The Dependency Squeeze & Western–East Asian Contraction",
+      "description": "Fertility collapse, support ratio 6.5 → 3.9, and fiscal crowding out",
+      "page": 6
+    },
+    {
+      "number": "S03",
+      "title": "Youth Hubs & the Human Capital Shift (2026–2050)",
+      "description": "+560M educated young adults and Track A/B demographic divergence",
+      "page": 8
+    },
+    {
+      "number": "S04",
+      "title": "Approaching Earth-System Tipping Points & Irreversibility",
+      "description": "Coral reefs, ice sheets, permafrost, AMOC, and positive tipping points",
+      "page": 10
+    },
+    {
+      "number": "S05",
+      "title": "The Polycrisis Squeeze (2035–2045)",
+      "description": "Sovereign debt, climate-debt loops, and institutional antifragility",
+      "page": 12
+    },
+    {
+      "number": "S06",
+      "title": "Imperative 1: Clean Infrastructure Scale-Up in EMDEs",
+      "description": "Closing the $260B → $1.4–1.9T/yr gap via FX hedging and guarantees",
+      "page": 14
+    },
+    {
+      "number": "S07",
+      "title": "Imperative 2: AI, Robotics & Productivity Substitution",
+      "description": "2×–4× productivity offset, physical automation, and compute-power nexus",
+      "page": 16
+    },
+    {
+      "number": "S08",
+      "title": "Imperative 3: The Global Industrial Handoff",
+      "description": "Track A → Track B corridors, green SEZs, and regional scale",
+      "page": 18
+    },
+    {
+      "number": "S09",
+      "title": "Sequencing, Governance & the 2026–2035 Action Roadmap",
+      "description": "Cost-of-delay curve, three horizons, and measurable KPIs",
+      "page": 20
+    },
+    {
+      "number": "S10",
+      "title": "Conclusion & External Scholarly References",
+      "description": "Closing synthesis and 28 verified external references",
+      "page": 22
+    },
+    {
+      "number": "APP",
+      "title": "Technical Glossary & Methodological Colophon",
+      "description": "Appendix A abbreviations and Appendix B provenance & colophon",
+      "page": 23
+    }
+  ]
+}
