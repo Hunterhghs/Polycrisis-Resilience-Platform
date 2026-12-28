@@ -1,4 +1,33 @@
-// Track PDF downloads, browser opens, and Zenodo DOI clicks in GA4.
+// Track AI referrals, PDF downloads, browser opens, and Zenodo DOI clicks in GA4.
+(function () {
+  const aiMap = [
+    ['chatgpt.com', 'chatgpt'],
+    ['chat.openai.com', 'chatgpt'],
+    ['claude.ai', 'claude'],
+    ['perplexity.ai', 'perplexity'],
+    ['gemini.google.com', 'gemini'],
+    ['copilot.microsoft.com', 'copilot'],
+    ['grok.com', 'grok'],
+    ['you.com', 'you'],
+    ['phind.com', 'phind'],
+  ];
+  try {
+    const ref = document.referrer || '';
+    if (ref && typeof window.gtag === 'function') {
+      const host = new URL(ref).hostname.toLowerCase();
+      const match = aiMap.find(([domain]) => host === domain || host.endsWith('.' + domain));
+      if (match) {
+        window.gtag('event', 'ai_referral', {
+          ai_source: match[1],
+          portal: location.hostname,
+          referrer_host: host,
+          page_path: location.pathname,
+        });
+      }
+    }
+  } catch {}
+})();
+
 document.addEventListener('click', (e) => {
   const link = e.target.closest('a[href]');
   if (!link || typeof window.gtag !== 'function') return;
