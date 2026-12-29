@@ -1,0 +1,153 @@
+{
+  "seriesNumber": 157,
+  "title": "Global Development to Address Polycrisis (2026–2030)",
+  "subtitle": "A Development-Led Strategy for High-Impact Interventions, Technology & AI Diffusion, Clean Transitions, Human Capital, and Sustainable Convergence",
+  "type": "Research Report",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "doi": "10.5281/zenodo.25738222",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25738222"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 24,
+  "language": "en",
+  "description": "A development-led strategy for reducing systemic vulnerability to polycrisis during 2026–2030 through high-return SDG best-buys (pooled 52× BCR), clean cooking ($8B/yr), universal electricity and clean energy ($1.4–$1.9T/yr EMDE ex-China), WASH, primary healthcare, digital public infrastructure, localized AI diffusion, and blended finance.",
+  "contribution": "Reframes global development during 2026–2030 as proactive polycrisis defense, integrating peer-reviewed benefit-cost rankings, infrastructure and human-capital multipliers, AI/DPI absorption, and WACC-compression capital allocation into a sequenced 2026–2030 execution roadmap and accountability dashboard.",
+  "abstract": [
+    "Global development is one of the most consequential mechanisms available for reducing humanity's vulnerability to polycrisis over the coming decade. Between 2026 and 2030, accelerating the diffusion of proven technologies, expanding access to essential infrastructure, improving human development, and enabling sustainable economic convergence can strengthen the resilience of emerging economies and improve humanity's long-term outlook.",
+    "Evaluating proven interventions through benefit-cost ratios, macro-fiscal stability, and cross-sector spillovers, four headline findings anchor the 2026–2030 agenda: peer-reviewed evidence from the Copenhagen Consensus estimates that 12 high-efficiency interventions cost $41 billion annually while saving 4.2 million lives and generating $2.1 trillion in combined economic and mortality value (a pooled 52× return); eliminating polluting cooking fuels ($8 billion/year required vs. $1.4 trillion/year in health and climate damages) and closing the 666 million electricity deficit simultaneously curb indoor air pollution, female time poverty, heat mortality, and fiscal fuel-import exposure.",
+    "With 2.2 billion people still offline in 2025, pairing affordable connectivity with digital public infrastructure and localized AI can multiply scarce administrative, clinical, and pedagogical capacity—provided foundational energy and skills exist first. Meanwhile, emerging and developing economies (EMDEs) outside China need clean energy investment to rise roughly sevenfold from $260 billion toward $1.4–$1.9 trillion annually by the early 2030s, making blended finance and FX risk-sharing to close the 2–3× WACC gap the binding financial lever."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Global Development",
+    "Clean Energy & Cooking",
+    "Digital & AI Diffusion",
+    "Development Finance"
+  ],
+  "keywords": [
+    "Polycrisis Resilience",
+    "Global Development",
+    "Clean Economic Convergence",
+    "Clean Cooking",
+    "Universal Electricity",
+    "WASH Infrastructure",
+    "Primary Healthcare",
+    "Digital Public Infrastructure",
+    "AI Diffusion",
+    "Blended Finance",
+    "EMDE Cost of Capital",
+    "2026-2030"
+  ],
+  "coreProposition": "Accelerating global development during 2026–2030 can help establish a substantially stronger foundation for humanity's resilience, prosperity and long-term outlook through 2050 and beyond.",
+  "keyFindings": [
+    {
+      "value": "52×",
+      "label": "Pooled benefit-cost ratio across 12 SDG best-buy interventions ($41B/yr; 4.2M lives saved; $2.1T/yr value)"
+    },
+    {
+      "value": "2.1B",
+      "label": "People lacking clean cooking access; 3.2M premature deaths/yr vs. ~$8B/yr solution cost and $1.4T/yr damages"
+    },
+    {
+      "value": "7×",
+      "label": "Required scale-up in EMDE (ex-China) clean energy investment from $260B/yr to $1.4T–$1.9T/yr"
+    },
+    {
+      "value": "2–3×",
+      "label": "Higher WACC for clean energy in EMDEs vs. advanced economies — the binding financial barrier to convergence"
+    }
+  ],
+  "contents": [
+    {
+      "number": "ES",
+      "title": "Executive Summary & Global Diffusion Architecture",
+      "description": "Central argument, headline findings, and 2026–2030 prioritization matrix",
+      "page": 2
+    },
+    {
+      "number": "S1",
+      "title": "Development as Polycrisis Defense",
+      "description": "Reframing 2026–2030 and benefit-cost economics of high-impact interventions",
+      "page": 4
+    },
+    {
+      "number": "S2",
+      "title": "The Global Clean Cooking Transition",
+      "description": "Eliminating household air pollution, fuel stacking, RBF, and blended capital",
+      "page": 6
+    },
+    {
+      "number": "S3",
+      "title": "Affordable Electricity & the Clean Energy Transition",
+      "description": "Three-tier electrification, productive loads, utility reform, and C&I solar",
+      "page": 8
+    },
+    {
+      "number": "S4",
+      "title": "Water, Sanitation & Climate-Resilient Cities",
+      "description": "WASH deficits, passive heat adaptation, stormwater buffers, and municipal finance",
+      "page": 10
+    },
+    {
+      "number": "S5",
+      "title": "Primary Healthcare, Nutrition & Foundational Learning",
+      "description": "High-yield mortality reduction, learning poverty, SQ-LNS, and workforce skills",
+      "page": 12
+    },
+    {
+      "number": "S6",
+      "title": "Digital Infrastructure, AI & Technology Diffusion",
+      "description": "Closing the 2.2B offline gap, DPI, localized AI, and South–South innovation",
+      "page": 14
+    },
+    {
+      "number": "S7",
+      "title": "Sustainable Economic Convergence & Productivity",
+      "description": "Four engines of catch-up, demographic handoff, clean trade, and institutions",
+      "page": 16
+    },
+    {
+      "number": "S8",
+      "title": "Development Finance & Closing the WACC Penalty",
+      "description": "Blended finance, FX hedging, MDB reform, and domestic resource mobilization",
+      "page": 18
+    },
+    {
+      "number": "S9",
+      "title": "The 2026–2030 Execution Roadmap & Dashboard",
+      "description": "Phased implementation blueprint, accountability indicators, and risk register",
+      "page": 20
+    },
+    {
+      "number": "S10",
+      "title": "Conclusion & External Scholarly References",
+      "description": "Long-term payoff through 2050 and 28 verified external references",
+      "page": 22
+    },
+    {
+      "number": "APP",
+      "title": "Technical Glossary & Methodological Colophon",
+      "description": "Appendix A definitions and Appendix B provenance & colophon",
+      "page": 24
+    }
+  ]
+}
