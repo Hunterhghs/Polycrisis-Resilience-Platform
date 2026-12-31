@@ -1,0 +1,135 @@
+{
+  "seriesNumber": 158,
+  "title": "Demographic Shifts into Vulnerable Regions Through 2100",
+  "subtitle": "Human Exposure to Compounding Climate, Pollution, Poverty, and Conflict Stressors from 4.59 Billion to 8.25 Billion People — Feedback Loops, Regional Tipping Points, and the 2026–2050 Convergence Window",
+  "type": "Research Report",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "doi": "10.5281/zenodo.25853948",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25853948"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 21,
+  "language": "en",
+  "description": "Projects global population living in regions breaching chronic polycrisis stressors rising from 4.59 billion (55.6%) in 2026 to 6.07 billion (62.8%) in 2050 and 8.25 billion (82.8%) by 2100. Exact Oaxaca-Kitagawa decomposition of the Human Exposure to Polycrisis Index (HEPI) shows 74.8% (+9.8 pts) is driven purely by demographic redistribution into high-exposure regions, while front-loading Managed Convergence during 2026–2050 slashes HEPI to 16.5 and averts $1.4–$2.7 quadrillion in damages.",
+  "contribution": "Introduces an exact discrete Oaxaca-Kitagawa shift-share decomposition of the Human Exposure to Polycrisis Index (HEPI, 2026–2100), validates the 4.59B 2026 baseline against eight independent multilateral datasets, maps five self-reinforcing polycrisis feedback loops, and quantifies the Managed Convergence flip condition.",
+  "abstract": [
+    "Under the most likely twenty-first-century trajectory, the global population living in regions breaching one or more chronic polycrisis stressors—extreme heat, air and water degradation, structural poverty and debt fragility, or armed conflict—rises from 4.59 billion (55.6%) in 2026 to 6.07 billion (62.8%) in 2050 and 8.25 billion (82.8%) by 2100.",
+    "Exact Oaxaca-Kitagawa decomposition of the Human Exposure to Polycrisis Index (HEPI, rising from 31.3 to 44.4) demonstrates that 74.8% (+9.8 points) of this escalation stems purely from demographic redistribution toward high-exposure tropical and subtropical regions, while worsening physical hazards contribute 14.5% (+1.9 points) and their compound interaction adds 10.7% (+1.4 points).",
+    "Because demographic momentum is largely locked in across Sub-Saharan Africa, South Asia, and MENA, emissions abatement alone cannot prevent a mid-century exposure cliff. Reversing the curve requires front-loading capital-cost compression ($120B/yr WACC risk cap), clean electrification and universal clean cooking ($8B/yr), efficient cooling access, water-energy-food infrastructure, and human capital investment during the decisive 2026–2050 window—bending warming to ~1.92°C, slashing HEPI to 16.5, and averting $1.4–$2.7 quadrillion in century damages."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Demographic Shift",
+    "Global Development",
+    "Climate Vulnerability",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Polycrisis Resilience",
+    "Demographic Shifts",
+    "Human Exposure to Polycrisis Index",
+    "HEPI",
+    "Oaxaca-Kitagawa Decomposition",
+    "Global South",
+    "Climate Vulnerability",
+    "WACC Compression",
+    "Managed Convergence",
+    "Clean Cooking",
+    "Water-Energy-Food Meshes",
+    "2026-2100"
+  ],
+  "coreProposition": "Because 74.8% of the projected 2026–2100 surge in chronic polycrisis exposure is driven purely by demographic redistribution into high-exposure regions, front-loading Managed Convergence during 2026–2050 is essential to bend HEPI from 44.4 down to 16.5 and avert $1.4–$2.7 quadrillion in damages.",
+  "keyFindings": [
+    {
+      "value": "55.6% → 82.8%",
+      "label": "Share of humanity living in regions breaching ≥1 chronic polycrisis stressor from 2026 (4.59B) to 2100 (8.25B)"
+    },
+    {
+      "value": "74.8%",
+      "label": "Share of the +13.1-point HEPI surge (31.3 → 44.4) driven purely by demographic redistribution into vulnerable regions"
+    },
+    {
+      "value": "2050 & 2090",
+      "label": "Two nonlinear tipping points: Mid-Century Cliff (2.00°C, 6.07B exposed) and Late-Century Tip (2.61°C, 8.21B exposed)"
+    },
+    {
+      "value": "$1.4–$2.7Q",
+      "label": "Cumulative century-scale damages averted by front-loading Managed Convergence during the 2026–2050 capital window"
+    }
+  ],
+  "contents": [
+    {
+      "number": "01",
+      "title": "Executive Architecture & The Century-Scale Exposure Curve (2026–2100)",
+      "description": "Trajectory milestones, 2050 Mid-Century Cliff, and 2090 Late-Century Tip",
+      "page": 3
+    },
+    {
+      "number": "02",
+      "title": "Empirical Grounding & Multilateral Baseline Validation",
+      "description": "Cross-checking the 4.59B baseline against eight independent multilateral datasets",
+      "page": 5
+    },
+    {
+      "number": "03",
+      "title": "The Demographic Engine: Why Population Geography Drives 74.8% of the Surge",
+      "description": "Oaxaca-Kitagawa decomposition, regional divergence, and urban informalization",
+      "page": 7
+    },
+    {
+      "number": "04",
+      "title": "Biophysical Stressors: Thermal Habitability, Pollution, and Hydrological Collapse",
+      "description": "Human climate niche, wet-bulb thresholds, PM2.5/clean cooking, and water stress",
+      "page": 10
+    },
+    {
+      "number": "05",
+      "title": "Systemic Entanglement: Secondary Effects, Feedback Loops, and Cascading Crises",
+      "description": "Five coupled causal loops amplifying localized shocks into regional polycrises",
+      "page": 12
+    },
+    {
+      "number": "06",
+      "title": "Regional Vulnerability Profiles & Century-Scale Tipping Points",
+      "description": "Disaggregated stressor profiles across SSA, S/SE Asia, MENA, LatAm, and buffered enclaves",
+      "page": 14
+    },
+    {
+      "number": "07",
+      "title": "Macroeconomic Consequences: Labor Productivity, Fragility, and Displacement",
+      "description": "Quantifying $2.5–$4.5 quadrillion in cumulative century-scale baseline losses",
+      "page": 16
+    },
+    {
+      "number": "08",
+      "title": "The Flip Condition: Front-Loading Managed Convergence (2026–2050)",
+      "description": "WACC compression, distributed solar+LFP, clean cooking, efficient cooling, and WEF meshes",
+      "page": 18
+    },
+    {
+      "number": "09",
+      "title": "Methodological Framework, Sensitivity Analysis & References",
+      "description": "Exact index identity, tail-risk sensitivity bounds, and 17 external empirical references",
+      "page": 20
+    }
+  ]
+}
