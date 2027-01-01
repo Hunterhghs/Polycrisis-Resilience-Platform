@@ -1,0 +1,129 @@
+{
+  "seriesNumber": 159,
+  "title": "The Geography of Unlivable Futures",
+  "subtitle": "Demographic Concentration into Biophysical Hazard Zones, Compounding Socio-Ecological Traps, and the Indefinite Erosion of Human Wellbeing (2026–3000+)",
+  "type": "Research Report",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "doi": "10.5281/zenodo.25855196",
+  "repository": {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25855196"
+  },
+  "authors": [
+    {
+      "name": "Hunter Hughes",
+      "givenName": "Hunter",
+      "familyName": "Hughes",
+      "affiliation": "H Heuristics",
+      "role": "Founder of H Heuristics",
+      "orcid": "0009-0002-6161-9387"
+    }
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "shortName": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pdf": "report.pdf",
+  "cover": "cover.jpg",
+  "pages": 25,
+  "language": "en",
+  "description": "A critical unmitigated assessment of global human settlement from 2026 through 3000+. Projects the population breaching at least one chronic polycrisis stressor rising from 4.59 billion in 2026 to 8.25 billion (82.8% of humanity) by 2100—inflicting 485.1 billion person-years of hardship this century, ~3.29 trillion by 2500, and 6.5–7.0+ trillion indefinitely—as historical demographic cores shrink under 150–170%+ debt burdens and Africa reaches 54.0% of humanity by 2500.",
+  "contribution": "Integrates multi-century demographic projection, biophysical climate and pollution exposure, sovereign debt dynamics, and five self-reinforcing socio-ecological traps into a unified 2026–3000+ framework introducing the Survivability Equilibrium and tracking the Planetary Stewardship Capacity Index (PSCI) alongside the Human Exposure to Polycrisis Index (HEPI).",
+  "abstract": [
+    "Standard global risk assessments routinely separate demographic projections from biophysical climate modeling, sovereign debt dynamics, and urban air toxicology, defaulting to reassuring assumptions of smooth adaptation and technological catch-up. This monograph abandons optimistic policy assumptions to examine the unmitigated trajectory of human settlement from 2026 through 3000 and beyond. Its central finding is stark: humanity is executing the largest geographic concentration in its evolutionary history directly into regions undergoing irreversible biophysical deterioration, precisely as the fiscal and demographic engines that once underwrote global stability unwind.",
+    "Between 2026 and 2100, the population exposed to at least one chronic polycrisis stressor expands from 4.59 billion to 8.25 billion (82.8% of humanity), inflicting 485.1 billion person-years of hardship this century alone. Because carbon inertia and ice-sheet loss commit warming and multi-meter sea-level rise for millennia, cumulative exposure reaches approximately 3.29 trillion person-years by 2500 and 6.5–7.0+ trillion indefinitely. Conventional habitability models focused on fatal wet-bulb thresholds (Tw ≥ 35°C) vastly understate daily misery: even a single chronic breach—routine PM2.5 of 15–35+ μg/m³ against the WHO 5 μg/m³ limit, or nighttime warming stripping 50–58 hours of sleep annually—degrades health and cognition, locking populations into five compounding traps and a low-trust Survivability Equilibrium.",
+    "Meanwhile, the 1950–2025 tailwind is reversing. Historical cores (the West and East Asia) contract from 33.7% of humanity in 2026 to 17.2% in 2100 and 7.0% by 2500 under 150–170%+ debt-to-GDP burdens, while Africa rises from 18.5% to 38.2% in 2100 and 54.0% by 2500 against a $130–$170B/yr urban infrastructure gap. As hazard exposure saturates, Planetary Stewardship Capacity (PSCI) collapses from 50.0 to 13.7 in the 2500 catastrophe scenario while HEPI surges from 32.9 to 93.0—yielding $2.5–$7.0 quadrillion in cumulative 21st-century economic bleed and prolonged, grinding multi-century deterioration."
+  ],
+  "themes": [
+    "Polycrisis Resilience",
+    "Demographic Shift",
+    "Climate Vulnerability",
+    "Systemic Risk",
+    "Global Development"
+  ],
+  "keywords": [
+    "Polycrisis Resilience",
+    "Unlivable Futures",
+    "Demographic Concentration",
+    "Biophysical Hazard Zones",
+    "Human Exposure to Polycrisis Index",
+    "HEPI",
+    "Planetary Stewardship Capacity Index",
+    "PSCI",
+    "Survivability Equilibrium",
+    "Socio-Ecological Traps",
+    "Multi-Century Risk",
+    "2026-3000+"
+  ],
+  "coreProposition": "Under an unmitigated trajectory, humanity is concentrating into regions undergoing irreversible biophysical deterioration while historical fiscal and demographic engines contract—driving 82.8% of humanity into chronic polycrisis exposure by 2100 and committing 6.5–7.0+ trillion person-years of hardship through 3000+.",
+  "keyFindings": [
+    {
+      "value": "485.1B / 6.5–7.0T+",
+      "label": "Cumulative person-years of chronic stressor exposure: 2026–2100 baseline vs. millennial lock-in (2026–3000+)"
+    },
+    {
+      "value": "82.8%",
+      "label": "Share of humanity breaching ≥1 chronic polycrisis stressor by 2100 (8.25B), with 2.84–4.53B outside the 29°C climate niche"
+    },
+    {
+      "value": "54.0% / 7.0%",
+      "label": "Projected 2500 share of humanity in Africa vs. historical cores (West + East Asia, down from 33.7% in 2026)"
+    },
+    {
+      "value": "13.7 / 93.0",
+      "label": "Planetary Stewardship (PSCI, from 50.0) vs. Hazard Exposure (HEPI, from 32.9) in the 2500 catastrophe scenario"
+    }
+  ],
+  "contents": [
+    {
+      "number": "01",
+      "title": "The Asymmetric Demographic Shift: Concentrating Humanity in the Hazard Zone",
+      "description": "Diverging demographic trajectories pushing human settlement into tropical and subtropical hazard belts",
+      "page": 3
+    },
+    {
+      "number": "02",
+      "title": "Beyond Wet-Bulb Lethality: The Anatomy of Insufferable Daily Conditions",
+      "description": "Chronic sub-lethal heat, nighttime sleep loss, and PM2.5 exposure eroding daily health and cognition",
+      "page": 6
+    },
+    {
+      "number": "03",
+      "title": "Cumulative Person-Years of Suffering: Scaling from Decades to Millennia",
+      "description": "Accounting for 485.1B (2026–2100), ~3.29T (2026–2500), and 6.5–7.0T+ millennial person-years",
+      "page": 9
+    },
+    {
+      "number": "04",
+      "title": "Multiplicative Damage: Five Self-Reinforcing Traps and Feedback Loops",
+      "description": "Thermal–Grid–Pollution, Biological/Cognitive, Fiscal–Adaptation, Water–Food–Conflict, and Attrition loops",
+      "page": 12
+    },
+    {
+      "number": "05",
+      "title": "The Four Interlocking Layers of Human Wellbeing Erosion",
+      "description": "Physiological, economic, institutional, and psychological compounding of chronic stressor exposure",
+      "page": 15
+    },
+    {
+      "number": "06",
+      "title": "End of the 1950–2025 Tailwind and the Global Red Balance Sheet",
+      "description": "Historical core contraction under 150–170%+ debt-to-GDP vs. Africa's $130–$170B/yr urban gap",
+      "page": 18
+    },
+    {
+      "number": "07",
+      "title": "Multi-Century Earth-System Lock-In and the Collapse of Planetary Stewardship",
+      "description": "Carbon inertia, multi-meter sea-level rise, and PSCI collapse from 50.0 to 13.7 by 2500",
+      "page": 21
+    },
+    {
+      "number": "08",
+      "title": "Conclusion: The Survivability Equilibrium and the Indefinite Future & References",
+      "description": "Low-trust equilibrium dynamics, policy implications, and 8 core empirical references",
+      "page": 24
+    }
+  ]
+}
